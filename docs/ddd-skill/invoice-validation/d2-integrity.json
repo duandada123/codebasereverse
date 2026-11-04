@@ -1,0 +1,22 @@
+{
+  "phase": "D2 candidate pending review",
+  "reference_files_extracted": 40,
+  "reference_images_viewed": 3,
+  "reference_source_hashes": "unchanged",
+  "historical_D1_input_output_hashes": "preserved",
+  "use_cases": 18,
+  "scenarios": 41,
+  "rules": 26,
+  "lifecycle_items_covered": 20,
+  "object_candidates": 17,
+  "value_object_candidates": 7,
+  "mermaid_blocks": 5,
+  "local_links_checked": 200,
+  "checks": "PASS: references, identifiers, state alias references and source fingerprints",
+  "not_verified": [
+    "Mermaid renderer",
+    "prototype runtime",
+    "business approval",
+    "Java/DB/MQ runtime"
+  ]
+}

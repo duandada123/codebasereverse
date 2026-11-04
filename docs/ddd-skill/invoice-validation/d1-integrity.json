@@ -1,0 +1,12 @@
+{
+  "phase": "D1 pending human review",
+  "use_cases": 17,
+  "scenarios": 39,
+  "rules": 18,
+  "acceptance_examples": 12,
+  "lifecycle_items_covered": 20,
+  "local_links_checked": 157,
+  "result": "PASS: document reference integrity only",
+  "input_sha256": "23703d492700a10db0795d2493a60b62c6a235f5f3ea68c0e90a5032bd478892",
+  "output_sha256": "ee9f2ad6b2c40b983a9d03a1e72c8a426df4fb22989593360517948395a311cd"
+}

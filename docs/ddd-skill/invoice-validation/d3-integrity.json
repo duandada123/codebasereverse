@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-04",
+  "phase": "D3 candidate pending review",
+  "use_cases": 18,
+  "scenarios": 46,
+  "acceptance_examples": 17,
+  "behaviors": 30,
+  "event_groups": 22,
+  "consistency_responsibilities": 9,
+  "sequence_diagrams": 4,
+  "local_listener_declarations": 35,
+  "listener_source_files": 17,
+  "same_event_same_tag_handlers": [
+    "InvoiceCompleteEventProcessor.handleCompleteEventForMq",
+    "OrderInvoiceDiscardEventProcessor.handleCompleteEventForMq"
+  ],
+  "local_links_checked": 234,
+  "result": "PASS: static references, declaration coverage, source fingerprints and sequence participant references only",
+  "not_verified": [
+    "business approval",
+    "Mermaid renderer",
+    "Java build",
+    "DB/MQ runtime",
+    "independent blind evaluation"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "GX/SZ DDD 设计转代码"
+  short_description: "把已确认设计转为独立 JPA 实体和领域服务，落实事件事务与场景验收"
+  default_prompt: "使用 $gx-ddd-coding，读取已确认的需求和设计，先给出一个业务切片的实现映射，经我确认后基于现有框架编码和验证。"

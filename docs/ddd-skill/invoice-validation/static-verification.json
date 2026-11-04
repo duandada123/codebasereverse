@@ -1,0 +1,10 @@
+{
+  "http_rows": 252,
+  "web_rows": 93,
+  "web_secured_rows": 59,
+  "web_distinct_codes": 57,
+  "source_files_fingerprinted": 56,
+  "local_document_links_checked": 127,
+  "lifecycle_cases": 20,
+  "result": "PASS: static inventory and document integrity only"
+}

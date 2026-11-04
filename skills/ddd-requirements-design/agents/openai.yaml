@@ -1,0 +1,4 @@
+interface:
+  display_name: "DDD 需求分析与领域设计"
+  short_description: "从系统愿景逐阶段梳理用例、生命周期、聚合与数据设计，经确认交接编码"
+  default_prompt: "使用 $ddd-requirements-design，从系统愿景和业务目标开始，通过反问逐阶段完成需求和领域设计，每阶段等待我确认。"

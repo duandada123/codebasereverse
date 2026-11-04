@@ -1,0 +1,115 @@
+2020-9-29 框架说明
+2020-9-29 框架说明
+1.maven 配置
+maven私服进行了一些配置更改，保证能下载到spring cloud 的相关包
+本地配置
+settings.xml 本地配置可以参考这个配置文件
+2.开发环境配置
+（1）mac 下先安装 homebrew （国内安装） https://zhuanlan.zhihu.com/p/111014448
+安装本地MySQL brew install mysql ,根据指导配置密码
+brew install redis
+brew services list
+brew services start redis/mysql
+(2) windows 最好使用docker 通过docker 进行安装
+后面用hfs大家都注册在开发环境也会有干扰，这样自己在设计阶段可以在本机随便弄
+3.模板开发配置，保证统一的编码风格
+通常使用idea开发会有一套自己的配置风格，通过settings进行保存
+settings 支持部分导入，可以导入一些别人配置好的设置，比如开发模板
+我配置好了一些代码生成模版，通过导入即可，codestyle 和livetemplate
+settings.zip
+以gxzd开头的就是了，这个大家任何人都可以自定义一些快捷键生成类，然后跟大家共享，提升整个小组的开发效率
+原理就跟psvm ,生成main方法一样，底层这个用的是velocity，一些变量可以参考已经有的模板
+codestyle 用的就是google的codestyle，格式化后可以统一风格
+4.业务系统该如何快速敏捷开发
+任何的开发从大的方面来讲都是请求和响应
+请求又分为查询和操作
+操作的涉及到参数转换 -》数据校验-》 业务逻辑 -》 异常处理-》数据转换-》 返回体
+查询涉及到联合查询
+组件消息队列，redis 组件
+从上面的过程里面可以看到，如果想快速的开发实际上要处理好多数据转换的操作，这个都是bean 的复制，bean的属性set值
+这里面我们使用mapstruct 自动生成的方式，直接通过对象进行接口转换，其他实现通过自动生成
+业务逻辑这里为了封装变化，使用函数式的方式 ，将业务逻辑封装到实体类中，采用充血模型。
+你设计的类，只有你可以对它进行操作，别人只能去调用，不能通过其他类进行操作，这样就封装了变化。
+参数校验使用hibernate validator
+异常状态通过异常强制传枚举异常码的方式进行封装。
+package com.bjgxzd.common.constants;
+/**
+* @author Gim
+* @Date 2019-09-12
+*/
+public interface BaseEnum<T extends Enum<T> & BaseEnum<T>> {
+/**
+* 获取code码存入数据库
+*
+* @return 获取编码
+*/
+Integer getCode();
+/**
+* 获取编码名称，便于维护
+*
+* @return 获取编码名称
+*/
+String getName();
+/**
+* 根据code码获取枚举
+*
+* @param cls enum class
+* @param code enum code
+* @return get enum
+*/
+static <T extends Enum<T> & BaseEnum<T>> T parseByCode(Class<T> cls, Integer code) {
+for (T t : cls.getEnumConstants()) {
+if (t.getCode().intValue() == code.intValue()) {
+return t;
+}
+}
+return null;
+}
+}
+自定义的枚举通过livetemplate gx-enum 生成
+jpa 查询连表很不方便，为了弥补jpa的查询缺点，我们使用querydsl 的方式进行查询，可以对查询条件进行封装，并且更加灵活的条件判断，而不是像mybatis 通过if 标签（他的支持有限）
+比如我想根据用户当前的角色进行条件的自定义 查询用户
+如：如果当前操作用户是管理员，那么查询条件是 年龄大于 3 小于50 ，并且是vip的用户 的用户列表
+如果当前操作用户是普通用户，那么查询条件 是隐藏 vip的用户
+这种用mybatis 基本很难弄，用querydsl的方式可以很方便的支持，这就好比springboot 用xml的方式进行配置，和class 方式配置的区分
+class 的方式可以根据conditional 进行类的动态注入
+on 后面的条件可以进行动态设置
+组件消息队列，redis 组件
+组件能力目前是通过boot-starters 工程进行动态注入的
+这样在编码服务时，主要只需要关注具体的业务，不需要关注组件的开发配置
+5.为什么要使用领域驱动的方法进行开发
+（1）首先要明确一点，领域驱动不是什么开发框架，而是一种设计思想，领域驱动没有什么开发标准，国外有个比较成熟的开发框架axonframework,但是对国内的网站一些设计不太适合，
+它主要是使用event sourcing 的开发方式，国内这方面用的比较少，但是它本身代码质量非常高，cto 就是他们的设计者，技术驱动的公司。建议大家去看看源码。
+（2）领域驱动的核心还是封装性，通过聚合根 对聚合进行操作，业务维护点统一，不像过程式开发，业务维护点散列到各处
+（3） 业务系统是怎么样变的无法维护的
+（4）并不是所有的地方都要使用领域设计的开发方式，如果有的地方在未来根本不会变动，又什么开发方式就不重要了
+（5） 核心还是封装变化，回到面向对象编程的本质，开闭原则
+6.codegen 模块实现原理及参考资料
+目前系统引入的一些依赖包，包括querydsl 可以看到有querydsl-apt
+这个技术就是APT技术 annotation process tool
+http://hannesdorfmann.com/annotation-processing/annotationprocessing101 英文好的看这个
+https://yuweiguocn.github.io/java-annotation-processor/
+https://lotabout.me/2017/Notes-on-Java-Annotation-Processor/
+swagger 代码生成项目
+https://github.com/swagger-api/swagger-codegen
+7.系统现在如何分层
+目前的分层取舍是考虑的以前大家都是 controller service dao 三层架构，基本也没有了解过领域驱动，所以会取一个折中
+具体的分层可以参考阿里的cola架构，美团的分层，目前还是怎么好理解怎么弄的
+start.aliyun.com 选择cola 这个就是领域驱动的分层
+具体的使用会写一个具体功能来体会
+8.先设计表还是先设计类
+大部分人因为开发的原因，好多开发流程大致是这样的
+产品提出需求–》根据ui图-》 设计表结构-》 根据业务逻辑进行增删改查-》 需求变更-》增加表字段-》 大量变更-》加人开发赶工期-》 后人接手-》 无法维护-》重构
+可以看到这里面缺少一个重要的设计推敲环节
+设计表结构这个算不上设计，对于小项目小需求设计几个表可以，大家都能看到，但是对于一个庞大的系统来讲，需要设计UML图，类图 这个工具大部分人可能从开发开始就没有涉及到过
+就拿我们这个充电订单
+我们开始如果是表结构设计的
+后面我们的订单系统想支持，普通购物，阶梯计价，其他维度的统计，后面的需求就应对不过来了
+总结：小项目，比如权限系统，rdbc模型，这个都无所谓，任何设计都可以，但是对于复杂的系统一定要先设计类，底层存储是最后考虑的事，可以想象为我们没有数据库，所有的数据都放在内存里
+。像王者荣耀这种游戏，上来是不可能直接设计表的，甚至都没有表。
+9.系统现在还有什么问题
+（1）名义上划分了模块,但底层还是一个库，实际上还不如一个单体应用性能高，根本不是微服务，都改成微服务这个又超出了本期的开发工期，所以暂时先这样，但要考虑以后分库的场景
+（2）boot-starters 模块，因为要使用公司购买的组件，这个要重新进行封装，封装时要考虑通过不通的condition 来注入不同的组件
+10.后面的计划
+1.整个系统的微服务化
+2.压力测试调优

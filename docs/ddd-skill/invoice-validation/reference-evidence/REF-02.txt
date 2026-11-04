@@ -1,0 +1,143 @@
+Modified: 2023-01-31T12:21:16.359Z
+PAGE 第 1 页
+CELL 9_f9IgQKp_JMRtQsG-rt-1: 订单注册
+CELL 9_f9IgQKp_JMRtQsG-rt-3: 开票
+CELL 9_f9IgQKp_JMRtQsG-rt-4: 规则路由
+CELL 9_f9IgQKp_JMRtQsG-rt-5: 交易单位税率规则
+CELL 9_f9IgQKp_JMRtQsG-rt-6: 交易单位路由开票主体规则
+CELL 9_f9IgQKp_JMRtQsG-rt-8: 对接金税
+CELL 9_f9IgQKp_JMRtQsG-rt-12: 订单
+CELL 9_f9IgQKp_JMRtQsG-rt-13: 发票
+CELL 9_f9IgQKp_JMRtQsG-rt-14: 税率
+CELL 9_f9IgQKp_JMRtQsG-rt-15: 开票主体
+CELL 9_f9IgQKp_JMRtQsG-rt-16: 交易单位
+CELL 9_f9IgQKp_JMRtQsG-rt-18: 开票状态
+CELL 9_f9IgQKp_JMRtQsG-rt-19: 未开票
+CELL 9_f9IgQKp_JMRtQsG-rt-20: 开票中
+CELL 9_f9IgQKp_JMRtQsG-rt-23: 重开中
+CELL 9_f9IgQKp_JMRtQsG-rt-25: 发票
+CELL 9_f9IgQKp_JMRtQsG-rt-26: 发票状态
+CELL 9_f9IgQKp_JMRtQsG-rt-27: 开票中
+CELL 9_f9IgQKp_JMRtQsG-rt-28: 开票完成
+CELL 9_f9IgQKp_JMRtQsG-rt-29: 冲红中
+CELL 9_f9IgQKp_JMRtQsG-rt-30: 冲红失败
+CELL 9_f9IgQKp_JMRtQsG-rt-31: 开票失败
+CELL 9_f9IgQKp_JMRtQsG-rt-32: 冲红完成
+CELL 9_f9IgQKp_JMRtQsG-rt-34: 审核状态
+CELL 9_f9IgQKp_JMRtQsG-rt-35: 审核中
+CELL 9_f9IgQKp_JMRtQsG-rt-36: 通过
+CELL 9_f9IgQKp_JMRtQsG-rt-37: 失败
+CELL 9_f9IgQKp_JMRtQsG-rt-38: 开票方式
+CELL 9_f9IgQKp_JMRtQsG-rt-39: 正式开票
+CELL 9_f9IgQKp_JMRtQsG-rt-40: 预览票
+CELL 9_f9IgQKp_JMRtQsG-rt-41: 重开票
+CELL 9_f9IgQKp_JMRtQsG-rt-61: 开票失败
+CELL 9_f9IgQKp_JMRtQsG-rt-92: 订单
+CELL 9_f9IgQKp_JMRtQsG-rt-93: 发票
+CELL 9_f9IgQKp_JMRtQsG-rt-94: 纸质票
+CELL 9_f9IgQKp_JMRtQsG-rt-95: 开票中
+CELL 9_f9IgQKp_JMRtQsG-rt-96: 开票中
+CELL 9_f9IgQKp_JMRtQsG-rt-97: 正式票
+CELL 9_f9IgQKp_JMRtQsG-rt-98: 审核中
+CELL 9_f9IgQKp_JMRtQsG-rt-99: 开票中
+CELL 9_f9IgQKp_JMRtQsG-rt-100: 开票中
+CELL 9_f9IgQKp_JMRtQsG-rt-101: 正式票
+CELL 9_f9IgQKp_JMRtQsG-rt-102: 审核失败
+CELL 9_f9IgQKp_JMRtQsG-rt-103: 开票中
+CELL 9_f9IgQKp_JMRtQsG-rt-104: 开票中
+CELL 9_f9IgQKp_JMRtQsG-rt-105: 正式票
+CELL 9_f9IgQKp_JMRtQsG-rt-106: 通过
+CELL 9_f9IgQKp_JMRtQsG-rt-107: 已开票
+CELL 9_f9IgQKp_JMRtQsG-rt-108: 已完成
+CELL 9_f9IgQKp_JMRtQsG-rt-109: 通过
+CELL 9_f9IgQKp_JMRtQsG-rt-111: 冲红中
+CELL 9_f9IgQKp_JMRtQsG-rt-112: 已开票
+CELL 9_f9IgQKp_JMRtQsG-rt-113: 通过
+CELL 9_f9IgQKp_JMRtQsG-rt-114: 正式票
+CELL 9_f9IgQKp_JMRtQsG-rt-117: 正式票
+CELL 9_f9IgQKp_JMRtQsG-rt-118: 冲红成功
+CELL 9_f9IgQKp_JMRtQsG-rt-119: 未开票
+CELL 9_f9IgQKp_JMRtQsG-rt-120: 通过
+CELL 9_f9IgQKp_JMRtQsG-rt-121: 正式票
+CELL 9_f9IgQKp_JMRtQsG-rt-126: 冲红失败
+CELL 9_f9IgQKp_JMRtQsG-rt-128: 通过
+CELL 9_f9IgQKp_JMRtQsG-rt-129: 正式票
+CELL 9_f9IgQKp_JMRtQsG-rt-130: 已开票
+CELL 9_f9IgQKp_JMRtQsG-rt-131: 重开中
+CELL 9_f9IgQKp_JMRtQsG-rt-133: 开票中
+CELL 9_f9IgQKp_JMRtQsG-rt-134: 审核中
+CELL 9_f9IgQKp_JMRtQsG-rt-135: 重开票
+CELL 9_f9IgQKp_JMRtQsG-rt-137: 审核失败
+CELL 9_f9IgQKp_JMRtQsG-rt-138: 未开票
+CELL 9_f9IgQKp_JMRtQsG-rt-139: 开票失败
+CELL 9_f9IgQKp_JMRtQsG-rt-140: 开票失败
+CELL 9_f9IgQKp_JMRtQsG-rt-141: 开票失败
+CELL 9_f9IgQKp_JMRtQsG-rt-142: 通过
+CELL 9_f9IgQKp_JMRtQsG-rt-143: 正式票
+CELL 9_f9IgQKp_JMRtQsG-rt-144: 重开票
+CELL 9_f9IgQKp_JMRtQsG-rt-145: 重开中
+CELL 9_f9IgQKp_JMRtQsG-rt-146: 开票中
+CELL 9_f9IgQKp_JMRtQsG-rt-147: 通过
+CELL 9_f9IgQKp_JMRtQsG-rt-149: 重开票
+CELL 9_f9IgQKp_JMRtQsG-rt-150: 已开票
+CELL 9_f9IgQKp_JMRtQsG-rt-151: 已完成
+CELL 9_f9IgQKp_JMRtQsG-rt-152: 通过
+CELL 9_f9IgQKp_JMRtQsG-rt-153: 重开票
+CELL 9_f9IgQKp_JMRtQsG-rt-155: 已开票
+CELL 9_f9IgQKp_JMRtQsG-rt-160: 开票
+CELL 9_f9IgQKp_JMRtQsG-rt-163: 第一次重开
+EDGE 9_f9IgQKp_JMRtQsG-rt-164: 9_f9IgQKp_JMRtQsG-rt-163 -> 9_f9IgQKp_JMRtQsG-rt-163 
+CELL 9_f9IgQKp_JMRtQsG-rt-166: 开票失败
+CELL 9_f9IgQKp_JMRtQsG-rt-167: 开票失败
+CELL 9_f9IgQKp_JMRtQsG-rt-168: 通过
+CELL 9_f9IgQKp_JMRtQsG-rt-169: 重开票
+CELL DloTywQVHZS3RS-lEqEb-2: 未开票
+CELL DloTywQVHZS3RS-lEqEb-3: 开票中
+CELL DloTywQVHZS3RS-lEqEb-4: 开票中
+CELL DloTywQVHZS3RS-lEqEb-5: 开票完成
+CELL DloTywQVHZS3RS-lEqEb-6: 开票失败
+CELL DloTywQVHZS3RS-lEqEb-7: 冲红中
+CELL DloTywQVHZS3RS-lEqEb-8: 冲红成功
+CELL DloTywQVHZS3RS-lEqEb-9: 冲红失败
+EDGE DloTywQVHZS3RS-lEqEb-10: DloTywQVHZS3RS-lEqEb-4 -> DloTywQVHZS3RS-lEqEb-5 
+EDGE DloTywQVHZS3RS-lEqEb-12: DloTywQVHZS3RS-lEqEb-3 -> DloTywQVHZS3RS-lEqEb-4 
+EDGE DloTywQVHZS3RS-lEqEb-15: DloTywQVHZS3RS-lEqEb-5 -> DloTywQVHZS3RS-lEqEb-7 
+EDGE DloTywQVHZS3RS-lEqEb-16: DloTywQVHZS3RS-lEqEb-4 -> DloTywQVHZS3RS-lEqEb-6 
+EDGE DloTywQVHZS3RS-lEqEb-17: DloTywQVHZS3RS-lEqEb-7 -> DloTywQVHZS3RS-lEqEb-8 
+EDGE DloTywQVHZS3RS-lEqEb-20: DloTywQVHZS3RS-lEqEb-7 -> DloTywQVHZS3RS-lEqEb-9 
+CELL -iIDuvgPshOxjMEXnW_2-1: 开票中
+CELL -iIDuvgPshOxjMEXnW_2-2: 开票失败
+CELL -iIDuvgPshOxjMEXnW_2-3: 重开中
+CELL -iIDuvgPshOxjMEXnW_2-4: 已开票
+EDGE -iIDuvgPshOxjMEXnW_2-5: DloTywQVHZS3RS-lEqEb-2 -> -iIDuvgPshOxjMEXnW_2-1 
+EDGE -iIDuvgPshOxjMEXnW_2-6: -iIDuvgPshOxjMEXnW_2-1 -> -iIDuvgPshOxjMEXnW_2-2 
+EDGE -iIDuvgPshOxjMEXnW_2-8: -iIDuvgPshOxjMEXnW_2-1 -> -iIDuvgPshOxjMEXnW_2-4 
+CELL -iIDuvgPshOxjMEXnW_2-12: 开票
+CELL -iIDuvgPshOxjMEXnW_2-14: 开票失败or取消开票
+CELL -iIDuvgPshOxjMEXnW_2-15: 完成
+EDGE -iIDuvgPshOxjMEXnW_2-21: -iIDuvgPshOxjMEXnW_2-4 -> DloTywQVHZS3RS-lEqEb-2 
+CELL -iIDuvgPshOxjMEXnW_2-22: 废弃
+EDGE -iIDuvgPshOxjMEXnW_2-25: DloTywQVHZS3RS-lEqEb-2 -> -iIDuvgPshOxjMEXnW_2-3 
+CELL -iIDuvgPshOxjMEXnW_2-28: 重开
+EDGE -iIDuvgPshOxjMEXnW_2-30: -iIDuvgPshOxjMEXnW_2-2 -> -iIDuvgPshOxjMEXnW_2-3 
+CELL -iIDuvgPshOxjMEXnW_2-31: 重开
+EDGE -iIDuvgPshOxjMEXnW_2-33: -iIDuvgPshOxjMEXnW_2-4 -> -iIDuvgPshOxjMEXnW_2-3 
+CELL -iIDuvgPshOxjMEXnW_2-34: 重开
+CELL -iIDuvgPshOxjMEXnW_2-37: 已取消
+CELL -iIDuvgPshOxjMEXnW_2-39: 已作废
+CELL -iIDuvgPshOxjMEXnW_2-40: 已取消
+CELL -iIDuvgPshOxjMEXnW_2-41: 已作废
+CELL -iIDuvgPshOxjMEXnW_2-43: 完成
+CELL -iIDuvgPshOxjMEXnW_2-44: 审核拒绝
+EDGE -iIDuvgPshOxjMEXnW_2-45: DloTywQVHZS3RS-lEqEb-4 -> None 
+CELL -iIDuvgPshOxjMEXnW_2-46: 取消
+CELL -iIDuvgPshOxjMEXnW_2-47: 冲红
+EDGE -iIDuvgPshOxjMEXnW_2-48: DloTywQVHZS3RS-lEqEb-8 -> -iIDuvgPshOxjMEXnW_2-41 
+CELL -iIDuvgPshOxjMEXnW_2-49: 废弃
+EDGE -iIDuvgPshOxjMEXnW_2-50: -iIDuvgPshOxjMEXnW_2-40 -> -iIDuvgPshOxjMEXnW_2-41 
+EDGE -iIDuvgPshOxjMEXnW_2-51: DloTywQVHZS3RS-lEqEb-6 -> -iIDuvgPshOxjMEXnW_2-41 
+CELL -iIDuvgPshOxjMEXnW_2-52: 拒绝
+CELL -iIDuvgPshOxjMEXnW_2-54: 拒绝
+CELL -iIDuvgPshOxjMEXnW_2-60: 订单
+CELL -iIDuvgPshOxjMEXnW_2-61: 订单开票状态机
+CELL -iIDuvgPshOxjMEXnW_2-62: 发票状态机

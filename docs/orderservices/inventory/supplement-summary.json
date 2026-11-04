@@ -1,0 +1,12 @@
+{
+  "Providers": 13,
+  "Consumers": 45,
+  "RpcPublicMethodCandidates": 147,
+  "MapperStatements": 0,
+  "MapperTableCandidates": 0,
+  "JavaSqlAnnotations": 21,
+  "LegacyModelFiles": 53,
+  "LegacyModelDeclaredFields": 1909,
+  "ResourceFiles": 82,
+  "DistinctJpaTableNames": 20
+}

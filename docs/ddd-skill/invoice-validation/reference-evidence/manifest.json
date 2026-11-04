@@ -1,0 +1,322 @@
+[
+  {
+    "id": "REF-01",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\发票系统功能.xmind",
+    "relative_source": "发票系统功能.xmind",
+    "sha256": "4620f7d899f0b2d82bc3fb2b4bd17de1fb24837dbf5cd698c370c421f2e677c4",
+    "extraction": "REF-01.txt",
+    "lines": 117
+  },
+  {
+    "id": "REF-02",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\发票逻辑.drawio",
+    "relative_source": "发票逻辑.drawio",
+    "sha256": "0d1af582c8c1d8fa1b615d40a6870586b648b59c4c46a0cf6f47c97a1c372ecf",
+    "extraction": "REF-02.txt",
+    "lines": 143
+  },
+  {
+    "id": "REF-03",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\发票.drawio",
+    "relative_source": "发票.drawio",
+    "sha256": "840da4a33f2fd08cd85033fe1c81d5f21d1fac9ea1088cebb38457d924f70b8b",
+    "extraction": "REF-03.txt",
+    "lines": 34
+  },
+  {
+    "id": "REF-04",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\发票架构.drawio",
+    "relative_source": "发票架构.drawio",
+    "sha256": "7d52422b1456751219d93a963b0226fde2105d202ac432606593e6d8abc3b1c7",
+    "extraction": "REF-04.txt",
+    "lines": 102
+  },
+  {
+    "id": "REF-05",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\前端接口\\前端接口Api.xlsx",
+    "relative_source": "前端接口\\前端接口Api.xlsx",
+    "sha256": "21f10ff8e13e3d8eff3425f9791fcbc2eace6b84f59c41ba26e11079bd58cdd6",
+    "extraction": "REF-05.txt",
+    "lines": 1
+  },
+  {
+    "id": "REF-06",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\开发规范\\2020-9-29框架说明.doc",
+    "relative_source": "开发规范\\2020-9-29框架说明.doc",
+    "sha256": "cbae9fcef8281f47081d6d9d1ae3f8e87103e37befc7b60c15be07bf643fe9f1",
+    "extraction": "REF-06.txt",
+    "lines": 115
+  },
+  {
+    "id": "REF-07",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0531\\发票管理平台\\充电订单发票申请.html",
+    "relative_source": "产品\\发票管理平台-0531\\发票管理平台\\充电订单发票申请.html",
+    "sha256": "0867946ece410ef96b5ab04ca7e2e35f3440af632916f07ba73ce5ba7ec5a526",
+    "extraction": "REF-07.txt",
+    "lines": 247
+  },
+  {
+    "id": "REF-08",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0531\\发票管理平台\\发票下载管理.html",
+    "relative_source": "产品\\发票管理平台-0531\\发票管理平台\\发票下载管理.html",
+    "sha256": "1cbc808cfffe1f3fc0e33b00b5eafe2cca650cde8e97462cb64299a0c2675667",
+    "extraction": "REF-08.txt",
+    "lines": 71
+  },
+  {
+    "id": "REF-09",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0531\\发票管理平台\\发票审核_-2.html",
+    "relative_source": "产品\\发票管理平台-0531\\发票管理平台\\发票审核_-2.html",
+    "sha256": "b082c09b764045f558f5826e1d8283da658787b8a8472b5f873f3bd14fb92971",
+    "extraction": "REF-09.txt",
+    "lines": 198
+  },
+  {
+    "id": "REF-10",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0531\\发票管理平台\\发票管理.html",
+    "relative_source": "产品\\发票管理平台-0531\\发票管理平台\\发票管理.html",
+    "sha256": "cf34fe180ebb195aa29a1812b1d0e5430f8a3b6882d55a2177a490669ee5e265",
+    "extraction": "REF-10.txt",
+    "lines": 1
+  },
+  {
+    "id": "REF-11",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0531\\发票管理平台\\权限管理.html",
+    "relative_source": "产品\\发票管理平台-0531\\发票管理平台\\权限管理.html",
+    "sha256": "d569d4f98051cf7c2809b50854969375f5d7b38be7446fe9d5991951c8124cae",
+    "extraction": "REF-11.txt",
+    "lines": 18
+  },
+  {
+    "id": "REF-12",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0531\\发票管理平台\\邮件发送管理.html",
+    "relative_source": "产品\\发票管理平台-0531\\发票管理平台\\邮件发送管理.html",
+    "sha256": "8a3460a75e502228cdb45d6a6111115e1fbb4b69a0346c6dc9d1689cf0203f37",
+    "extraction": "REF-12.txt",
+    "lines": 86
+  },
+  {
+    "id": "REF-13",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0601\\发票管理平台\\充电订单发票申请.html",
+    "relative_source": "产品\\发票管理平台-0601\\发票管理平台\\充电订单发票申请.html",
+    "sha256": "e337688f07433dd1c1e7d58e1775fb08762f44411667191875d102f8c5b8d12f",
+    "extraction": "REF-13.txt",
+    "lines": 248
+  },
+  {
+    "id": "REF-14",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0601\\发票管理平台\\发票下载管理.html",
+    "relative_source": "产品\\发票管理平台-0601\\发票管理平台\\发票下载管理.html",
+    "sha256": "dfd109677302f13aec125e44145647ddcc2e01221862abd481b57026532bc168",
+    "extraction": "REF-14.txt",
+    "lines": 71
+  },
+  {
+    "id": "REF-15",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0601\\发票管理平台\\发票审核_-2.html",
+    "relative_source": "产品\\发票管理平台-0601\\发票管理平台\\发票审核_-2.html",
+    "sha256": "2820d4931365559ac3a9fd6e71980403780221ee21c546b0a97b9f219254c175",
+    "extraction": "REF-15.txt",
+    "lines": 198
+  },
+  {
+    "id": "REF-16",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0601\\发票管理平台\\发票管理.html",
+    "relative_source": "产品\\发票管理平台-0601\\发票管理平台\\发票管理.html",
+    "sha256": "cf34fe180ebb195aa29a1812b1d0e5430f8a3b6882d55a2177a490669ee5e265",
+    "extraction": "REF-16.txt",
+    "lines": 1
+  },
+  {
+    "id": "REF-17",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0601\\发票管理平台\\权限管理.html",
+    "relative_source": "产品\\发票管理平台-0601\\发票管理平台\\权限管理.html",
+    "sha256": "d569d4f98051cf7c2809b50854969375f5d7b38be7446fe9d5991951c8124cae",
+    "extraction": "REF-17.txt",
+    "lines": 18
+  },
+  {
+    "id": "REF-18",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0601\\发票管理平台\\邮件发送管理.html",
+    "relative_source": "产品\\发票管理平台-0601\\发票管理平台\\邮件发送管理.html",
+    "sha256": "250807e4e7489307a2cd917d0661799e1c0dd137b8ffed9927b09b709a6dbc4a",
+    "extraction": "REF-18.txt",
+    "lines": 86
+  },
+  {
+    "id": "REF-19",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0604\\发票管理平台\\充电订单发票申请.html",
+    "relative_source": "产品\\发票管理平台-0604\\发票管理平台\\充电订单发票申请.html",
+    "sha256": "907f4cca69561efe716403d9ef7407b4e62eab27a69914a3bb065334e146832b",
+    "extraction": "REF-19.txt",
+    "lines": 254
+  },
+  {
+    "id": "REF-20",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0604\\发票管理平台\\发票下载管理.html",
+    "relative_source": "产品\\发票管理平台-0604\\发票管理平台\\发票下载管理.html",
+    "sha256": "6a9fcfe4ac61701700ba47c0019959413e22ccb9c76ec1c3554531aca2345cab",
+    "extraction": "REF-20.txt",
+    "lines": 76
+  },
+  {
+    "id": "REF-21",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0604\\发票管理平台\\发票审核_-2.html",
+    "relative_source": "产品\\发票管理平台-0604\\发票管理平台\\发票审核_-2.html",
+    "sha256": "13c9d7b5acdd623ea17eeb32f19663416e629534a8b9a95f1fcf5214078034ef",
+    "extraction": "REF-21.txt",
+    "lines": 199
+  },
+  {
+    "id": "REF-22",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0604\\发票管理平台\\发票管理.html",
+    "relative_source": "产品\\发票管理平台-0604\\发票管理平台\\发票管理.html",
+    "sha256": "cf34fe180ebb195aa29a1812b1d0e5430f8a3b6882d55a2177a490669ee5e265",
+    "extraction": "REF-22.txt",
+    "lines": 1
+  },
+  {
+    "id": "REF-23",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0604\\发票管理平台\\权限管理.html",
+    "relative_source": "产品\\发票管理平台-0604\\发票管理平台\\权限管理.html",
+    "sha256": "d569d4f98051cf7c2809b50854969375f5d7b38be7446fe9d5991951c8124cae",
+    "extraction": "REF-23.txt",
+    "lines": 18
+  },
+  {
+    "id": "REF-24",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-0604\\发票管理平台\\邮件发送管理.html",
+    "relative_source": "产品\\发票管理平台-0604\\发票管理平台\\邮件发送管理.html",
+    "sha256": "2738f73c901557defbab7175ab2d1deb0d8cb07dacf2dfcbef537805a10319ca",
+    "extraction": "REF-24.txt",
+    "lines": 90
+  },
+  {
+    "id": "REF-25",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-06042\\发票管理平台\\充电订单发票申请.html",
+    "relative_source": "产品\\发票管理平台-06042\\发票管理平台\\充电订单发票申请.html",
+    "sha256": "907f4cca69561efe716403d9ef7407b4e62eab27a69914a3bb065334e146832b",
+    "extraction": "REF-25.txt",
+    "lines": 254
+  },
+  {
+    "id": "REF-26",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-06042\\发票管理平台\\发票下载管理.html",
+    "relative_source": "产品\\发票管理平台-06042\\发票管理平台\\发票下载管理.html",
+    "sha256": "a97435cdb0f929f0db19984af0aba435059197b7c04c4f4a64c9f9716512860d",
+    "extraction": "REF-26.txt",
+    "lines": 83
+  },
+  {
+    "id": "REF-27",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-06042\\发票管理平台\\发票审核_-2.html",
+    "relative_source": "产品\\发票管理平台-06042\\发票管理平台\\发票审核_-2.html",
+    "sha256": "f4fffb3abfa7f2a91fc23f177c72758fb6f7c3ee40460ebbd7a2eead9c03ef8a",
+    "extraction": "REF-27.txt",
+    "lines": 206
+  },
+  {
+    "id": "REF-28",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-06042\\发票管理平台\\发票管理.html",
+    "relative_source": "产品\\发票管理平台-06042\\发票管理平台\\发票管理.html",
+    "sha256": "cf34fe180ebb195aa29a1812b1d0e5430f8a3b6882d55a2177a490669ee5e265",
+    "extraction": "REF-28.txt",
+    "lines": 1
+  },
+  {
+    "id": "REF-29",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-06042\\发票管理平台\\权限管理.html",
+    "relative_source": "产品\\发票管理平台-06042\\发票管理平台\\权限管理.html",
+    "sha256": "d569d4f98051cf7c2809b50854969375f5d7b38be7446fe9d5991951c8124cae",
+    "extraction": "REF-29.txt",
+    "lines": 18
+  },
+  {
+    "id": "REF-30",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-06042\\发票管理平台\\邮件发送管理.html",
+    "relative_source": "产品\\发票管理平台-06042\\发票管理平台\\邮件发送管理.html",
+    "sha256": "0ef94ae11633c57f80506da84ab40fffec19a023acdb875a16b00544d00e6289",
+    "extraction": "REF-30.txt",
+    "lines": 91
+  },
+  {
+    "id": "REF-31",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台原型\\新建文件夹 (2)\\充电订单发票申请.html",
+    "relative_source": "产品\\发票管理平台原型\\新建文件夹 (2)\\充电订单发票申请.html",
+    "sha256": "7715353181647adb302d19cdf61b09e082757324016333305e44a2b074f9bec3",
+    "extraction": "REF-31.txt",
+    "lines": 247
+  },
+  {
+    "id": "REF-32",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台原型\\新建文件夹 (2)\\发票下载管理.html",
+    "relative_source": "产品\\发票管理平台原型\\新建文件夹 (2)\\发票下载管理.html",
+    "sha256": "c98a375ab10de364e361bf63e9192b1dd15ade245ad30f57bfc1f69513825583",
+    "extraction": "REF-32.txt",
+    "lines": 71
+  },
+  {
+    "id": "REF-33",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台原型\\新建文件夹 (2)\\发票审核.html",
+    "relative_source": "产品\\发票管理平台原型\\新建文件夹 (2)\\发票审核.html",
+    "sha256": "b60461311c335f16fa4db67dbaa2253c2c9df7e9af862b7cf9fd7b46e80ce717",
+    "extraction": "REF-33.txt",
+    "lines": 226
+  },
+  {
+    "id": "REF-34",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台原型\\新建文件夹 (2)\\发票管理.html",
+    "relative_source": "产品\\发票管理平台原型\\新建文件夹 (2)\\发票管理.html",
+    "sha256": "cf34fe180ebb195aa29a1812b1d0e5430f8a3b6882d55a2177a490669ee5e265",
+    "extraction": "REF-34.txt",
+    "lines": 1
+  },
+  {
+    "id": "REF-35",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台原型\\新建文件夹 (2)\\权限管理.html",
+    "relative_source": "产品\\发票管理平台原型\\新建文件夹 (2)\\权限管理.html",
+    "sha256": "d569d4f98051cf7c2809b50854969375f5d7b38be7446fe9d5991951c8124cae",
+    "extraction": "REF-35.txt",
+    "lines": 18
+  },
+  {
+    "id": "REF-36",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台原型\\新建文件夹 (2)\\邮件发送管理.html",
+    "relative_source": "产品\\发票管理平台原型\\新建文件夹 (2)\\邮件发送管理.html",
+    "sha256": "ebce37441bd20a9e5bbd87c6d0d1d2a0426459f9619b3d37651c44e66d3559a0",
+    "extraction": "REF-36.txt",
+    "lines": 86
+  },
+  {
+    "id": "REF-37",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-06042\\发票管理平台\\发票列表-2.html",
+    "relative_source": "产品\\发票管理平台-06042\\发票管理平台\\发票列表-2.html",
+    "sha256": "5eb4f58a9f84f41d6000c80d7fe244c4925b962665e1e70a7557cb7ba4875351",
+    "extraction": "REF-37.txt",
+    "lines": 430
+  },
+  {
+    "id": "REF-38",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-06042\\发票管理平台\\用户开票方式管理.html",
+    "relative_source": "产品\\发票管理平台-06042\\发票管理平台\\用户开票方式管理.html",
+    "sha256": "c65e9a387da2b805965db2c1f3212ecaa4c63eab73f180b14ceb7aed2d560cc5",
+    "extraction": "REF-38.txt",
+    "lines": 211
+  },
+  {
+    "id": "REF-39",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-06042\\发票管理平台\\规则管理.html",
+    "relative_source": "产品\\发票管理平台-06042\\发票管理平台\\规则管理.html",
+    "sha256": "c63f6ef6d4a25c1328d171d91f7449d79b21c664b57e1bac8f1d8249083ed5d1",
+    "extraction": "REF-39.txt",
+    "lines": 1
+  },
+  {
+    "id": "REF-40",
+    "source": "E:\\work\\gxzd\\doc\\新发票系统\\产品\\发票管理平台-06042\\发票管理平台\\开票主体关系管理.html",
+    "relative_source": "产品\\发票管理平台-06042\\发票管理平台\\开票主体关系管理.html",
+    "sha256": "2a0a17ba003b5af87e5f983b548bf9dc2b5b72afc546c86300988c36530ecfcd",
+    "extraction": "REF-40.txt",
+    "lines": 146
+  }
+]

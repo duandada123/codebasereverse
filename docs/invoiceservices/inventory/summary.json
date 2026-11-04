@@ -1,0 +1,16 @@
+{
+  "SourcePath": "E:\\work\\gxzd\\invoiceservices",
+  "GeneratedAt": "2026-10-27T14:22:27.1617668+08:00",
+  "Modules": 10,
+  "JavaFiles": 898,
+  "ControllerEndpoints": 252,
+  "EntityMappings": 30,
+  "DeclaredEntityFields": 291,
+  "AutomaticTriggers": 62,
+  "Limitations": [
+    "静态正则索引，不代表编译、运行或逐功能语义验证",
+    "字段仅列实体本类声明；继承字段及物理列类型/约束待补证",
+    "SQL候选包含JPQL及动态SQL片段，不等同于已确认物理表",
+    "仅索引源码@Value键，不复制任何配置值"
+  ]
+}
