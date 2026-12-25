@@ -1,0 +1,17 @@
+﻿module,path,table,line
+ccic-evaluate-service,ccic-evaluate-service/脚本/生产/已执行/已执行脚本_20221115.sql,mbpm.busi_standard_group,43
+ccic-evaluate-service,ccic-evaluate-service/脚本/生产/未执行/未执行脚本.sql,busi_appraise_result_data_ext,6
+ccic-evaluate-service,ccic-evaluate-service/脚本/生产/未执行/未执行脚本.sql,busi_appraise_page_link,24
+ccic-evaluate-service,ccic-evaluate-service/脚本/生产/未执行/未执行脚本.sql,busi_mid_cert_safety_person,481
+ccic-evaluate-service,ccic-evaluate-service/脚本/生产/未执行/未执行脚本.sql,busi_mid_consulting_rating,640
+ccic-evaluate-service,ccic-evaluate-service/脚本/生产/未执行/未执行脚本.sql,busi_mid_exchange_rate,666
+ccic-evaluate-service,ccic-evaluate-service/脚本/生产/未执行/未执行脚本.sql,busi_mid_industry_structure,856
+ccic-evaluate-service,ccic-evaluate-service/脚本/生产/未执行/未执行脚本.sql,busi_mid_major_event_standard,878
+ccic-evaluate-service,ccic-evaluate-service/脚本/生产/未执行/未执行脚本.sql,busi_mid_project_person_allocation,897
+ccic-evaluate-service,ccic-evaluate-service/脚本/生产/未执行/未执行脚本.sql,busi_mid_project_rating,983
+data-intf-api,data-intf-api/sql/init_tables.sql,data_accept_record,24
+data-intf-api,data-intf-api/sql/init_tables.sql,data_push_record,49
+data-intf-api,data-intf-api/sql/init_tables.sql,ent_apply_accept_info,74
+data-intf-api,data-intf-api/sql/init_tables.sql,ent_apply_accept_record,97
+data-intf-api,data-intf-api/sql/init_tables.sql,ent_apply_results_push_info,111
+data-intf-api,data-intf-api/sql/init_tables.sql,ent_appraise_push_record,127

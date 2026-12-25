@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-05",
+  "phase": "D4 candidate pending review",
+  "result": "PASS",
+  "scope": "Static ID, reference, trace coverage, local link and basic diagram structure checks only",
+  "counts": {
+    "BC": 4,
+    "AG": 12,
+    "MAP": 8,
+    "TX": 8,
+    "D4V": 8,
+    "INV": 16,
+    "OBJ": 17,
+    "VAL": 7,
+    "BEH": 30,
+    "CONS": 9
+  },
+  "mermaid_blocks": 4,
+  "local_links_checked": 31,
+  "errors": [],
+  "not_verified": [
+    "business approval",
+    "Mermaid rendering",
+    "Java build",
+    "database transactions",
+    "MQ delivery",
+    "independent evaluation"
+  ],
+  "sha256": {
+    "requirements.md": "fa8de18478e19b050050359a57b6fc3ee4bc6e0aa3e5309f3c7a20c92e1f116a",
+    "objects-and-lifecycles.md": "0e1574614005689054d103c48eeaca3a3a09c0c22698a07eb01ddfd015f7e75b",
+    "behaviors-and-events.md": "6fa0c9651d9011b404fd952bdd2352af51df4f06f537e295561add8e51b4a58a",
+    "contexts-and-aggregates.md": "b9b0a624d6d2edfba782aa07002d7cbe71fe62bf9d5b49a29a039bae7afdd5d9",
+    "d4-review.md": "3552d9d1d6f47fdc1107f0ee73752f99fbde5bc41e3beaceaba3ae712f0ecacd",
+    "progress.md": "a40533a11aa47ca8f4b066065b525728bc703d9750997ae2a6463754232fbc3b",
+    "README.md": "9f09addb0e99749bde8951fa1f62ca5aca77f098e0f33e32681db5832e12b0b6",
+    "validation-plan.md": "a054d8c61fb425843c8cc3a3167b93f7b29183c929809b027f4d08e48187d43c"
+  },
+  "verifier_sha256": "3d33e6f3283035fe3a505f13ee6f6db4f34367ee214d762f2fe854052ed7b7b9"
+}

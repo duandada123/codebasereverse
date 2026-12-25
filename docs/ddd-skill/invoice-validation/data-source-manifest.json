@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-05",
+  "source_root": "E:\\work\\gxzd\\invoiceservices",
+  "tables": [
+    {
+      "table": "order_apply_change_record",
+      "entity": "OrderApplyChangeRecord",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\applyrecord\\OrderApplyChangeRecord.java",
+      "sha256": "31079aadfd325d942ffe460da02c6ee8d768e332d91c60b5d1e3ee1d578b56ce",
+      "declared_fields": 1
+    },
+    {
+      "table": "order_apply_invoice_item",
+      "entity": "OrderApplyInvoiceItem",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\applyrecord\\OrderApplyInvoiceItem.java",
+      "sha256": "8a98ad62f204a4e82b15684adea44e3fd99f55c319ce4f7ccec53f52b8fd9187",
+      "declared_fields": 11
+    },
+    {
+      "table": "order_apply_record",
+      "entity": "OrderApplyRecord",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\applyrecord\\OrderApplyRecord.java",
+      "sha256": "36a018d01ce2792f1bae83613e2f78e9819824070d689b3d9cbd70a0ae3ae1c1",
+      "declared_fields": 20
+    },
+    {
+      "table": "audit_log",
+      "entity": "AuditLog",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\audit\\AuditLog.java",
+      "sha256": "4582197ede6eed05c77ac580eea4f61a3b48dc9340cc71559fa641ac44a5b038",
+      "declared_fields": 9
+    },
+    {
+      "table": "config_dict",
+      "entity": "ConfigDict",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\configdict\\ConfigDict.java",
+      "sha256": "b0ab574af946d7d2e50b0decd4770f427fd73ee5594603e869266dfc4c99721d",
+      "declared_fields": 4
+    },
+    {
+      "table": "corp_subject",
+      "entity": "CorpSubject",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\corpsubject\\CorpSubject.java",
+      "sha256": "e13a873738ce2f0a0b547c6c35f294276b1762bf25d8730abfcad4a7c6933d14",
+      "declared_fields": 22
+    },
+    {
+      "table": "express_info",
+      "entity": "ExpressInfo",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\corpsubject\\ExpressInfo.java",
+      "sha256": "7ce45145c7ddf1bea79de92c9797bfe972b9a25b91d212f02ccead200e553184",
+      "declared_fields": 4
+    },
+    {
+      "table": "history_customer_info",
+      "entity": "HistoryCustomerInfo",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\historycustomer\\HistoryCustomerInfo.java",
+      "sha256": "976e812f1858fef1da3082cba40188e520adfbf3d5965b861b4e2a05c064ca00",
+      "declared_fields": 8
+    },
+    {
+      "table": "invoice_config",
+      "entity": "InvoiceConfig",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoiceconfig\\InvoiceConfig.java",
+      "sha256": "1e3f31efa87727c7228e8b37570ffcf89dd951391c12d206486861f80d536a1f",
+      "declared_fields": 6
+    },
+    {
+      "table": "invoice_rate",
+      "entity": "InvoiceRate",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoicerate\\InvoiceRate.java",
+      "sha256": "e730b6caba3c616c9133f944ef806dd665cbdb56f1927cd0dcc52a0733f8406e",
+      "declared_fields": 8
+    },
+    {
+      "table": "invoice_rate_item",
+      "entity": "InvoiceRateItem",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoicerate\\InvoiceRateItem.java",
+      "sha256": "e3b8c85c068b27f1dcfd5a629444cf23aebf1c31080e4ba7f1509647eb2da6bf",
+      "declared_fields": 9
+    },
+    {
+      "table": "invoice_audit_record",
+      "entity": "InvoiceAuditRecord",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoicerecord\\InvoiceAuditRecord.java",
+      "sha256": "0a82471d4881aebac414eb60b7107adf4232faf7e4f74e8282dc2fffd56f45dc",
+      "declared_fields": 4
+    },
+    {
+      "table": "invoice_change_record",
+      "entity": "InvoiceChangeRecord",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoicerecord\\InvoiceChangeRecord.java",
+      "sha256": "4553d14c8d9224a1c5595d887e4b107ecb12ef21f7de59bb7582949c78db8a65",
+      "declared_fields": 10
+    },
+    {
+      "table": "invoice_express_record",
+      "entity": "InvoiceExpressRecord",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoicerecord\\InvoiceExpressRecord.java",
+      "sha256": "6a46d2e5879bf3248b78582991a36a27df2121d7a67f63c50f411e9cd269fc9e",
+      "declared_fields": 10
+    },
+    {
+      "table": "invoice_order_rel",
+      "entity": "InvoiceOrderRel",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoicerecord\\InvoiceOrderRel.java",
+      "sha256": "67050e80d463a32c631f77a61306a689b221d53c20ed92cde9a202c6bdd7b0ee",
+      "declared_fields": 6
+    },
+    {
+      "table": "invoice_record",
+      "entity": "InvoiceRecord",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoicerecord\\InvoiceRecord.java",
+      "sha256": "01cc04f8adb6f49a3414310540735bbd42b143dc3f40f8b466ad4f4706007cc7",
+      "declared_fields": 40
+    },
+    {
+      "table": "invoice_record_item",
+      "entity": "InvoiceRecordItem",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoicerecord\\InvoiceRecordItem.java",
+      "sha256": "6898324212ef4ed0eb6e4d5776d33d0683bb226b2bca992b50c590148ab6d27e",
+      "declared_fields": 13
+    },
+    {
+      "table": "invoice_reopen_record",
+      "entity": "InvoiceReopenRecord",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoicerecord\\InvoiceReopenRecord.java",
+      "sha256": "f6089d619227c16f47f4994eaae524a95d2491529e7b1756b4c8d29cc04e2ef8",
+      "declared_fields": 4
+    },
+    {
+      "table": "invoice_result",
+      "entity": "InvoiceResult",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoicerecord\\InvoiceResult.java",
+      "sha256": "c704397fc3ead237caee7fff7bdb16a745f1f5d3f7d34806953470637bab857c",
+      "declared_fields": 4
+    },
+    {
+      "table": "sys_org",
+      "entity": "SysOrg",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\merchant\\SysOrg.java",
+      "sha256": "3abb79b0139aa7fd722891a6c87c92a48ad8712031a381affd78d2c137be7e32",
+      "declared_fields": 16
+    },
+    {
+      "table": "rate_config",
+      "entity": "RateConfig",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\rateconfig\\RateConfig.java",
+      "sha256": "9354df3b568fbfa3f1397c24d7c531cfd74908e6d1d71ce2a6e0271df14001e1",
+      "declared_fields": 11
+    },
+    {
+      "table": "request_record",
+      "entity": "RequestRecord",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\request\\RequestRecord.java",
+      "sha256": "c92710dcf3664c6fd96d3929c47c1f2428213b27e4f814928fc946c42bfe348f",
+      "declared_fields": 3
+    },
+    {
+      "table": "trade_subject_router",
+      "entity": "TradeSubjectRouter",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\traderouter\\TradeSubjectRouter.java",
+      "sha256": "832ef06ba59ab4caf6ecf5ff07c13199e5e78994b09347f5d68cc8b903319b78",
+      "declared_fields": 11
+    },
+    {
+      "table": "trade_subject",
+      "entity": "TradeSubject",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\tradesubject\\TradeSubject.java",
+      "sha256": "9f56f872a49b46d3799fcc5a1443658ad7a35c3a38f9ff21614f3969863f28a0",
+      "declared_fields": 2
+    },
+    {
+      "table": "user_invoice_router",
+      "entity": "UserInvoiceRouter",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\userrouter\\UserInvoiceRouter.java",
+      "sha256": "39f043041886555973eaf17d747c90339133499a74161369d5957c08e47f5e06",
+      "declared_fields": 14
+    },
+    {
+      "table": "invoice_apply_record",
+      "entity": "InvoiceApplyRecord",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-thirdsrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\third\\domain\\applyrecord\\InvoiceApplyRecord.java",
+      "sha256": "2b3358d2905fd66df2413b3ac9b301abfa17c83170f7c987dc91bb8114cda0a4",
+      "declared_fields": 5
+    },
+    {
+      "table": "email_config",
+      "entity": "EmailConfig",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-thirdsrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\third\\domain\\emailconfig\\EmailConfig.java",
+      "sha256": "a2681dd34babd4a7d7ed4f3e613818b9f13b820fb17ddceccedf84486139c92e",
+      "declared_fields": 5
+    },
+    {
+      "table": "email_record",
+      "entity": "EmailRecord",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-thirdsrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\third\\domain\\emailrecord\\EmailRecord.java",
+      "sha256": "a5960139316d26198c9868be18067a512b5b39f10c8e7d08c3ef8296a588c0c2",
+      "declared_fields": 13
+    },
+    {
+      "table": "invoice_info",
+      "entity": "InvoiceInfo",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-thirdsrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\third\\domain\\invoiceinfo\\InvoiceInfo.java",
+      "sha256": "9c9c5b7f701531d9477b350811d7cb535546544dc7dee5eb7bfb3ead35ff7b97",
+      "declared_fields": 13
+    },
+    {
+      "table": "log_record",
+      "entity": "LogRecord",
+      "source": "E:\\work\\gxzd\\invoiceservices\\gx-invoice-thirdsrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\third\\domain\\logrecord\\LogRecord.java",
+      "sha256": "8ae899ab904b3fa31656a24fe3d23a7ea00e8f82e8312d52754b7c439b709b86",
+      "declared_fields": 5
+    }
+  ],
+  "fields": 291,
+  "inventory_fields_match": true,
+  "limits": "Source declaration regex, not Java AST or production DDL; inherited fields excluded"
+}

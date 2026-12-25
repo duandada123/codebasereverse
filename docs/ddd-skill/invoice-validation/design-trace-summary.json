@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-05",
+  "use_cases": 18,
+  "scenarios": 46,
+  "scenarios_with_direct_AC": 16,
+  "scenarios_without_direct_AC": 30,
+  "acceptance_examples": 17,
+  "coverage_semantics": "UC-level rule/behavior/aggregate/implementation links repeat per scenario; not per-scenario semantic validation",
+  "rule_link_corrections": [
+    "BR-01 excluded from UC-01 configuration audit",
+    "BR-21 suggested for UC-02/04/05, remains D/U"
+  ],
+  "inputs_sha256": {
+    "requirements.md": "fa8de18478e19b050050359a57b6fc3ee4bc6e0aa3e5309f3c7a20c92e1f116a",
+    "behaviors-and-events.md": "6fa0c9651d9011b404fd952bdd2352af51df4f06f537e295561add8e51b4a58a",
+    "contexts-and-aggregates.md": "95229f412c97b242032ff87e3ada4fd0224c6899b994978860660b035c2a7aba",
+    "data-and-implementation.md": "d90db1650d392bbde51acfd8f18083ac7eabeb828cc2978c9c39588771a7fde3"
+  }
+}

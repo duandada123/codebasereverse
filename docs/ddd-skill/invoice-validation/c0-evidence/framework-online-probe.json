@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-06",
+  "snapshot": "C:\\Users\\63059\\AppData\\Local\\Temp\\invoice-c0-framework-hif8japi",
+  "source_commit": "5b333d5d24a162671773fd6c57317e06ed8f49ad",
+  "arguments": [
+    "-B",
+    "-pl",
+    "sz-commons,sz-boot-starters/sz-jpa-spring-boot-starter",
+    "-am",
+    "-DskipTests",
+    "compile",
+    "-Dmaven.wagon.http.connectionTimeout=10000",
+    "-Dmaven.wagon.http.readTimeout=10000"
+  ],
+  "offline": false,
+  "temporary_parent_path_adjustment": true,
+  "not_unmodified_baseline": true,
+  "exit_code": 0,
+  "timed_out": false,
+  "duration_seconds": 9.58,
+  "result": "ADJUSTED_PROBE_BUILD_SUCCESS",
+  "log_sanitization": "All repository URLs replaced"
+}

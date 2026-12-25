@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-06",
+  "phase": "C0 candidate pending confirmation; C1 not started",
+  "result": "PASS",
+  "scope": "C0 static references, recorded framework probe distinction and source fingerprints only",
+  "validation_plan_cases": 8,
+  "local_links_checked": 56,
+  "unmodified_framework_compile": "FAILED_PARENT_RELATIVE_PATH",
+  "adjusted_offline_compile": "FAILED_PUBLIC_DEPENDENCY_CACHE",
+  "adjusted_online_compile": "PASSED_COMMONS_AND_JPA_MINIMAL_REACTOR",
+  "source_commit": "5b333d5d24a162671773fd6c57317e06ed8f49ad",
+  "original_framework_clean": true,
+  "invoice_tests_executed": false,
+  "not_verified": [
+    "C0 business/implementation approval",
+    "codegen execution",
+    "all framework starters",
+    "invoice compilation or tests",
+    "production DDL",
+    "DB/MQ/SMTP business runtime"
+  ],
+  "errors": [],
+  "sha256": {
+    "c0-evidence/framework-baseline.json": "e2029f01ded602bb3b1d274516af13cad1fda10db6469e9074ff625eeda6cb8b",
+    "c0-evidence/framework-offline-build.log": "c0c65397b78a2d1a98c0e1a8a34d2687487dbffc4c693c29ff11698b9c2eebd9",
+    "c0-evidence/framework-online-probe.json": "951db4574608ef8bd1cf37dc60b108283b53cb1942eedb8909b9384e93a9de19",
+    "c0-evidence/framework-online-probe.log": "028156da5f4c7e51c2ee59dae604b24b7bbd3c3ac1a738cc9a9707cd2e2b2034",
+    "c0-evidence/framework-parent-path-probe.json": "48bba41ddf2a4e4e0f744869ecdcac5a21fd99c6ca497b81f297dafa389772ef",
+    "c0-evidence/framework-parent-path-probe.log": "615963a217499936317c30f454fe1c0c2371045b0bf821259d9834d8fad73fd1",
+    "c0-evidence/parent-relative-path-proposal.patch": "7280103d47147e8c37e6d77a401b69718c490fd0c6608895367079c232d7bda7",
+    "c0-implementation-map.md": "5c3af8a7cc479507a6e17f08a2400f241e658a672ea276e9f801d8067585611b",
+    "c0-review.md": "1e0765302abcf6aa1710bb74126f5434e35657b22cb1a3732802fa6a95bd5b9b",
+    "progress.md": "eb6de4454db272f7f7f075c160a48df11d6ca9f4db10c0d94d0692c416864827",
+    "README.md": "ca610610fafe7947d71657cbcabb9e73c0d3c27c29d16e4040d83a8ab668851b",
+    "validation-plan.md": "6a8c7e20c2f2462e43b99cd415ff8f73910eebe59ca03b94eaeb537a5d729eb7"
+  },
+  "source_sha256": {
+    "E:\\work\\gxzd\\invoiceservices\\pom-parent\\sz-boot-starters\\sz-jpa-spring-boot-starter\\src\\main\\java\\com\\sinogale\\jpa\\support\\BaseJpaAggregate.java": "7e981f06c97a365663357ba056e44582334ee4040dfed7f886a6ca5d7c48786c",
+    "E:\\work\\gxzd\\invoiceservices\\pom-parent\\sz-boot-starters\\sz-jpa-spring-boot-starter\\src\\main\\java\\com\\sinogale\\jpa\\support\\BaseRepository.java": "a0d094954a18459ef23cdf25b60616a626ab38e8b49200c7614214524d3f6d10",
+    "E:\\work\\gxzd\\invoiceservices\\pom-parent\\sz-codegen\\src\\main\\java\\com\\sinogale\\codegen\\BaseGenProcessor.java": "98da26610e74d4a8f219d686dfe5e570b8f0cd41d92dca4bc61a79331fcc4bc0",
+    "E:\\work\\gxzd\\invoiceservices\\pom-parent\\sz-commons\\src\\main\\java\\com\\sinogale\\common\\exception\\BusinessException.java": "e2111da3fcea160588b03351867fbb8e447bdca90119e324760387a8a7f6dd4c",
+    "E:\\work\\gxzd\\invoiceservices\\gx-invoice-centersrv\\src\\main\\java\\com\\sgcc\\ywzt\\invoice\\domain\\invoicerecord\\InvoiceRecord.java": "01cc04f8adb6f49a3414310540735bbd42b143dc3f40f8b466ad4f4706007cc7"
+  },
+  "script_sha256": {
+    "check_invoice_c0_baseline.py": "c775a71025e2dd95a8434af35ce5197fd8dd44bd22b07c8d55fd2b42aa7ca4fe",
+    "verify_invoice_c0.py": "041920a32bbf4a506479853221edb4c52c74063f73a28997c8fbbb19d32205c9"
+  }
+}

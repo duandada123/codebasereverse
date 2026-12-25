@@ -1,0 +1,64 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] pom-parent                                                         [pom]
+[INFO] sz-boot-starters                                                   [pom]
+[INFO] sz-commons                                                         [jar]
+[INFO] sz-jpa-spring-boot-starter                                         [jar]
+[INFO] 
+[INFO] ----------------------< com.sinogale:pom-parent >-----------------------
+[INFO] Building pom-parent 2.0.0-SNAPSHOT                                 [1/4]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] -------------------< com.sinogale:sz-boot-starters >--------------------
+[INFO] Building sz-boot-starters 1.0.0-SNAPSHOT                           [2/4]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] ----------------------< com.sinogale:sz-commons >-----------------------
+[INFO] Building sz-commons 1.0.0-SNAPSHOT                                 [3/4]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.1.0:resources (default-resources) @ sz-commons ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory C:\Users\63059\AppData\Local\Temp\invoice-c0-framework-hif8japi\sz-commons\src\main\resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ sz-commons ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --------------< com.sinogale:sz-jpa-spring-boot-starter >---------------
+[INFO] Building sz-jpa-spring-boot-starter 1.0.0-SNAPSHOT                 [4/4]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central: <repository-url>
+[INFO] Downloaded from central: <repository-url> (0 B at 0 B/s)
+[INFO] Downloading from central: <repository-url>
+[INFO] Downloaded from central: <repository-url> (0 B at 0 B/s)
+[INFO] Downloading from central: <repository-url>
+[INFO] Downloaded from central: <repository-url> (0 B at 0 B/s)
+[INFO] Downloading from central: <repository-url>
+[INFO] Downloaded from central: <repository-url> (0 B at 0 B/s)
+[INFO] Downloading from central: <repository-url>
+[INFO] Downloaded from central: <repository-url> (0 B at 0 B/s)
+[INFO] 
+[INFO] --- maven-resources-plugin:3.1.0:resources (default-resources) @ sz-jpa-spring-boot-starter ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory C:\Users\63059\AppData\Local\Temp\invoice-c0-framework-hif8japi\sz-boot-starters\sz-jpa-spring-boot-starter\src\main\resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ sz-jpa-spring-boot-starter ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 6 source files to C:\Users\63059\AppData\Local\Temp\invoice-c0-framework-hif8japi\sz-boot-starters\sz-jpa-spring-boot-starter\target\classes
+[INFO] /C:/Users/63059/AppData/Local/Temp/invoice-c0-framework-hif8japi/sz-boot-starters/sz-jpa-spring-boot-starter/src/main/java/com/sinogale/jpa/support/BaseJpaService.java: C:\Users\63059\AppData\Local\Temp\invoice-c0-framework-hif8japi\sz-boot-starters\sz-jpa-spring-boot-starter\src\main\java\com\sinogale\jpa\support\BaseJpaService.javaʹ����δ�����򲻰�ȫ�Ĳ�����
+[INFO] /C:/Users/63059/AppData/Local/Temp/invoice-c0-framework-hif8japi/sz-boot-starters/sz-jpa-spring-boot-starter/src/main/java/com/sinogale/jpa/support/BaseJpaService.java: �й���ϸ��Ϣ, ��ʹ�� -Xlint:unchecked ���±��롣
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] pom-parent 2.0.0-SNAPSHOT .......................... SUCCESS [  0.003 s]
+[INFO] sz-boot-starters 1.0.0-SNAPSHOT .................... SUCCESS [  0.001 s]
+[INFO] sz-commons 1.0.0-SNAPSHOT .......................... SUCCESS [  0.544 s]
+[INFO] sz-jpa-spring-boot-starter 1.0.0-SNAPSHOT .......... SUCCESS [  7.166 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 8.343 s
+[INFO] Finished at: 2026-11-06T08:48:52+08:00
+[INFO] ------------------------------------------------------------------------

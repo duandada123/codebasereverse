@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-06",
+  "source_commit": "5b333d5d24a162671773fd6c57317e06ed8f49ad",
+  "snapshot": "C:\\Users\\63059\\AppData\\Local\\Temp\\invoice-c0-framework-hif8japi",
+  "changes_in_temporary_copy_only": [
+    "sz-commons/pom.xml parent.relativePath",
+    "sz-codegen/pom.xml parent.relativePath"
+  ],
+  "arguments": [
+    "-o",
+    "-B",
+    "-pl",
+    "sz-commons,sz-boot-starters/sz-jpa-spring-boot-starter",
+    "-am",
+    "-DskipTests",
+    "compile"
+  ],
+  "offline": true,
+  "exit_code": 1,
+  "duration_seconds": 5.45,
+  "timed_out": false,
+  "result": "ADJUSTED_PROBE_NOT_BUILT",
+  "source_worktree_unchanged": true,
+  "not_unmodified_baseline": true
+}

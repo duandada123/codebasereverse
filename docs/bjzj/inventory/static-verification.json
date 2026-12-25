@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-09",
+  "checks": "file and inventory reconciliation, source hashes, source references, documentation links",
+  "source_files": 1282,
+  "java_files": 1158,
+  "document_links": 321,
+  "csv_counts": {
+    "source-files.csv": 1282,
+    "java-assets.csv": 1158,
+    "interfaces.csv": 122,
+    "automatic-entries.csv": 23,
+    "data-access-candidates.csv": 88,
+    "table-candidates.csv": 2208,
+    "field-candidates.csv": 1599,
+    "config-keys.csv": 704,
+    "pom-dependencies.csv": 116,
+    "rule-classes.csv": 562,
+    "rule-comparison.csv": 253,
+    "ddl-tables.csv": 16,
+    "ddl-fields.csv": 145
+  },
+  "errors": [],
+  "scope": "static inventory only",
+  "source_semantic_model_status": "in-progress",
+  "runtime_tests": "not-run"
+}

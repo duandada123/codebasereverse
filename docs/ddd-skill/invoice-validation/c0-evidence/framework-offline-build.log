@@ -1,0 +1,19 @@
+[INFO] Scanning for projects...
+[ERROR] [ERROR] Some problems were encountered while processing the POMs:
+[FATAL] Non-resolvable parent POM for com.sinogale:sz-codegen:1.0.0-SNAPSHOT: Could not find artifact com.sinogale:pom-parent:pom:2.0.0-SNAPSHOT and 'parent.relativePath' points at wrong local POM @ line 5, column 13
+[FATAL] Non-resolvable parent POM for com.sinogale:sz-commons:1.0.0-SNAPSHOT: Could not find artifact com.sinogale:pom-parent:pom:2.0.0-SNAPSHOT and 'parent.relativePath' points at wrong local POM @ line 5, column 13
+ @ 
+[ERROR] The build could not read 2 projects -> [Help 1]
+[ERROR]   
+[ERROR]   The project com.sinogale:sz-codegen:1.0.0-SNAPSHOT (C:\Users\63059\AppData\Local\Temp\invoice-c0-framework-hif8japi\sz-codegen\pom.xml) has 1 error
+[ERROR]     Non-resolvable parent POM for com.sinogale:sz-codegen:1.0.0-SNAPSHOT: Could not find artifact com.sinogale:pom-parent:pom:2.0.0-SNAPSHOT and 'parent.relativePath' points at wrong local POM @ line 5, column 13 -> [Help 2]
+[ERROR]   
+[ERROR]   The project com.sinogale:sz-commons:1.0.0-SNAPSHOT (C:\Users\63059\AppData\Local\Temp\invoice-c0-framework-hif8japi\sz-commons\pom.xml) has 1 error
+[ERROR]     Non-resolvable parent POM for com.sinogale:sz-commons:1.0.0-SNAPSHOT: Could not find artifact com.sinogale:pom-parent:pom:2.0.0-SNAPSHOT and 'parent.relativePath' points at wrong local POM @ line 5, column 13 -> [Help 2]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] <repository-url>
+[ERROR] [Help 2] <repository-url>

@@ -1,0 +1,15 @@
+{
+  "source_container": "E:\\work\\gxzd\\发票\\gx-invoice-centersrv\\gx-invoice-centersrv\\lib\\invoice-centersrv.jar",
+  "nested_entry": "BOOT-INF/lib/gx-jpa-spring-boot-starter-1.0-SNAPSHOT.jar",
+  "nested_sha256": "dcbd911dbb53130d1d1ed4073657311938dd85a209d22d28c133c6ed5ba989e0",
+  "class_sha256": {
+    "com/bjgxzd/jpa/support/BaseJpaAggregate.class": "34b354e2f75a503f073e25d36fec140dfad12a4f290d2e9b9ec5608c8e2b3299",
+    "com/bjgxzd/jpa/support/BaseJpaService$Creator.class": "f2a7411a962126f0175d2a231c625be045dbd52c641820d97fa9fb1c925c7957",
+    "com/bjgxzd/jpa/support/BaseJpaService$Updater.class": "0c403d534b2dd803bd07e75c91cda55159d90ac12b0381f9ca8a0fdaff278a2d"
+  },
+  "tool": "javap JDK 1.8.0_361; read-only class inspection",
+  "evidence_sha256": {
+    "gx-base-aggregate.javap.txt": "4a62428b24ab1faf797730e8c1630298fefd0af73599a552a0e648edd8caa2b2",
+    "gx-base-service.javap.txt": "68fe0952435febf5a81a8c0d12e7422517e6a93ba675da89f622f66c3861d20c"
+  }
+}

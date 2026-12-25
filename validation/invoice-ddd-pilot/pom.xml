@@ -1,0 +1,11 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.sinogale.pilot</groupId>
+    <artifactId>invoice-ddd-pilot</artifactId>
+    <version>0.1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>framework</module>
+        <module>invoice-approval-pilot</module>
+    </modules>
+</project>

@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-05",
+  "phase": "D6 candidate pending review; C0 not started",
+  "result": "PASS",
+  "scope": "Static source links, UC-level trace coverage, acceptance counts, historical snapshot and skill sync only",
+  "use_cases": 18,
+  "scenarios": 46,
+  "behaviors_linked": 30,
+  "aggregates_linked": 12,
+  "rules_linked": 26,
+  "direct_AC_examples": 17,
+  "scenarios_with_direct_AC": 16,
+  "scenarios_without_direct_AC": 30,
+  "definitions": {
+    "REV": 8,
+    "BLK": 9,
+    "SLC": 4,
+    "SV": 8
+  },
+  "skill_files_compared": 8,
+  "local_links_checked": 60,
+  "errors": [],
+  "not_verified": [
+    "business approval",
+    "per-scenario semantic correctness",
+    "independent behavioral evaluation",
+    "Mermaid renderer",
+    "Java build",
+    "production DDL",
+    "DB/MQ/SMTP runtime"
+  ],
+  "sha256": {
+    "design-review-and-handoff.md": "7753cdd322ef4f3288bb8ea93ef6d274c18c98746d1487422dc7ad02ae296d95",
+    "d6-review.md": "25b8090a5fe2c15b9b03528a9978796412a6d2bfb2f810d395a8f80c8343e8c2",
+    "progress.md": "7153203edde8668cfa46cfa6827b6929c54bd54ebf2876619c2462ad11c60ae6",
+    "README.md": "d32b600a0df0f34fe5eb0e3418067186f034bd7bf3aae7ddf401e953179b4165",
+    "validation-plan.md": "d21c52e5c1a85982a83f91181565b9ea255f8be6b82edfad25c162a38326bcde",
+    "contexts-and-aggregates.md": "95229f412c97b242032ff87e3ada4fd0224c6899b994978860660b035c2a7aba",
+    "requirements.md": "fa8de18478e19b050050359a57b6fc3ee4bc6e0aa3e5309f3c7a20c92e1f116a",
+    "behaviors-and-events.md": "6fa0c9651d9011b404fd952bdd2352af51df4f06f537e295561add8e51b4a58a",
+    "data-and-implementation.md": "d90db1650d392bbde51acfd8f18083ac7eabeb828cc2978c9c39588771a7fde3",
+    "design-trace.csv": "cad3dba7e68a0d9fb3ef9817170dd037c8b2fe3cb354cf5c02caebffa255781c",
+    "design-trace-summary.json": "33f3ecf6a1e6c54b15cc0fcdcc266684cb990ab1b717e2b9b12d888cf9bf8846"
+  },
+  "skill_model_review_sha256": "07289d8994e6c301c3e531e048672176c429dafa7aa13c58987b6165c4ba073a",
+  "script_sha256": {
+    "build_invoice_d6_trace.py": "66ba8be2e96c123b10b24dd89926346693e8cc3659c0ea4d140e1daae784c15f",
+    "verify_invoice_d6.py": "a291ed890ffc027f81e41f2d3e26688068843adaa2dfb5e67dab88fc65d9e004"
+  }
+}

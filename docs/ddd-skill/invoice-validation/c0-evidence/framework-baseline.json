@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-06",
+  "source": "E:\\work\\gxzd\\invoiceservices\\pom-parent",
+  "commit": "5b333d5d24a162671773fd6c57317e06ed8f49ad",
+  "snapshot": "C:\\Users\\63059\\AppData\\Local\\Temp\\invoice-c0-framework-hif8japi",
+  "tracked_files_copied": 184,
+  "source_worktree_unchanged": true,
+  "source_initially_clean": true,
+  "maven": "D:\\apache-maven-3.5.3\\bin\\mvn.cmd",
+  "arguments": [
+    "-o",
+    "-B",
+    "-pl",
+    "sz-commons,sz-boot-starters/sz-jpa-spring-boot-starter",
+    "-am",
+    "-DskipTests",
+    "compile"
+  ],
+  "offline": true,
+  "timed_out": false,
+  "exit_code": 1,
+  "duration_seconds": 2.08,
+  "result": "BASELINE_NOT_BUILT",
+  "scope": "Unmodified framework compile attempt only; no invoice code or integration tests",
+  "log_sanitization": "All repository URLs replaced; artifact coordinates and error categories retained",
+  "pom_sha256": {
+    "pom.xml": "d23ab8be69cd50125de9868675c2044557a5d069489b76b259e5a90ba759237b",
+    "sz-boot-starters/pom.xml": "83c41eb25301087334d9a728579f193e828087cec1271322ae4b3e2fb69d6636",
+    "sz-boot-starters/sz-admin-spring-boot-starter/pom.xml": "31461befc7cd450d941fab6e7beba4fee914d163ecdb12e6448786975a585730",
+    "sz-boot-starters/sz-dwsdk-boot-starter/pom.xml": "522ec3388487e830d9c75fa592ef1da80ac93411bbba15f53afd4d1e25d892d4",
+    "sz-boot-starters/sz-jpa-spring-boot-starter/pom.xml": "648f35da8aa4d94fe5db77a1dcfb9e832d043812beff8a9b9bed46fa0993fb93",
+    "sz-boot-starters/sz-legacy-security-spring-boot-starter/pom.xml": "b57f24d62f1b8c4c9d2177890a2e4bc77453dd93ba9ef6fad05985fa90e8143b",
+    "sz-boot-starters/sz-mqmix-boot-starter/pom.xml": "e7aeb12afadb69ad83d6c1ad2b8c5322159cb664e3ee5daf10a081132f859fac",
+    "sz-boot-starters/sz-nacos-spring-boot-starter/pom.xml": "8e033aa8db8c5c6aeb78fe5fb66bf234300d2b6fd181cf8178cf50185afab211",
+    "sz-boot-starters/sz-redisson-boot-starter/pom.xml": "318f9b99c4313361ac7ff96498f202ccb77850ed756377b7d3786173ff704d41",
+    "sz-boot-starters/sz-security-boot-starter/pom.xml": "5b20fffe160a8effe4989f8f355fe1a6954774106c7cdbf5269002aaad5092ef",
+    "sz-boot-starters/sz-security-spring-boot-webflux-starter/pom.xml": "599cabc441b585df32d59e5ff4c492d2833780b465fce03507608d0cc474ea48",
+    "sz-boot-starters/sz-web-spring-boot-starter/pom.xml": "3e54ce5c9db5ea45f79f81204a73b54ea958d451115b381355fb544a19d8bd68",
+    "sz-codegen/pom.xml": "6074243a251d41e1203512b9bcd8dcffe121829cb08c53cef316e6339f29b918",
+    "sz-commons/pom.xml": "e5d0f42c607621c6b6c7af01ff04a854fd340c0697d90586691b81ac975b8831"
+  }
+}

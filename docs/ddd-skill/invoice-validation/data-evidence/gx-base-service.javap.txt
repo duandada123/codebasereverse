@@ -1,0 +1,392 @@
+Compiled from "BaseJpaService.java"
+public class com.bjgxzd.jpa.support.BaseJpaService$Creator<T, ID> {
+  private final org.springframework.data.repository.CrudRepository<T, ID> repository;
+
+  private T t;
+
+  private java.util.function.Consumer<T> successCallback;
+
+  private java.util.function.Consumer<? super java.lang.Throwable> errorCallback;
+
+  final com.bjgxzd.jpa.support.BaseJpaService this$0;
+
+  public com.bjgxzd.jpa.support.BaseJpaService$Creator(org.springframework.data.repository.CrudRepository<T, ID>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #1                  // Field this$0:Lcom/bjgxzd/jpa/support/BaseJpaService;
+       5: aload_0
+       6: invokespecial #2                  // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: invokedynamic #3,  0              // InvokeDynamic #0:accept:()Ljava/util/function/Consumer;
+      15: putfield      #4                  // Field successCallback:Ljava/util/function/Consumer;
+      18: aload_0
+      19: invokedynamic #5,  0              // InvokeDynamic #1:accept:()Ljava/util/function/Consumer;
+      24: putfield      #6                  // Field errorCallback:Ljava/util/function/Consumer;
+      27: aload_0
+      28: aload_2
+      29: putfield      #7                  // Field repository:Lorg/springframework/data/repository/CrudRepository;
+      32: return
+
+  public com.bjgxzd.jpa.support.BaseJpaService$Creator<T, ID> create(java.util.function.Supplier<T>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokeinterface #8,  1            // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+       7: putfield      #9                  // Field t:Ljava/lang/Object;
+      10: aload_0
+      11: areturn
+
+  public com.bjgxzd.jpa.support.BaseJpaService$Creator<T, ID> init(java.util.function.Consumer<T>);
+    Code:
+       0: aload_1
+       1: invokestatic  #10                 // Method java/util/Objects.nonNull:(Ljava/lang/Object;)Z
+       4: ldc           #11                 // String entity must supply
+       6: invokestatic  #12                 // Method com/google/common/base/Preconditions.checkArgument:(ZLjava/lang/Object;)V
+       9: aload_1
+      10: aload_0
+      11: getfield      #9                  // Field t:Ljava/lang/Object;
+      14: invokeinterface #13,  2           // InterfaceMethod java/util/function/Consumer.accept:(Ljava/lang/Object;)V
+      19: aload_0
+      20: areturn
+
+  public com.bjgxzd.jpa.support.BaseJpaService$Creator<T, ID> sucCallback(java.util.function.Consumer<T>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #4                  // Field successCallback:Ljava/util/function/Consumer;
+       5: aload_0
+       6: areturn
+
+  public com.bjgxzd.jpa.support.BaseJpaService$Creator<T, ID> errorCallback(java.util.function.Consumer<? super java.lang.Throwable>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #6                  // Field errorCallback:Ljava/util/function/Consumer;
+       5: aload_0
+       6: areturn
+
+  public java.util.Optional<T> execute();
+    Code:
+       0: aload_0
+       1: getfield      #1                  // Field this$0:Lcom/bjgxzd/jpa/support/BaseJpaService;
+       4: aload_0
+       5: getfield      #9                  // Field t:Ljava/lang/Object;
+       8: ldc           #14                 // class com/bjgxzd/common/validator/CreateGroup
+      10: invokestatic  #15                 // Method com/bjgxzd/jpa/support/BaseJpaService.access$100:(Lcom/bjgxzd/jpa/support/BaseJpaService;Ljava/lang/Object;Ljava/lang/Class;)V
+      13: aload_0
+      14: invokedynamic #16,  0             // InvokeDynamic #2:apply:(Lcom/bjgxzd/jpa/support/BaseJpaService$Creator;)Lio/vavr/CheckedFunction0;
+      19: invokestatic  #17                 // Method io/vavr/control/Try.of:(Lio/vavr/CheckedFunction0;)Lio/vavr/control/Try;
+      22: aload_0
+      23: getfield      #4                  // Field successCallback:Ljava/util/function/Consumer;
+      26: invokevirtual #18                 // Method io/vavr/control/Try.onSuccess:(Ljava/util/function/Consumer;)Lio/vavr/control/Try;
+      29: aload_0
+      30: getfield      #6                  // Field errorCallback:Ljava/util/function/Consumer;
+      33: invokevirtual #19                 // Method io/vavr/control/Try.onFailure:(Ljava/util/function/Consumer;)Lio/vavr/control/Try;
+      36: invokevirtual #20                 // Method io/vavr/control/Try.getOrNull:()Ljava/lang/Object;
+      39: astore_1
+      40: aload_1
+      41: invokestatic  #21                 // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+      44: areturn
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    Code:
+       0: aload_0
+       1: invokevirtual #22                 // Method java/lang/invoke/SerializedLambda.getImplMethodName:()Ljava/lang/String;
+       4: astore_1
+       5: iconst_m1
+       6: istore_2
+       7: aload_1
+       8: invokevirtual #23                 // Method java/lang/String.hashCode:()I
+      11: lookupswitch  { // 1
+
+             928176614: 28
+               default: 39
+          }
+      28: aload_1
+      29: ldc           #24                 // String lambda$execute$f5ff8523$1
+      31: invokevirtual #25                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      34: ifeq          39
+      37: iconst_0
+      38: istore_2
+      39: iload_2
+      40: lookupswitch  { // 1
+
+                     0: 60
+               default: 143
+          }
+      60: aload_0
+      61: invokevirtual #26                 // Method java/lang/invoke/SerializedLambda.getImplMethodKind:()I
+      64: bipush        7
+      66: if_icmpne     143
+      69: aload_0
+      70: invokevirtual #27                 // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceClass:()Ljava/lang/String;
+      73: ldc           #28                 // String io/vavr/CheckedFunction0
+      75: invokevirtual #29                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      78: ifeq          143
+      81: aload_0
+      82: invokevirtual #30                 // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodName:()Ljava/lang/String;
+      85: ldc           #31                 // String apply
+      87: invokevirtual #29                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      90: ifeq          143
+      93: aload_0
+      94: invokevirtual #32                 // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodSignature:()Ljava/lang/String;
+      97: ldc           #33                 // String ()Ljava/lang/Object;
+      99: invokevirtual #29                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     102: ifeq          143
+     105: aload_0
+     106: invokevirtual #34                 // Method java/lang/invoke/SerializedLambda.getImplClass:()Ljava/lang/String;
+     109: ldc           #35                 // String com/bjgxzd/jpa/support/BaseJpaService$Creator
+     111: invokevirtual #29                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     114: ifeq          143
+     117: aload_0
+     118: invokevirtual #36                 // Method java/lang/invoke/SerializedLambda.getImplMethodSignature:()Ljava/lang/String;
+     121: ldc           #33                 // String ()Ljava/lang/Object;
+     123: invokevirtual #29                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     126: ifeq          143
+     129: aload_0
+     130: iconst_0
+     131: invokevirtual #37                 // Method java/lang/invoke/SerializedLambda.getCapturedArg:(I)Ljava/lang/Object;
+     134: checkcast     #38                 // class com/bjgxzd/jpa/support/BaseJpaService$Creator
+     137: invokedynamic #16,  0             // InvokeDynamic #2:apply:(Lcom/bjgxzd/jpa/support/BaseJpaService$Creator;)Lio/vavr/CheckedFunction0;
+     142: areturn
+     143: new           #39                 // class java/lang/IllegalArgumentException
+     146: dup
+     147: ldc           #40                 // String Invalid lambda deserialization
+     149: invokespecial #41                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+     152: athrow
+
+  private java.lang.Object lambda$execute$f5ff8523$1() throws java.lang.Throwable;
+    Code:
+       0: aload_0
+       1: getfield      #7                  // Field repository:Lorg/springframework/data/repository/CrudRepository;
+       4: aload_0
+       5: getfield      #9                  // Field t:Ljava/lang/Object;
+       8: invokeinterface #42,  2           // InterfaceMethod org/springframework/data/repository/CrudRepository.save:(Ljava/lang/Object;)Ljava/lang/Object;
+      13: areturn
+
+  private static void lambda$new$1(java.lang.Throwable);
+    Code:
+       0: aload_0
+       1: invokevirtual #43                 // Method java/lang/Throwable.printStackTrace:()V
+       4: return
+
+  private static void lambda$new$0(java.lang.Object);
+    Code:
+       0: invokestatic  #44                 // Method com/bjgxzd/jpa/support/BaseJpaService.access$200:()Lorg/slf4j/Logger;
+       3: ldc           #45                 // String save success
+       5: invokeinterface #46,  2           // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;)V
+      10: return
+}
+Compiled from "BaseJpaService.java"
+public class com.bjgxzd.jpa.support.BaseJpaService$Updater<T, ID> {
+  private final org.springframework.data.repository.CrudRepository<T, ID> repository;
+
+  private T entity;
+
+  private java.util.function.Consumer<T> successCallback;
+
+  private java.util.function.Consumer<? super java.lang.Throwable> errorCallback;
+
+  final com.bjgxzd.jpa.support.BaseJpaService this$0;
+
+  private com.bjgxzd.jpa.support.BaseJpaService$Updater(org.springframework.data.repository.CrudRepository<T, ID>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #2                  // Field this$0:Lcom/bjgxzd/jpa/support/BaseJpaService;
+       5: aload_0
+       6: invokespecial #3                  // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: invokedynamic #4,  0              // InvokeDynamic #0:accept:()Ljava/util/function/Consumer;
+      15: putfield      #5                  // Field successCallback:Ljava/util/function/Consumer;
+      18: aload_0
+      19: invokedynamic #6,  0              // InvokeDynamic #1:accept:()Ljava/util/function/Consumer;
+      24: putfield      #7                  // Field errorCallback:Ljava/util/function/Consumer;
+      27: aload_0
+      28: aload_2
+      29: putfield      #8                  // Field repository:Lorg/springframework/data/repository/CrudRepository;
+      32: return
+
+  public com.bjgxzd.jpa.support.BaseJpaService$Updater<T, ID> loadById(ID);
+    Code:
+       0: aload_1
+       1: invokestatic  #9                  // Method java/util/Objects.nonNull:(Ljava/lang/Object;)Z
+       4: ldc           #10                 // String id is null
+       6: invokestatic  #11                 // Method com/google/common/base/Preconditions.checkArgument:(ZLjava/lang/Object;)V
+       9: aload_0
+      10: getfield      #8                  // Field repository:Lorg/springframework/data/repository/CrudRepository;
+      13: aload_1
+      14: invokeinterface #12,  2           // InterfaceMethod org/springframework/data/repository/CrudRepository.findById:(Ljava/lang/Object;)Ljava/util/Optional;
+      19: astore_2
+      20: aload_0
+      21: aload_2
+      22: aload_0
+      23: getfield      #13                 // Field entity:Ljava/lang/Object;
+      26: invokevirtual #14                 // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      29: putfield      #13                 // Field entity:Ljava/lang/Object;
+      32: aload_0
+      33: areturn
+
+  public com.bjgxzd.jpa.support.BaseJpaService$Updater<T, ID> load(java.util.function.Supplier<T>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokeinterface #15,  1           // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+       7: putfield      #13                 // Field entity:Ljava/lang/Object;
+      10: aload_0
+      11: areturn
+
+  public com.bjgxzd.jpa.support.BaseJpaService$Updater<T, ID> update(java.util.function.Consumer<T>);
+    Code:
+       0: aload_0
+       1: getfield      #13                 // Field entity:Ljava/lang/Object;
+       4: invokestatic  #9                  // Method java/util/Objects.nonNull:(Ljava/lang/Object;)Z
+       7: ldc           #16                 // String entity is null
+       9: invokestatic  #11                 // Method com/google/common/base/Preconditions.checkArgument:(ZLjava/lang/Object;)V
+      12: aload_1
+      13: aload_0
+      14: getfield      #13                 // Field entity:Ljava/lang/Object;
+      17: invokeinterface #17,  2           // InterfaceMethod java/util/function/Consumer.accept:(Ljava/lang/Object;)V
+      22: aload_0
+      23: areturn
+
+  public com.bjgxzd.jpa.support.BaseJpaService$Updater<T, ID> sucCallback(java.util.function.Consumer<T>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #5                  // Field successCallback:Ljava/util/function/Consumer;
+       5: aload_0
+       6: areturn
+
+  public com.bjgxzd.jpa.support.BaseJpaService$Updater<T, ID> errorCallback(java.util.function.Consumer<? super java.lang.Throwable>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #7                  // Field errorCallback:Ljava/util/function/Consumer;
+       5: aload_0
+       6: areturn
+
+  public java.util.Optional<T> execute();
+    Code:
+       0: aload_0
+       1: getfield      #2                  // Field this$0:Lcom/bjgxzd/jpa/support/BaseJpaService;
+       4: aload_0
+       5: getfield      #13                 // Field entity:Ljava/lang/Object;
+       8: ldc           #18                 // class com/bjgxzd/common/validator/UpdateGroup
+      10: invokestatic  #19                 // Method com/bjgxzd/jpa/support/BaseJpaService.access$100:(Lcom/bjgxzd/jpa/support/BaseJpaService;Ljava/lang/Object;Ljava/lang/Class;)V
+      13: aload_0
+      14: invokedynamic #20,  0             // InvokeDynamic #2:apply:(Lcom/bjgxzd/jpa/support/BaseJpaService$Updater;)Lio/vavr/CheckedFunction0;
+      19: invokestatic  #21                 // Method io/vavr/control/Try.of:(Lio/vavr/CheckedFunction0;)Lio/vavr/control/Try;
+      22: aload_0
+      23: getfield      #5                  // Field successCallback:Ljava/util/function/Consumer;
+      26: invokevirtual #22                 // Method io/vavr/control/Try.onSuccess:(Ljava/util/function/Consumer;)Lio/vavr/control/Try;
+      29: aload_0
+      30: getfield      #7                  // Field errorCallback:Ljava/util/function/Consumer;
+      33: invokevirtual #23                 // Method io/vavr/control/Try.onFailure:(Ljava/util/function/Consumer;)Lio/vavr/control/Try;
+      36: invokevirtual #24                 // Method io/vavr/control/Try.getOrNull:()Ljava/lang/Object;
+      39: astore_1
+      40: aload_1
+      41: invokestatic  #25                 // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+      44: areturn
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    Code:
+       0: aload_0
+       1: invokevirtual #26                 // Method java/lang/invoke/SerializedLambda.getImplMethodName:()Ljava/lang/String;
+       4: astore_1
+       5: iconst_m1
+       6: istore_2
+       7: aload_1
+       8: invokevirtual #27                 // Method java/lang/String.hashCode:()I
+      11: lookupswitch  { // 1
+
+             928176614: 28
+               default: 39
+          }
+      28: aload_1
+      29: ldc           #28                 // String lambda$execute$f5ff8523$1
+      31: invokevirtual #29                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      34: ifeq          39
+      37: iconst_0
+      38: istore_2
+      39: iload_2
+      40: lookupswitch  { // 1
+
+                     0: 60
+               default: 143
+          }
+      60: aload_0
+      61: invokevirtual #30                 // Method java/lang/invoke/SerializedLambda.getImplMethodKind:()I
+      64: bipush        7
+      66: if_icmpne     143
+      69: aload_0
+      70: invokevirtual #31                 // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceClass:()Ljava/lang/String;
+      73: ldc           #32                 // String io/vavr/CheckedFunction0
+      75: invokevirtual #33                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      78: ifeq          143
+      81: aload_0
+      82: invokevirtual #34                 // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodName:()Ljava/lang/String;
+      85: ldc           #35                 // String apply
+      87: invokevirtual #33                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      90: ifeq          143
+      93: aload_0
+      94: invokevirtual #36                 // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodSignature:()Ljava/lang/String;
+      97: ldc           #37                 // String ()Ljava/lang/Object;
+      99: invokevirtual #33                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     102: ifeq          143
+     105: aload_0
+     106: invokevirtual #38                 // Method java/lang/invoke/SerializedLambda.getImplClass:()Ljava/lang/String;
+     109: ldc           #39                 // String com/bjgxzd/jpa/support/BaseJpaService$Updater
+     111: invokevirtual #33                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     114: ifeq          143
+     117: aload_0
+     118: invokevirtual #40                 // Method java/lang/invoke/SerializedLambda.getImplMethodSignature:()Ljava/lang/String;
+     121: ldc           #37                 // String ()Ljava/lang/Object;
+     123: invokevirtual #33                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     126: ifeq          143
+     129: aload_0
+     130: iconst_0
+     131: invokevirtual #41                 // Method java/lang/invoke/SerializedLambda.getCapturedArg:(I)Ljava/lang/Object;
+     134: checkcast     #42                 // class com/bjgxzd/jpa/support/BaseJpaService$Updater
+     137: invokedynamic #20,  0             // InvokeDynamic #2:apply:(Lcom/bjgxzd/jpa/support/BaseJpaService$Updater;)Lio/vavr/CheckedFunction0;
+     142: areturn
+     143: new           #43                 // class java/lang/IllegalArgumentException
+     146: dup
+     147: ldc           #44                 // String Invalid lambda deserialization
+     149: invokespecial #45                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+     152: athrow
+
+  private java.lang.Object lambda$execute$f5ff8523$1() throws java.lang.Throwable;
+    Code:
+       0: aload_0
+       1: getfield      #8                  // Field repository:Lorg/springframework/data/repository/CrudRepository;
+       4: aload_0
+       5: getfield      #13                 // Field entity:Ljava/lang/Object;
+       8: invokeinterface #46,  2           // InterfaceMethod org/springframework/data/repository/CrudRepository.save:(Ljava/lang/Object;)Ljava/lang/Object;
+      13: areturn
+
+  private static void lambda$new$1(java.lang.Throwable);
+    Code:
+       0: invokestatic  #47                 // Method com/bjgxzd/jpa/support/BaseJpaService.access$200:()Lorg/slf4j/Logger;
+       3: aload_0
+       4: invokevirtual #48                 // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
+       7: invokeinterface #49,  2           // InterfaceMethod org/slf4j/Logger.error:(Ljava/lang/String;)V
+      12: return
+
+  private static void lambda$new$0(java.lang.Object);
+    Code:
+       0: invokestatic  #47                 // Method com/bjgxzd/jpa/support/BaseJpaService.access$200:()Lorg/slf4j/Logger;
+       3: aload_0
+       4: invokevirtual #50                 // Method java/lang/Object.toString:()Ljava/lang/String;
+       7: invokeinterface #51,  2           // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;)V
+      12: return
+
+  com.bjgxzd.jpa.support.BaseJpaService$Updater(com.bjgxzd.jpa.support.BaseJpaService, org.springframework.data.repository.CrudRepository, com.bjgxzd.jpa.support.BaseJpaService$1);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #1                  // Method "<init>":(Lcom/bjgxzd/jpa/support/BaseJpaService;Lorg/springframework/data/repository/CrudRepository;)V
+       6: return
+}

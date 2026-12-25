@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-09",
+  "source": "C:\\Users\\63059\\Downloads\\bjzj\\bjzj",
+  "language": "zh-CN",
+  "status": "in-progress",
+  "parser": "词法候选清单，尚未完成所有功能与物理数据库的语义归属",
+  "exclusions": {
+    ".idea": "IDE元数据",
+    ".git": "版本控制内部文件",
+    "target": "构建产物",
+    "node_modules": "第三方依赖"
+  },
+  "counts": {
+    "source-files.csv": 1282,
+    "java-assets.csv": 1158,
+    "interfaces.csv": 122,
+    "automatic-entries.csv": 23,
+    "data-access-candidates.csv": 88,
+    "table-candidates.csv": 2208,
+    "field-candidates.csv": 1599,
+    "config-keys.csv": 704,
+    "pom-dependencies.csv": 116,
+    "rule-classes.csv": 562,
+    "rule-comparison.csv": 253,
+    "ddl-tables.csv": 16,
+    "ddl-fields.csv": 145
+  },
+  "modules": {
+    "ccic-demo": {
+      "files": 386,
+      "java": 345,
+      "provider_routes": 0,
+      "client_routes": 0,
+      "automatic_entries": 1
+    },
+    "ccic-evaluate-job": {
+      "files": 47,
+      "java": 34,
+      "provider_routes": 5,
+      "client_routes": 0,
+      "automatic_entries": 7
+    },
+    "ccic-evaluate-service": {
+      "files": 595,
+      "java": 570,
+      "provider_routes": 13,
+      "client_routes": 0,
+      "automatic_entries": 8
+    },
+    "ccic-evaluate-service-api": {
+      "files": 19,
+      "java": 16,
+      "provider_routes": 0,
+      "client_routes": 7,
+      "automatic_entries": 0
+    },
+    "data-certificate-api": {
+      "files": 184,
+      "java": 158,
+      "provider_routes": 66,
+      "client_routes": 26,
+      "automatic_entries": 3
+    },
+    "data-intf-api": {
+      "files": 49,
+      "java": 35,
+      "provider_routes": 5,
+      "client_routes": 0,
+      "automatic_entries": 3
+    },
+    "根目录元数据": {
+      "files": 2,
+      "java": 0,
+      "provider_routes": 0,
+      "client_routes": 0,
+      "automatic_entries": 0
+    }
+  },
+  "rule_families": {
+    "ccic-demo/architecture1": 68,
+    "ccic-demo/architecture2": 72,
+    "ccic-demo/architecture3": 69,
+    "ccic-demo/base": 11,
+    "ccic-demo/template": 33,
+    "ccic-demo/universal": 44,
+    "ccic-evaluate-service/rule": 12,
+    "ccic-evaluate-service/architecture1": 68,
+    "ccic-evaluate-service/architecture2": 72,
+    "ccic-evaluate-service/architecture3": 69,
+    "ccic-evaluate-service/universal": 44
+  }
+}

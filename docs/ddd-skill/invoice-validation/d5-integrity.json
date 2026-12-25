@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-05",
+  "phase": "D5 candidate pending review",
+  "result": "PASS",
+  "scope": "Static source correspondence, type/name inventory, trace and local references only",
+  "tables": 30,
+  "declared_fields": 291,
+  "base_aggregate_entities": 29,
+  "behavior_coverage": 30,
+  "aggregate_coverage": 12,
+  "definitions": {
+    "DM": 12,
+    "IDX": 12,
+    "GAP": 8,
+    "IM": 13,
+    "EC": 5,
+    "D5V": 8
+  },
+  "mermaid_blocks": 4,
+  "er_diagrams": 2,
+  "er_field_references_checked": 76,
+  "local_links_checked": 81,
+  "errors": [],
+  "not_verified": [
+    "business approval",
+    "production DDL",
+    "Mermaid rendering",
+    "Java build",
+    "DB concurrency/transactions",
+    "MQ/SMTP runtime",
+    "independent evaluation"
+  ],
+  "sha256": {
+    "data-and-implementation.md": "d90db1650d392bbde51acfd8f18083ac7eabeb828cc2978c9c39588771a7fde3",
+    "data-dictionary.md": "85b58b5cd03138397d4357ae320daff7c887a242453ddafc9c9b1018805c7281",
+    "d5-review.md": "27eb8c058d0e9438104344cdc37e08dcc7db69308aec0c6101c76bf2f44f1905",
+    "progress.md": "f75924d8839d7a12c4ff154d4f76d3046951dd0df0790182c0c8fe956756e103",
+    "README.md": "eaa478639bd5c93e510089d39d799f2fc528b28e1143d886f7ba26da17dfbf91",
+    "validation-plan.md": "9509390dd8aaa117ea78096637b0c3d5d8777b60a4796806b0e074ceb844ec51",
+    "data-fields.csv": "6b330fe9b4b9fbb2fd6267fb605691cc427db712f47726c45f21cdd8f4c6e281",
+    "data-source-manifest.json": "f8740ed1c487e6fe1c649ac06b0ba4536744011e62d40aa9bd1f19bb83d5f206",
+    "data-evidence/framework-evidence.json": "aa523d1ccead0385d08479a9e29e52ea3aa11694bb987a119117b7b65e37cae6"
+  },
+  "scripts_sha256": {
+    "extract_invoice_data_dictionary.py": "840e69aff5984c21155ddce508aea91ea620d78b940398ad9366eb17092d2bbd",
+    "verify_invoice_d5.py": "8e3122ed63dc409f2bdc76272724e25ddaf863326a41cd7b89125ac18b335e5f"
+  }
+}
