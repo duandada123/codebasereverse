@@ -1,0 +1,17 @@
+{
+  "baseline": "standalone-demo-v1",
+  "values": {
+    "packageSuffix": "demo.shelf",
+    "entity": "Shelf"
+  },
+  "files": [
+    {
+      "template": "entity.java.tpl",
+      "path": "src/main/java/{{packagePath}}/{{entity}}.java"
+    },
+    {
+      "template": "store.java.tpl",
+      "path": "src/main/java/{{packagePath}}/{{entity}}Store.java"
+    }
+  ]
+}

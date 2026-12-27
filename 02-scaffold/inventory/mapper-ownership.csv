@@ -1,0 +1,8 @@
+﻿工程,实体,实体相对位置,GenMapper 所在行,对应接口,接口存在,映射方法声明数
+ph-invoice-centersrv,OrderApplyChangeRecord,src/main/java/com/sgcc/ywzt/invoice/domain/applyrecord/OrderApplyChangeRecord.java,20,src/main/java/com/sgcc/ywzt/invoice/domain/applyrecord/mapper/OrderApplyChangeRecordMapper.java,True,0
+ph-invoice-centersrv,TradeSubject,src/main/java/com/sgcc/ywzt/invoice/domain/tradesubject/TradeSubject.java,20,src/main/java/com/sgcc/ywzt/invoice/domain/tradesubject/mapper/TradeSubjectMapper.java,True,0
+ph-order-coresrv,CardTradeDetail,src/main/java/com/bjzdph/ordercore/domain/echarge/cardtrade/CardTradeDetail.java,16,src/main/java/com/bjzdph/ordercore/domain/echarge/cardtrade/mapper/CardTradeDetailMapper.java,True,0
+ph-order-coresrv,ErrorConfig,src/main/java/com/bjzdph/ordercore/domain/echarge/errorconfig/ErrorConfig.java,17,src/main/java/com/bjzdph/ordercore/domain/echarge/errorconfig/mapper/ErrorConfigMapper.java,True,0
+ph-order-coresrv,InvoiceRecord,src/main/java/com/bjzdph/ordercore/domain/echarge/invoicerecord/InvoiceRecord.java,17,src/main/java/com/bjzdph/ordercore/domain/echarge/invoicerecord/mapper/InvoiceRecordMapper.java,True,0
+ph-order-coresrv,EchargeOrderException,src/main/java/com/bjzdph/ordercore/domain/echarge/orderexception/EchargeOrderException.java,17,src/main/java/com/bjzdph/ordercore/domain/echarge/orderexception/mapper/EchargeOrderExceptionMapper.java,True,0
+ph-order-coresrv,OrderLifeCycleLog,src/main/java/com/bjzdph/ordercore/domain/echarge/orderlog/OrderLifeCycleLog.java,16,src/main/java/com/bjzdph/ordercore/domain/echarge/orderlog/mapper/OrderLifeCycleLogMapper.java,True,0

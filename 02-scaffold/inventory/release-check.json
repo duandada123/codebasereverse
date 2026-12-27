@@ -1,0 +1,40 @@
+{
+  "zipSha256": "412e49a2f4b3bde5570a305b19521ddf3e2612a035535f72dff3d9787193550d",
+  "checks": [
+    "quick_validate",
+    "zip CRC",
+    "bundled plans and templates match asset sources",
+    "preview leaves directory absent",
+    "second apply unchanged",
+    "conflict preserves pom and creates no files",
+    "invalid package rejected",
+    "demo creates 2 files"
+  ],
+  "build": "mvn -B -o package",
+  "plans": {
+    "jar": {
+      "artifact": "trial-service.jar",
+      "tests": [
+        {
+          "name": "com.zdph.trial.TrialApplicationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        }
+      ]
+    },
+    "war": {
+      "artifact": "trial-service.war",
+      "tests": [
+        {
+          "name": "com.example.trial.TrialApplicationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        }
+      ]
+    }
+  }
+}

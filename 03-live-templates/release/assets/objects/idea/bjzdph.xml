@@ -1,0 +1,286 @@
+<templateSet group="bjzdph">
+  <template name="ph-entity" value="import com.bjzdph.jpa.support.BaseJpaAggregate;&#10;import javax.persistence.Entity;&#10;import javax.persistence.Table;&#10;import lombok.Data;&#10;&#10;@Entity&#10;@Table(name = &quot;$tableName$&quot;)&#10;@Data&#10;public class $entity$ extends BaseJpaAggregate {&#10;    $END$&#10;}" description="ph-entity" toReformat="true" toShortenFQNames="true">
+    <variable name="tableName" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-rep" value="import com.bjzdph.jpa.support.BaseRepository;&#10;import $domain$.$entity$;&#10;&#10;public interface $entity$Repository extends BaseRepository&lt;$entity$, Long&gt; {&#10;}" description="ph-rep" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-service" value="public interface I$entity$Service {&#10;$END$&#10;}" description="ph-service" toReformat="true" toShortenFQNames="true">
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-impl" value="import $domain$.repository.$entity$Repository;&#10;import com.bjzdph.jpa.support.BaseJpaService;&#10;import org.springframework.stereotype.Service;&#10;&#10;@Service&#10;public class $entity$ServiceImpl extends BaseJpaService implements I$entity$Service {&#10;    private final $entity$Repository $camelEntity$Repository;&#10;&#10;    public $entity$ServiceImpl($entity$Repository $camelEntity$Repository) {&#10;        this.$camelEntity$Repository = $camelEntity$Repository;&#10;    }&#10;&#10;$END$&#10;}" description="ph-impl" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-controller" value="import $domain$.application.I$entity$Service;&#10;import org.springframework.web.bind.annotation.RequestMapping;&#10;import org.springframework.web.bind.annotation.RestController;&#10;&#10;@RestController&#10;@RequestMapping(&quot;$route$&quot;)&#10;public class $entity$Controller {&#10;    private final I$entity$Service $camelEntity$Service;&#10;&#10;    public $entity$Controller(I$entity$Service $camelEntity$Service) {&#10;        this.$camelEntity$Service = $camelEntity$Service;&#10;    }&#10;&#10;$END$&#10;}" description="ph-controller" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="route" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-service-findById" value="$domain$.vo.$entity$Vo findById(Long id);" description="ph-service-findById" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-impl-findById" value="@Override&#10;@org.springframework.transaction.annotation.Transactional(readOnly = true)&#10;public $domain$.vo.$entity$Vo findById(Long id) {&#10;    return new $domain$.vo.$entity$Vo($camelEntity$Repository.findById(id)&#10;            .orElseThrow(() -&gt; new com.bjzdph.common.exception.BusinessException(com.bjzdph.common.constants.ErrorCode.NOT_FIND_ERROR)));&#10;}" description="ph-impl-findById" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-controller-findById" value="@org.springframework.web.bind.annotation.GetMapping(&quot;findById/{id}&quot;)&#10;public com.bjzdph.common.model.OpenAPIResponse&lt;$domain$.vo.$entity$Vo&gt; findById(@org.springframework.web.bind.annotation.PathVariable(&quot;id&quot;) Long id) {&#10;    return com.bjzdph.common.model.OpenAPIResponse.success($camelEntity$Service.findById(id));&#10;}" description="ph-controller-findById" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-service-findByPage" value="org.springframework.data.domain.Page&lt;$domain$.vo.$entity$Vo&gt; findByPage(com.bjzdph.common.model.PageRequestWrapper&lt;$domain$.query.$entity$Query&gt; query);" description="ph-service-findByPage" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-impl-findByPage" value="@Override&#10;@org.springframework.transaction.annotation.Transactional(readOnly = true)&#10;public org.springframework.data.domain.Page&lt;$domain$.vo.$entity$Vo&gt; findByPage(com.bjzdph.common.model.PageRequestWrapper&lt;$domain$.query.$entity$Query&gt; query) {&#10;    if (query == null || query.getPage() == null || query.getPage() &lt; 1 || query.getPageSize() &lt; 1) {&#10;        throw new IllegalArgumentException(&quot;Invalid page or page size&quot;);&#10;    }&#10;    $domain$.Q$entity$ root = new $domain$.Q$entity$(&quot;$camelEntity$&quot;);&#10;    com.querydsl.core.types.Predicate condition = $predicate$;&#10;    org.springframework.data.domain.PageRequest page = org.springframework.data.domain.PageRequest.of(query.getPage() - 1, query.getPageSize(), $sort$);&#10;    return $camelEntity$Repository.findAll(condition, page).map($domain$.vo.$entity$Vo::new);&#10;}" description="ph-impl-findByPage" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <variable name="predicate" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="sort" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-controller-findByPage" value="@org.springframework.web.bind.annotation.PostMapping(&quot;findByPage&quot;)&#10;public com.bjzdph.common.model.OpenAPIResponse&lt;org.springframework.data.domain.Page&lt;$domain$.vo.$entity$Vo&gt;&gt; findByPage(@org.springframework.web.bind.annotation.RequestBody com.bjzdph.common.model.PageRequestWrapper&lt;$domain$.query.$entity$Query&gt; query) {&#10;    return com.bjzdph.common.model.OpenAPIResponse.success($camelEntity$Service.findByPage(query));&#10;}" description="ph-controller-findByPage" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-service-create" value="Long create$entity$($domain$.dto.$entity$Dto dto);" description="ph-service-create" toReformat="true" toShortenFQNames="true">
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-impl-create" value="@Override&#10;@org.springframework.transaction.annotation.Transactional&#10;public Long create$entity$($domain$.dto.$entity$Dto dto) {&#10;    return doCreate($camelEntity$Repository)&#10;            .create(() -&gt; $domain$.mapper.$entity$Mapper.INSTANCE.dtoToEntity(dto))&#10;            .execute()&#10;            .orElseThrow(() -&gt; new IllegalStateException(&quot;Create $entity$ failed&quot;))&#10;            .getId();&#10;}" description="ph-impl-create" toReformat="true" toShortenFQNames="true">
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-controller-create" value="@org.springframework.web.bind.annotation.PostMapping(&quot;create&quot;)&#10;public com.bjzdph.common.model.OpenAPIResponse&lt;Long&gt; create(@org.springframework.web.bind.annotation.RequestBody $domain$.dto.$entity$Dto dto) {&#10;    return com.bjzdph.common.model.OpenAPIResponse.success($camelEntity$Service.create$entity$(dto));&#10;}" description="ph-controller-create" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-service-update" value="void update$entity$($domain$.updater.$entity$Updater updater);" description="ph-service-update" toReformat="true" toShortenFQNames="true">
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-impl-update" value="@Override&#10;@org.springframework.transaction.annotation.Transactional&#10;public void update$entity$($domain$.updater.$entity$Updater updater) {&#10;    doUpdate($camelEntity$Repository)&#10;            .loadById(updater.getId())&#10;            .update(entity -&gt; updater.update$entity$(entity))&#10;            .execute()&#10;            .orElseThrow(() -&gt; new IllegalStateException(&quot;Update $entity$ failed&quot;));&#10;}" description="ph-impl-update" toReformat="true" toShortenFQNames="true">
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-controller-update" value="@org.springframework.web.bind.annotation.PostMapping(&quot;update&quot;)&#10;public com.bjzdph.common.model.OpenAPIResponse&lt;String&gt; update(@org.springframework.web.bind.annotation.RequestBody $domain$.updater.$entity$Updater updater) {&#10;    $camelEntity$Service.update$entity$(updater);&#10;    return com.bjzdph.common.model.OpenAPIResponse.success(com.bjzdph.common.constants.ErrorCode.SUCCESS.getName());&#10;}" description="ph-controller-update" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-service-valid" value="void valid$entity$(Long id);" description="ph-service-valid" toReformat="true" toShortenFQNames="true">
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-impl-valid" value="@Override&#10;@org.springframework.transaction.annotation.Transactional&#10;public void valid$entity$(Long id) {&#10;    doUpdate($camelEntity$Repository)&#10;            .loadById(id)&#10;            .update(entity -&gt; entity.$validAction$())&#10;            .execute()&#10;            .orElseThrow(() -&gt; new IllegalStateException(&quot;valid $entity$ failed&quot;));&#10;}" description="ph-impl-valid" toReformat="true" toShortenFQNames="true">
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <variable name="validAction" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-controller-valid" value="@org.springframework.web.bind.annotation.PostMapping(&quot;valid/{id}&quot;)&#10;public com.bjzdph.common.model.OpenAPIResponse&lt;String&gt; valid(@org.springframework.web.bind.annotation.PathVariable(&quot;id&quot;) Long id) {&#10;    $camelEntity$Service.valid$entity$(id);&#10;    return com.bjzdph.common.model.OpenAPIResponse.success(com.bjzdph.common.constants.ErrorCode.SUCCESS.getName());&#10;}" description="ph-controller-valid" toReformat="true" toShortenFQNames="true">
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-service-invalid" value="void invalid$entity$(Long id);" description="ph-service-invalid" toReformat="true" toShortenFQNames="true">
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-impl-invalid" value="@Override&#10;@org.springframework.transaction.annotation.Transactional&#10;public void invalid$entity$(Long id) {&#10;    doUpdate($camelEntity$Repository)&#10;            .loadById(id)&#10;            .update(entity -&gt; entity.$invalidAction$())&#10;            .execute()&#10;            .orElseThrow(() -&gt; new IllegalStateException(&quot;invalid $entity$ failed&quot;));&#10;}" description="ph-impl-invalid" toReformat="true" toShortenFQNames="true">
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <variable name="invalidAction" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-controller-invalid" value="@org.springframework.web.bind.annotation.PostMapping(&quot;invalid/{id}&quot;)&#10;public com.bjzdph.common.model.OpenAPIResponse&lt;String&gt; invalid(@org.springframework.web.bind.annotation.PathVariable(&quot;id&quot;) Long id) {&#10;    $camelEntity$Service.invalid$entity$(id);&#10;    return com.bjzdph.common.model.OpenAPIResponse.success(com.bjzdph.common.constants.ErrorCode.SUCCESS.getName());&#10;}" description="ph-controller-invalid" toReformat="true" toShortenFQNames="true">
+    <variable name="camelEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-gen-dto" value="@com.bjzdph.codegen.dto.GenDto(pkgName = &quot;$domain$.dto&quot;)" description="ph-gen-dto" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="currentPackage()" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-gen-vo" value="@com.bjzdph.codegen.vo.GenVo(pkgName = &quot;$domain$.vo&quot;)" description="ph-gen-vo" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="currentPackage()" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-gen-query" value="@com.bjzdph.codegen.query.GenQuery(pkgName = &quot;$domain$.query&quot;)" description="ph-gen-query" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="currentPackage()" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-gen-updater" value="@com.bjzdph.codegen.updater.GenUpdater(pkgName = &quot;$domain$.updater&quot;)" description="ph-gen-updater" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="currentPackage()" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-gen-mapper" value="@com.bjzdph.codegen.mapper.GenMapper(pkgName = &quot;$domain$.mapper&quot;)" description="ph-gen-mapper" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="currentPackage()" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-mapper-dtoToEntity" value="$domain$.$entity$ dtoToEntity($domain$.dto.$entity$Dto dto);" description="ph-mapper-dtoToEntity" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-mapper-entityToVo" value="$domain$.vo.$entity$Vo entityToVo($domain$.$entity$ entity);" description="ph-mapper-entityToVo" toReformat="true" toShortenFQNames="true">
+    <variable name="domain" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="iv" value="@IgnoreVo" description="iv" toReformat="true" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ic" value="@IgnoreUpdater&#10;@IgnoreDto" description="ic" toReformat="true" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="fd" value="@FieldDesc(name = &quot;$name$&quot;)" description="fd" toReformat="true" toShortenFQNames="true">
+    <variable name="name" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-enum" value="public enum $name$ implements BaseEnum&lt;$name$&gt; {&#10;  &#10;  $first$(1, &quot;name&quot;);&#10;&#10;  $name$(Integer code, String name) {&#10;    this.code = code;&#10;    this.name = name;&#10;  }&#10;&#10;  private Integer code;&#10;  private String name;&#10;&#10;  @Override&#10;  public Integer getCode() {&#10;    return this.code;&#10;  }&#10;&#10;  @Override&#10;  public String getName() {&#10;    return this.name;&#10;  }&#10;&#10;  public static Optional&lt;$name$&gt; of(Integer code) {&#10;    return Optional.ofNullable(BaseEnum.parseByCode($name$.class, code));&#10;  }&#10;&#10;}" description="ph-enum" toReformat="true" toShortenFQNames="true">
+    <variable name="name" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="first" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ph-converter" value="import javax.persistence.AttributeConverter;&#10;&#10;public class $entity$Converter implements AttributeConverter&lt;$entity$,Integer&gt; {&#10;&#10;  @Override&#10;  public Integer convertToDatabaseColumn($entity$ $lowCase$) {&#10;    return $lowCase$.getCode();&#10;  }&#10;&#10;  @Override&#10;  public $entity$ convertToEntityAttribute(Integer code) {&#10;    return $entity$.of(code).orElse(null);&#10;  }&#10;}" description="ph-converter" toReformat="true" toShortenFQNames="true">
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="lowCase" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ap" value="@ApiModelProperty(value = &quot;$name$&quot;)" description="ap" toReformat="true" toShortenFQNames="true">
+    <variable name="name" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="ao" value="@ApiOperation(value = &quot;$a$&quot;,notes = &quot;$b$&quot;)" description="ao" toReformat="true" toShortenFQNames="true">
+    <variable name="a" expression="" defaultValue="" alwaysStopAt="true" />
+    <variable name="b" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="am" value="@ApiModel" description="am" toReformat="true" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="pm" value="@PostMapping(value = &quot;$a$&quot;)" description="pm" toReformat="true" toShortenFQNames="true">
+    <variable name="a" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="gm" value="@GetMapping(value = &quot;$a$&quot;)" description="gm" toReformat="true" toShortenFQNames="true">
+    <variable name="a" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="enum-dict" value="@GetMapping(value = &quot;$lowEntity$&quot;)&#10;public JsonObject&lt;List&lt;EnumDict&gt;&gt; $lowEntity$(){&#10;  return JsonObject.success(EnumDictUtils.getEnumDict($entity$.class));&#10;}" description="enum-dict" toReformat="true" toShortenFQNames="true">
+    <variable name="lowEntity" expression="camelCase(entity)" defaultValue="" alwaysStopAt="true" />
+    <variable name="entity" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+</templateSet>

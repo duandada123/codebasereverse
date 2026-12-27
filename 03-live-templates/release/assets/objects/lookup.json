@@ -1,0 +1,15 @@
+{
+  "packageSuffix": "trial",
+  "entity": "TrialPart",
+  "objectPackage": "trialpart",
+  "camelEntity": "trialPart",
+  "tableName": "trial_part",
+  "members": "@javax.persistence.Column(name = \"label\", nullable = false)\nprivate String label;",
+  "methods": [
+    "findById"
+  ],
+  "http": [
+    "findById"
+  ],
+  "route": "trialPart"
+}

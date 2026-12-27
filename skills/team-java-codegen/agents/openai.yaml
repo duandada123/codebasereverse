@@ -1,0 +1,4 @@
+interface:
+  display_name: "团队 Java 代码生成"
+  short_description: "接收已确认的需求、领域与物理设计，按团队框架生成并验证 Java 代码"
+  default_prompt: "使用 $team-java-codegen，依据已确认需求和团队资产完成 Java 功能开发并验证结果。"

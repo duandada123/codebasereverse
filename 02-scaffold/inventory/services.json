@@ -1,0 +1,77 @@
+[
+  {
+    "service": "ph-invoice-centersrv",
+    "source": "ph-invoice-centersrv",
+    "packageRoot": "com.sgcc.ywzt.invoice",
+    "packaging": "jar",
+    "outputName": "invoice-centersrv",
+    "parent": "com.sgcc.ywzt:pom-parent:1.0-SNAPSHOT",
+    "directDependencies": 49,
+    "mainJava": 383,
+    "mainPackages": 145,
+    "totalJava": 384,
+    "historicalInventory": 384,
+    "comparison": {
+      "一致": 352,
+      "内容差异": 31,
+      "未登记": 1
+    },
+    "annotations": {
+      "RestController": 19,
+      "Transactional": 21,
+      "Service": 40,
+      "EventListener": 23,
+      "Mapper": 28,
+      "Entity": 25,
+      "GenVo": 23,
+      "GenQuery": 23,
+      "GenDto": 23,
+      "GenMapper": 2,
+      "GenUpdater": 23
+    },
+    "profiles": [
+      "dev",
+      "test",
+      "pro"
+    ],
+    "defaultProfile": "dev",
+    "pathNote": "名称和路径按团队命名转换，原服务未迁移。"
+  },
+  {
+    "service": "ph-order-coresrv",
+    "source": "ph-order-coresrv",
+    "packageRoot": "com.bjzdph.ordercore",
+    "packaging": "war",
+    "outputName": "order-coresrv",
+    "parent": "com.sgcc.ywzt:pom-parent:1.0-SNAPSHOT",
+    "directDependencies": 44,
+    "mainJava": 354,
+    "mainPackages": 115,
+    "totalJava": 355,
+    "historicalInventory": 355,
+    "comparison": {
+      "一致": 269,
+      "内容差异": 86
+    },
+    "annotations": {
+      "Mapper": 12,
+      "Entity": 11,
+      "GenVo": 11,
+      "GenQuery": 11,
+      "GenDto": 11,
+      "GenMapper": 5,
+      "GenUpdater": 11,
+      "Transactional": 5,
+      "Service": 6,
+      "RestController": 3
+    },
+    "profiles": [
+      "dev",
+      "test",
+      "pro",
+      "pre"
+    ],
+    "defaultProfile": "pro",
+    "pathNote": "名称和路径按团队命名转换，原服务未迁移。"
+  }
+]

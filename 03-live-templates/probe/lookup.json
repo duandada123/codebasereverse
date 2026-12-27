@@ -1,0 +1,30 @@
+{
+  "baseline": "03 / isolated lookup example / lookup",
+  "values": {
+    "packageSuffix": "trial",
+    "frameworkPackage": "com.bjzdph",
+    "entity": "TrialPart",
+    "objectPackage": "trialpart",
+    "camelEntity": "trialPart",
+    "tableName": "trial_part",
+    "route": "trialPart"
+  },
+  "files": [
+    {
+      "template": "templates/Service.java.tpl",
+      "path": "src/main/java/{{packagePath}}/domain/{{objectPackage}}/application/I{{entity}}Service.java"
+    },
+    {
+      "template": "templates/ServiceImpl.java.tpl",
+      "path": "src/main/java/{{packagePath}}/domain/{{objectPackage}}/application/{{entity}}ServiceImpl.java"
+    },
+    {
+      "template": "templates/Controller.java.tpl",
+      "path": "src/main/java/{{packagePath}}/controller/{{entity}}Controller.java"
+    },
+    {
+      "template": "templates/LookupTest.java.tpl",
+      "path": "src/test/java/{{packagePath}}/LookupTest.java"
+    }
+  ]
+}

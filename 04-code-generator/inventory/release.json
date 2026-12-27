@@ -1,0 +1,13 @@
+{
+  "zipSha256": "4a04d54f1591c072559d8cf77afd0c2e31e833df112c8fe22e1533accceac4e4",
+  "preflightCases": 10,
+  "integrationChecks": 20,
+  "docSha256": "3851f3e75dc22f8a4028bdf0d25e70598c17c34d29643afd9cd517b3f10ca7b2",
+  "comparison": "archive files equal installed skill; integration input hashes matched",
+  "checks": [
+    "quick_validate",
+    "zip CRC",
+    "read-only preflight",
+    "document body and 4 original images"
+  ]
+}

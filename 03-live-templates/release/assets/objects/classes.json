@@ -1,0 +1,7 @@
+{
+  "entity": "import $frameworkPackage$.jpa.support.BaseJpaAggregate;\nimport javax.persistence.Entity;\nimport javax.persistence.Table;\nimport lombok.Data;\n\n@Entity\n@Table(name = \"$tableName$\")\n@Data\n$annotations$\npublic class $entity$ extends BaseJpaAggregate {\n$members$\n}",
+  "rep": "import $frameworkPackage$.jpa.support.BaseRepository;\nimport $domain$.$entity$;\n\npublic interface $entity$Repository extends BaseRepository<$entity$, Long> {\n}",
+  "service": "public interface I$entity$Service {\n$methods$\n}",
+  "impl": "import $domain$.repository.$entity$Repository;\nimport $frameworkPackage$.jpa.support.BaseJpaService;\nimport org.springframework.stereotype.Service;\n\n@Service\npublic class $entity$ServiceImpl extends BaseJpaService implements I$entity$Service {\n    private final $entity$Repository $camelEntity$Repository;\n\n    public $entity$ServiceImpl($entity$Repository $camelEntity$Repository) {\n        this.$camelEntity$Repository = $camelEntity$Repository;\n    }\n\n$methods$\n}",
+  "controller": "import $domain$.application.I$entity$Service;\nimport org.springframework.web.bind.annotation.RequestMapping;\nimport org.springframework.web.bind.annotation.RestController;\n\n@RestController\n@RequestMapping(\"$route$\")\npublic class $entity$Controller {\n    private final I$entity$Service $camelEntity$Service;\n\n    public $entity$Controller(I$entity$Service $camelEntity$Service) {\n        this.$camelEntity$Service = $camelEntity$Service;\n    }\n\n$methods$\n}"
+}

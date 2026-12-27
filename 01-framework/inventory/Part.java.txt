@@ -1,0 +1,20 @@
+package probe;
+import com.bjzdph.jpa.support.BaseJpaAggregate;
+import com.bjzdph.codegen.dto.GenDto;
+import com.bjzdph.codegen.mapper.GenMapper;
+import com.bjzdph.codegen.query.GenQuery;
+import com.bjzdph.codegen.query.QueryItem;
+import com.bjzdph.codegen.updater.GenUpdater;
+import com.bjzdph.codegen.updater.IgnoreUpdater;
+import com.bjzdph.codegen.vo.GenVo;
+import lombok.Data;
+@Data
+@GenDto(pkgName="probe.dto")
+@GenVo(pkgName="probe.vo")
+@GenQuery(pkgName="probe.query")
+@GenMapper(pkgName="probe.mapper")
+@GenUpdater(pkgName="probe.updater")
+public class Part extends BaseJpaAggregate {
+    @QueryItem private String label;
+    @IgnoreUpdater private Integer status;
+}

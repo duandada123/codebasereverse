@@ -1,0 +1,3 @@
+spring.application.name={{artifactId}}
+spring.jpa.hibernate.ddl-auto=none
+spring.jpa.open-in-view=false

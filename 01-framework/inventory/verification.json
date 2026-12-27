@@ -1,0 +1,214 @@
+{
+  "commit": "5b333d5d24a162671773fd6c57317e06ed8f49ad",
+  "jdk": "1.8.0_421",
+  "maven": "3.5.3",
+  "originalPom": true,
+  "builds": [
+    {
+      "command": "mvn -B -o -pl :sz-codegen -am -DskipTests compile",
+      "success": false,
+      "reactor": [
+        "pom-parent",
+        "sz-boot-starters",
+        "sz-commons"
+      ],
+      "logSummary": [
+        "[INFO] BUILD FAILURE"
+      ]
+    },
+    {
+      "command": "mvn -B -pl :sz-codegen -am -DskipTests compile",
+      "success": true,
+      "reactor": [
+        "pom-parent",
+        "sz-boot-starters",
+        "sz-commons",
+        "sz-jpa-spring-boot-starter",
+        "sz-codegen"
+      ],
+      "logSummary": [
+        "[INFO] BUILD SUCCESS"
+      ]
+    },
+    {
+      "command": "mvn -B -fae -DskipTests compile",
+      "success": true,
+      "reactor": [
+        "pom-parent",
+        "sz-boot-starters",
+        "sz-admin-spring-boot-starter",
+        "sz-commons",
+        "sz-jpa-spring-boot-starter",
+        "sz-legacy-security-spring-boot-starter",
+        "sz-mqmix-boot-starter",
+        "sz-dwsdk-boot-starter",
+        "sz-redisson-boot-starter",
+        "sz-security-boot-starter",
+        "sz-web-spring-boot-starter",
+        "sz-nacos-spring-boot-starter",
+        "sz-codegen"
+      ],
+      "logSummary": [
+        "[INFO] BUILD SUCCESS"
+      ]
+    },
+    {
+      "command": "mvn -B -fae test",
+      "success": true,
+      "reactor": [
+        "pom-parent",
+        "sz-boot-starters",
+        "sz-admin-spring-boot-starter",
+        "sz-commons",
+        "sz-jpa-spring-boot-starter",
+        "sz-legacy-security-spring-boot-starter",
+        "sz-mqmix-boot-starter",
+        "sz-dwsdk-boot-starter",
+        "sz-redisson-boot-starter",
+        "sz-security-boot-starter",
+        "sz-web-spring-boot-starter",
+        "sz-nacos-spring-boot-starter",
+        "sz-codegen"
+      ],
+      "logSummary": [
+        "[INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0",
+        "[INFO] BUILD SUCCESS"
+      ]
+    },
+    {
+      "command": "mvn -B -o -fae test",
+      "success": true,
+      "reactor": [
+        "pom-parent",
+        "sz-boot-starters",
+        "sz-admin-spring-boot-starter",
+        "sz-commons",
+        "sz-jpa-spring-boot-starter",
+        "sz-legacy-security-spring-boot-starter",
+        "sz-mqmix-boot-starter",
+        "sz-dwsdk-boot-starter",
+        "sz-redisson-boot-starter",
+        "sz-security-boot-starter",
+        "sz-web-spring-boot-starter",
+        "sz-nacos-spring-boot-starter",
+        "sz-codegen"
+      ],
+      "logSummary": [
+        "[INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0",
+        "[INFO] BUILD SUCCESS"
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "name": "com.bjzdph.dwsdk.config.DwSdkAutoConfigurationTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.bjzdph.dwsdk.DataWorksGatewayTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.bjzdph.dwsdk.DataWorksLogServiceTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.bjzdph.dwsdk.DataWorksServiceTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "com.bjzdph.dwsdk.DwSdkSceneWrapperTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "probe": {
+    "derived": [
+      "PartDto.java",
+      "PartMapper.java",
+      "PartQuery.java",
+      "PartUpdater.java",
+      "PartVo.java"
+    ],
+    "bases": [
+      "BasePartDto.java",
+      "BasePartUpdater.java",
+      "BasePartVo.java"
+    ],
+    "fields": {
+      "PartDto.java": [],
+      "PartMapper.java": [],
+      "PartQuery.java": [
+        "label"
+      ],
+      "PartUpdater.java": [],
+      "PartVo.java": [],
+      "BasePartDto.java": [
+        "status",
+        "label"
+      ],
+      "BasePartUpdater.java": [
+        "label",
+        "id"
+      ],
+      "BasePartVo.java": [
+        "status",
+        "label"
+      ]
+    },
+    "marker_removed": [
+      "PartDto.java",
+      "PartMapper.java",
+      "PartQuery.java",
+      "PartUpdater.java",
+      "PartVo.java"
+    ],
+    "same_as_original": [
+      "PartDto.java",
+      "PartMapper.java",
+      "PartQuery.java",
+      "PartUpdater.java",
+      "PartVo.java"
+    ],
+    "primitive_exit": 1,
+    "spi": [
+      "com.bjzdph.codegen.dto.GenDtoProcessor",
+      "com.bjzdph.codegen.mapper.GenMapperProcessor",
+      "com.bjzdph.codegen.query.GenQueryProcessor",
+      "com.bjzdph.codegen.updater.GenUpdaterProcessor",
+      "com.bjzdph.codegen.vo.GenVoProcessor"
+    ],
+    "firstPassClasses": [
+      "BasePartDto.class",
+      "BasePartUpdater.class",
+      "BasePartVo.class",
+      "Part.class"
+    ],
+    "secondPassClasses": [
+      "BasePartDto.class",
+      "BasePartUpdater.class",
+      "BasePartVo.class",
+      "Part.class",
+      "PartDto.class",
+      "PartMapper.class",
+      "PartQuery.class",
+      "PartUpdater.class",
+      "PartVo.class"
+    ],
+    "integerDiagnostic": "src\\main\\java\\probe\\Part.java:17: 错误: 原始类型不能生成updater请使用包装类"
+  }
+}

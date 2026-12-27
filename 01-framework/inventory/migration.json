@@ -1,0 +1,28 @@
+{
+  "namespace": "com.bjzdph",
+  "templatePrefix": "ph-",
+  "baseCommit": "5b333d5d24a162671773fd6c57317e06ed8f49ad",
+  "command": "mvn -B -o -fae install",
+  "scope": "local",
+  "businessPrefix": "com.zdph",
+  "jar": "mvn -B -o package",
+  "war": "mvn -B -o package",
+  "zipSha256": "4b81de90c20ecb2d82cd97dd1f3757fe908f0e1464bc6f4c58af288b383f8ad0",
+  "buildTests": "Tests run: 30, Failures: 0, Errors: 0, Skipped: 0",
+  "modules": 13,
+  "jarTests": "Tests run: 1, Failures: 0, Errors: 0, Skipped: 0",
+  "warTests": "Tests run: 1, Failures: 0, Errors: 0, Skipped: 0",
+  "templates": 41,
+  "operations": 728,
+  "projects": {
+    "lookup": [
+      "loadsJpaAndQueryDsl",
+      "onlyLookup"
+    ],
+    "full": [
+      "loadsJpaAndQueryDsl",
+      "sixOperations"
+    ]
+  },
+  "archiveVerification": "ZIP checked against installed files, Java packages in both service archives confirmed."
+}
