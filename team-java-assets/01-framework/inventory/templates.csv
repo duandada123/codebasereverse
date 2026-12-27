@@ -1,0 +1,21 @@
+﻿模板,变量及表达式,框架 import 数,框架类型,IDE 上下文,展开前模板正文 SHA256
+ph-rep,entity,1,jpa.support.BaseRepository,JAVA_CODE,e17a328797d4b462eb3aba8a00c003dd46ec276db2bae42f523d9726d4e2bfb1
+ph-service,entity,1,common.model.PageRequestWrapper,JAVA_CODE,aea9203b5ad4932950983aabc5359b0c57a32d97ff9ec9dd3aa2fdae371e6846
+ph-impl,"entity, camelEntity=camelCase(entity)",3,"common.constants.ValidStatus, common.model.PageRequestWrapper, jpa.support.BaseJpaService",JAVA_CODE,79e181086412ed6ff5d74c49a48d2b11e3daa36a06a683994ddfec677caeab16
+ph-entity,"entity, package=currentPackage(), tableName",5,"codegen.dto.GenDto, codegen.query.GenQuery, codegen.updater.GenUpdater, codegen.vo.GenVo, jpa.support.BaseJpaAggregate",JAVA_CODE,f7e26072b56ef49d5c4b8e293678786b06a157d6e15fbbd056cf640c5aa20171
+ph-controller,"entity, lowerEntity=camelCase(entity)",3,"common.constants.ErrorCode, common.model.OpenAPIResponse, common.model.PageRequestWrapper",JAVA_CODE,2cb694f6db7ad1e83dd46cfb6ea2aea0d1a8d31fcef02032bd638b1578fd916f
+iv,,0,,JAVA_CODE,6eaf47bd9de488478d2383da78c58d4717713f39d298585714573de06badf503
+ic,,0,,JAVA_CODE,a485e12e7a27c35a01de5430639c869a95bcd4b6d4179ef7c7891603f92cb55e
+fd,name,0,,JAVA_CODE,bb50ec894a00da39172f9278654ac178b5ae8276e3ba0889a4a1aace6191a4e1
+ph-enum,"name, first",0,,JAVA_CODE,2812eb10d67f4887ae5f0dfb236f7c3326e902187662d364b4bb975fc0608e48
+ph-converter,"entity, lowCase=camelCase(entity)",0,,JAVA_CODE,8212cb82f37ffc86bade8eb849b7bc030c9eb33750241329d1dace06733ea2d0
+ap,name,0,,JAVA_CODE,f82e25a15c0942c731837267d55373e2b57b4e818a5a2a8de0b99faf24996332
+ao,"a, b",0,,JAVA_CODE,e1234200dd9788f18094a8aa6d35029af4861284b069e71b275b957da72d4a5b
+am,,0,,JAVA_CODE,84d74a66c4600710496487296b78f300bf1ec6a824fb500b41a3e5cb33131f11
+pm,a,0,,JAVA_CODE,5253716487558905320b7a15f3b4bcb05b6798c077e540ec270c3c25d3636799
+gm,a,0,,JAVA_CODE,2a75278ccabb53db51f1948daac5a8c800f926c3f0d5e2e9f306cb64a14dcd6b
+enum-dict,"entity, lowEntity=camelCase(entity)",0,,JAVA_CODE,0a9efd611c2d58f4b2df4aa53e7d56eb02babdfe2872cecc4b75e49381e14a6d
+ph-mapper,entity,0,,JAVA_CODE,992057434d22fb94a85027f66c0bbc90b0b63fd23c207e5991bba303e03d7d5a
+ph-hsf-controller,"entity, lowerEntity=camelCase(entity)",0,,JAVA_CODE,a679dde974817b1cdce91157d036f8135a420d86c4512e9f9087c71cd6be6d1d
+ph-hsf-service,entity,0,,JAVA_CODE,78b0d08abffd37bb778a0db6bd901f0ad346202f5f33cd65e55efee4171a50bf
+ph-hsf-impl,"entity, lowerEntity=camelCase(entity)",0,,JAVA_CODE,f337304d4a3f22527ec77f84c2d72348ed0381670fa346f43f63a04cf774307a

@@ -1,0 +1,13 @@
+{
+  "iv": "@IgnoreVo",
+  "ic": "@IgnoreUpdater\n@IgnoreDto",
+  "fd": "@FieldDesc(name = \"$name$\")",
+  "ph-enum": "public enum $name$ implements BaseEnum<$name$> {\n  \n  $first$(1, \"name\");\n\n  $name$(Integer code, String name) {\n    this.code = code;\n    this.name = name;\n  }\n\n  private Integer code;\n  private String name;\n\n  @Override\n  public Integer getCode() {\n    return this.code;\n  }\n\n  @Override\n  public String getName() {\n    return this.name;\n  }\n\n  public static Optional<$name$> of(Integer code) {\n    return Optional.ofNullable(BaseEnum.parseByCode($name$.class, code));\n  }\n\n}",
+  "ph-converter": "import javax.persistence.AttributeConverter;\n\npublic class $entity$Converter implements AttributeConverter<$entity$,Integer> {\n\n  @Override\n  public Integer convertToDatabaseColumn($entity$ $lowCase$) {\n    return $lowCase$.getCode();\n  }\n\n  @Override\n  public $entity$ convertToEntityAttribute(Integer code) {\n    return $entity$.of(code).orElse(null);\n  }\n}",
+  "ap": "@ApiModelProperty(value = \"$name$\")",
+  "ao": "@ApiOperation(value = \"$a$\",notes = \"$b$\")",
+  "am": "@ApiModel",
+  "pm": "@PostMapping(value = \"$a$\")",
+  "gm": "@GetMapping(value = \"$a$\")",
+  "enum-dict": "@GetMapping(value = \"$lowEntity$\")\npublic JsonObject<List<EnumDict>> $lowEntity$(){\n  return JsonObject.success(EnumDictUtils.getEnumDict($entity$.class));\n}"
+}

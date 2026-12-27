@@ -1,0 +1,52 @@
+{
+  "repository": "https://github.com/duandada123/pom-parent.git",
+  "branch": "master",
+  "commit": "5b333d5d24a162671773fd6c57317e06ed8f49ad",
+  "tree": "32b42041bf15073f49643dad8802c9070d4ec87b",
+  "tracked": 184,
+  "poms": 14,
+  "reactor": 13,
+  "java": 155,
+  "testSources": 6,
+  "localFiles": [
+    {
+      "file": "sources/2020-9-29框架说明.doc",
+      "source": "sources/2020-9-29框架说明.doc",
+      "bytes": 2069907,
+      "sha256": "3851f3e75dc22f8a4028bdf0d25e70598c17c34d29643afd9cd517b3f10ca7b2"
+    },
+    {
+      "file": "sources/settings/codestyles/Default.xml",
+      "source": "sources/settings/codestyles/Default.xml",
+      "bytes": 44,
+      "sha256": "34414d439c911d267b26176e99c7437f7a3718a34a0ed49c60a759a105ec9e8f"
+    },
+    {
+      "file": "sources/settings/codestyles/GoogleStyle.xml",
+      "source": "sources/settings/codestyles/GoogleStyle.xml",
+      "bytes": 20149,
+      "sha256": "4d908c29c44bb1156893fb82a2c19ba070dea2518b81ab40c1d4985bdf1448a1"
+    },
+    {
+      "file": "sources/settings/installed.txt",
+      "source": "sources/settings/installed.txt",
+      "bytes": 145,
+      "sha256": "3b8add0353869fc8f22dc9158a15f3db6f505c14b339fba1142383c15fa77abb"
+    },
+    {
+      "file": "sources/settings/IntelliJ IDEA Global Settings",
+      "source": "sources/settings/IntelliJ IDEA Global Settings",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "sources/settings/templates/phzd.xml",
+      "source": "sources/settings/templates/phzd.xml",
+      "bytes": 20106,
+      "sha256": "8cc10876402581e4a5c31ab7c69c6c465c5b4e6690136b2209106c1d52543d50"
+    }
+  ],
+  "templates": 20,
+  "oldImports": 13,
+  "scope": "提交与 Git 树记录上游基线，本地路径、内容和指纹对应迁移后的工作副本。"
+}

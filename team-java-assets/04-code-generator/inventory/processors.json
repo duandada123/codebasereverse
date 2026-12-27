@@ -1,0 +1,39 @@
+{
+  "framework": "com.bjzdph",
+  "artifact": "sz-codegen-1.0.0-SNAPSHOT.jar",
+  "artifactSHA256": "686b70442ff89a167536963c4bb5532e2116ef6eb0e006935586b73d928d0a5d",
+  "jdk": "1.8.0_421",
+  "maven": "3.5.3",
+  "springBoot": "2.1.14.RELEASE",
+  "lombok": "1.18.12",
+  "querydsl": "4.2.2",
+  "mapstruct": "1.3.1.Final",
+  "spi": [
+    "com.bjzdph.codegen.dto.GenDtoProcessor",
+    "com.bjzdph.codegen.mapper.GenMapperProcessor",
+    "com.bjzdph.codegen.query.GenQueryProcessor",
+    "com.bjzdph.codegen.updater.GenUpdaterProcessor",
+    "com.bjzdph.codegen.vo.GenVoProcessor"
+  ],
+  "processorSources": {
+    "BaseGenProcessor.java": "25c442cdb129ba20af1d528b7c688890d0b8a4f00eeb46ed0cfd79095ef5fa46",
+    "constants/ErrorConstants.java": "30cd9cb1fc88a364d74db72325edb05348ea8445dea79a7e29f78ed9b45980e3",
+    "dto/GenDto.java": "3f398322eb80287b1e05a415c18828b45f830515e2ab942c7ca03c3004c1c3c3",
+    "dto/GenDtoProcessor.java": "57c4ee91c2b69464cea5ace7350dfbd0ffc19d7861045b75fc1c14ff1d8c7bfe",
+    "dto/IgnoreDto.java": "3e1fc51bc796d1c39ff373c27daba8e910e63751e8d63d98612b441fdb59bde4",
+    "mapper/GenMapper.java": "f86cc09f2f24d1a39d81e979c10cf416c8632ee90795fdd83d306e60173b7e92",
+    "mapper/GenMapperProcessor.java": "4e65feded7e2e3465c4f829a354fdcebe14beac4ab70161b4a22d91f8d06089a",
+    "query/GenQuery.java": "e36d33ffa35ad9c1ef749a40fac821d664a20e66a5755c6d40e8e0a4433b6870",
+    "query/GenQueryProcessor.java": "7722fa33639602b932e91ff6a1c134231ffc5eaa22c951ff160d22cfca7d7491",
+    "query/QueryItem.java": "bce95b0a2e897ce6d93c944f1423efb64848c5fef452a35e0c037a3aceed9e73",
+    "updater/GenUpdater.java": "6a7e1266df913b31cde4be533eb58a5ac1840e39233f48380044c00773a8a292",
+    "updater/GenUpdaterProcessor.java": "5615008829bd6360ce41c560a622f4b172e1999db9b48575523805cf0fdc46d6",
+    "updater/IgnoreUpdater.java": "e7f3b2f11245a9e28c06c0d5fedecd66ac300672de9e4f65cc2c6dcfcf6581a6",
+    "vo/AbstractBaseJdbcVo.java": "91af65f0cae60f4daaac7f9044866aa5e7fd4b59136ceb7b8153ca5a214c14f0",
+    "vo/AbstractBaseJpaVo.java": "7c3882a45463096e421a4bbab5f53af264b70f80b5fa5ab7f4bc484f974dc284",
+    "vo/GenVo.java": "d62a2a6d3e3e3c6143b0b4a8282ee34052ffa2c17f2a0c02405432f94a5f26dc",
+    "vo/GenVoProcessor.java": "27cbc7fafa33d92b4628c06cc389c818e3e16d2af26cfd020607b6274ca6f8b7",
+    "vo/IgnoreVo.java": "d13c5506d09595ecdc6a0fda7450bf3c643ed54b99d6e693963668fbc8a69f27"
+  },
+  "templateSHA256": "3f549bb96b0af10bc928b35db95f7fc74554b94657086987a107278bae299b9d"
+}

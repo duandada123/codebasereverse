@@ -1,0 +1,44 @@
+{
+  "baseline": "team-service-v1 / Java 8 / Spring Boot 2.1.14",
+  "values": {
+    "artifactId": "sample-service",
+    "packageSuffix": "sample",
+    "application": "SampleApplication",
+    "packaging": "war",
+    "tomcatScope": "provided",
+    "frameworkGroup": "com.bjzdph",
+    "frameworkPackage": "com.bjzdph",
+    "parentVersion": "2.0.0-SNAPSHOT",
+    "moduleVersion": "1.0.0-SNAPSHOT"
+  },
+  "files": [
+    {
+      "template": "templates/pom.xml.tpl",
+      "path": "pom.xml"
+    },
+    {
+      "template": "templates/application.properties.tpl",
+      "path": "src/main/resources/application.properties"
+    },
+    {
+      "template": "templates/Application.java.tpl",
+      "path": "src/main/java/{{packagePath}}/{{application}}.java"
+    },
+    {
+      "template": "templates/package-info.java.tpl",
+      "path": "src/main/java/{{packagePath}}/package-info.java"
+    },
+    {
+      "template": "templates/JpaConfig.java.tpl",
+      "path": "src/main/java/{{packagePath}}/infrastructure/config/JpaConfig.java"
+    },
+    {
+      "template": "templates/ApplicationTest.java.tpl",
+      "path": "src/test/java/{{packagePath}}/{{application}}Test.java"
+    },
+    {
+      "template": "templates/ServletInitializer.java.tpl",
+      "path": "src/main/java/{{packagePath}}/ServletInitializer.java"
+    }
+  ]
+}

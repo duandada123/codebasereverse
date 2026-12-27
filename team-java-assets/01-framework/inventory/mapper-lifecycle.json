@@ -1,0 +1,82 @@
+{
+  "commit": "5b333d5d24a162671773fd6c57317e06ed8f49ad",
+  "business_package": "com.zdph.probe",
+  "framework_package": "com.bjzdph",
+  "mapstruct_api_and_processor": "1.3.1.Final",
+  "generated_mapper_after_adding_dtoToEntity": "c98431b2c3bef11898dc150810ee9590e26bc64d7f4d0d586442be70d9af691a",
+  "seed": {
+    "PartDto.java": "b386a58bd38a6931a22cea713a8d0c899200a069b0e7b5885b32f4c71c0a464f",
+    "PartQuery.java": "0aa6c0850bf58e9b0adcd7fa14b456ed4724132e5ca6c330f5efac9fe7e6e4bc",
+    "PartUpdater.java": "b19e567b846a7d86a1b659a223eed7f734b71302269bed95704aadfd7e52e082",
+    "PartVo.java": "62757e447b18c45ad00f50d46f1c650e29f47a7355e5c40362d56065fdd4e385",
+    "BasePartDto.java": "7ab2ad93893ca7d327ddedadc6c56b77c73224a568f7e7dd6fb5584be10a4f67",
+    "BasePartUpdater.java": "1d0c9cd1c3769f8c6805b36ef2a9bff080aea5350f0bdc0379e0d42d5524947b",
+    "BasePartVo.java": "b4187feca9cc2e5bfa253b5a504ecc8e8c6671be9f60f6d5eaaeb7f829a85751"
+  },
+  "runs": [
+    {
+      "run": "repeat1",
+      "mapper_sha256": "c98431b2c3bef11898dc150810ee9590e26bc64d7f4d0d586442be70d9af691a",
+      "conversion": "PASS",
+      "derived_sha256": {
+        "PartDto.java": "b386a58bd38a6931a22cea713a8d0c899200a069b0e7b5885b32f4c71c0a464f",
+        "PartQuery.java": "0aa6c0850bf58e9b0adcd7fa14b456ed4724132e5ca6c330f5efac9fe7e6e4bc",
+        "PartUpdater.java": "b19e567b846a7d86a1b659a223eed7f734b71302269bed95704aadfd7e52e082",
+        "PartVo.java": "62757e447b18c45ad00f50d46f1c650e29f47a7355e5c40362d56065fdd4e385",
+        "BasePartDto.java": "f838fbcdcee5b5847c365d55e4eaf92e5861ebb6a601780bcb4e0496a7257cc5",
+        "BasePartUpdater.java": "1d0c9cd1c3769f8c6805b36ef2a9bff080aea5350f0bdc0379e0d42d5524947b",
+        "BasePartVo.java": "0cd49763e9d3f7683d67763367c7f1559ae91ebe8a579836724be08d5e38b200"
+      },
+      "changed_since_first_repeat": [],
+      "changed_since_seed": [
+        "BasePartDto.java",
+        "BasePartVo.java"
+      ]
+    },
+    {
+      "run": "repeat2",
+      "mapper_sha256": "c98431b2c3bef11898dc150810ee9590e26bc64d7f4d0d586442be70d9af691a",
+      "conversion": "PASS",
+      "derived_sha256": {
+        "PartDto.java": "b386a58bd38a6931a22cea713a8d0c899200a069b0e7b5885b32f4c71c0a464f",
+        "PartQuery.java": "0aa6c0850bf58e9b0adcd7fa14b456ed4724132e5ca6c330f5efac9fe7e6e4bc",
+        "PartUpdater.java": "b19e567b846a7d86a1b659a223eed7f734b71302269bed95704aadfd7e52e082",
+        "PartVo.java": "62757e447b18c45ad00f50d46f1c650e29f47a7355e5c40362d56065fdd4e385",
+        "BasePartDto.java": "f838fbcdcee5b5847c365d55e4eaf92e5861ebb6a601780bcb4e0496a7257cc5",
+        "BasePartUpdater.java": "1d0c9cd1c3769f8c6805b36ef2a9bff080aea5350f0bdc0379e0d42d5524947b",
+        "BasePartVo.java": "0cd49763e9d3f7683d67763367c7f1559ae91ebe8a579836724be08d5e38b200"
+      },
+      "changed_since_first_repeat": [],
+      "changed_since_seed": [
+        "BasePartDto.java",
+        "BasePartVo.java"
+      ]
+    }
+  ],
+  "stable1": {
+    "PartDto.java": "b386a58bd38a6931a22cea713a8d0c899200a069b0e7b5885b32f4c71c0a464f",
+    "PartMapper.java": "c98431b2c3bef11898dc150810ee9590e26bc64d7f4d0d586442be70d9af691a",
+    "PartQuery.java": "0aa6c0850bf58e9b0adcd7fa14b456ed4724132e5ca6c330f5efac9fe7e6e4bc",
+    "PartUpdater.java": "b19e567b846a7d86a1b659a223eed7f734b71302269bed95704aadfd7e52e082",
+    "PartVo.java": "62757e447b18c45ad00f50d46f1c650e29f47a7355e5c40362d56065fdd4e385",
+    "BasePartDto.java": "f838fbcdcee5b5847c365d55e4eaf92e5861ebb6a601780bcb4e0496a7257cc5",
+    "PartMapperImpl.java": "3c5b02a1dd7be303af40a56cbc3b27ed637c71acd8b7968074cdaaf02e4e57e0",
+    "BasePartUpdater.java": "1d0c9cd1c3769f8c6805b36ef2a9bff080aea5350f0bdc0379e0d42d5524947b",
+    "BasePartVo.java": "0cd49763e9d3f7683d67763367c7f1559ae91ebe8a579836724be08d5e38b200"
+  },
+  "stable2": {
+    "PartDto.java": "b386a58bd38a6931a22cea713a8d0c899200a069b0e7b5885b32f4c71c0a464f",
+    "PartMapper.java": "c98431b2c3bef11898dc150810ee9590e26bc64d7f4d0d586442be70d9af691a",
+    "PartQuery.java": "0aa6c0850bf58e9b0adcd7fa14b456ed4724132e5ca6c330f5efac9fe7e6e4bc",
+    "PartUpdater.java": "b19e567b846a7d86a1b659a223eed7f734b71302269bed95704aadfd7e52e082",
+    "PartVo.java": "62757e447b18c45ad00f50d46f1c650e29f47a7355e5c40362d56065fdd4e385",
+    "BasePartDto.java": "f838fbcdcee5b5847c365d55e4eaf92e5861ebb6a601780bcb4e0496a7257cc5",
+    "PartMapperImpl.java": "3c5b02a1dd7be303af40a56cbc3b27ed637c71acd8b7968074cdaaf02e4e57e0",
+    "BasePartUpdater.java": "1d0c9cd1c3769f8c6805b36ef2a9bff080aea5350f0bdc0379e0d42d5524947b",
+    "BasePartVo.java": "0cd49763e9d3f7683d67763367c7f1559ae91ebe8a579836724be08d5e38b200"
+  },
+  "stable_options": [
+    "-Amapstruct.suppressGeneratorTimestamp=true"
+  ],
+  "stable_conversion": "PASS"
+}

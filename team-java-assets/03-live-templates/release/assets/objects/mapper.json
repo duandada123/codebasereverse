@@ -1,0 +1,4 @@
+{
+  "dtoToEntity": "$domain$.$entity$ dtoToEntity($domain$.dto.$entity$Dto dto);",
+  "entityToVo": "$domain$.vo.$entity$Vo entityToVo($domain$.$entity$ entity);"
+}

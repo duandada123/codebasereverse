@@ -1,0 +1,22 @@
+# Local inputs, including the independent upstream repository
+/01-framework/sources/
+**/target/
+**/build/
+__pycache__/
+*.py[cod]
+*.class
+*.jar
+*.war
+*.zip
+*.log
+.idea/
+.vscode/
+.env
+.env.*
+*.local.*
+*.pem
+*.key
+*.p12
+*.jks
+Thumbs.db
+.DS_Store

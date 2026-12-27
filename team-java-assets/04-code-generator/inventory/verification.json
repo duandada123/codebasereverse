@@ -1,0 +1,169 @@
+{
+  "framework": "com.bjzdph",
+  "builds": [
+    {
+      "label": "initial",
+      "goal": "compile",
+      "exit": 0
+    },
+    {
+      "label": "overwrite",
+      "goal": "compile",
+      "exit": 0
+    },
+    {
+      "label": "first",
+      "goal": "test",
+      "exit": 0
+    },
+    {
+      "label": "second",
+      "goal": "test",
+      "exit": 0
+    },
+    {
+      "label": "new-field",
+      "goal": "compile",
+      "exit": 0
+    },
+    {
+      "label": "removed-field",
+      "goal": "compile",
+      "exit": 0
+    },
+    {
+      "label": "primitive",
+      "goal": "compile",
+      "exit": 1
+    }
+  ],
+  "checks": [
+    "five source outputs predicted",
+    "five sources materialized on first compile",
+    "active GenMapper blocks repeat",
+    "five markers overwritten with default overrideSource=false",
+    "handoff completed",
+    "only four regenerations after handoff",
+    "first hand-written Mapper unchanged",
+    "first tests executed",
+    "second hand-written Mapper unchanged",
+    "second tests executed",
+    "stable source bytes across two clean outputs",
+    "Dto field selection",
+    "Vo field selection",
+    "Updater field selection",
+    "QueryItem selection",
+    "MapStruct and QueryDSL outputs",
+    "Lombok accessors in bytecode",
+    "new field propagated without changing Mapper",
+    "field removal propagated without changing Mapper",
+    "primitive rejected by Updater processor"
+  ],
+  "initial": {
+    "files": 5,
+    "writes": [
+      {
+        "source": "src/main/java/com/zdph/trial/domain/trialpart/TrialPart.java:16",
+        "annotation": "GenDto",
+        "path": "src/main/java/com/zdph/trial/domain/trialpart/dto/TrialPartDto.java",
+        "state": "new"
+      },
+      {
+        "source": "src/main/java/com/zdph/trial/domain/trialpart/TrialPart.java:17",
+        "annotation": "GenVo",
+        "path": "src/main/java/com/zdph/trial/domain/trialpart/vo/TrialPartVo.java",
+        "state": "new"
+      },
+      {
+        "source": "src/main/java/com/zdph/trial/domain/trialpart/TrialPart.java:18",
+        "annotation": "GenQuery",
+        "path": "src/main/java/com/zdph/trial/domain/trialpart/query/TrialPartQuery.java",
+        "state": "new"
+      },
+      {
+        "source": "src/main/java/com/zdph/trial/domain/trialpart/TrialPart.java:19",
+        "annotation": "GenUpdater",
+        "path": "src/main/java/com/zdph/trial/domain/trialpart/updater/TrialPartUpdater.java",
+        "state": "new"
+      },
+      {
+        "source": "src/main/java/com/zdph/trial/domain/trialpart/TrialPart.java:20",
+        "annotation": "GenMapper",
+        "path": "src/main/java/com/zdph/trial/domain/trialpart/mapper/TrialPartMapper.java",
+        "state": "new"
+      }
+    ],
+    "blocked": []
+  },
+  "blocked": [
+    "src/main/java/com/zdph/trial/domain/trialpart/TrialPart.java:20: protect existing src/main/java/com/zdph/trial/domain/trialpart/mapper/TrialPartMapper.java"
+  ],
+  "postHandoff": {
+    "files": 13,
+    "writes": [
+      {
+        "source": "src/main/java/com/zdph/trial/domain/trialpart/TrialPart.java:15",
+        "annotation": "GenDto",
+        "path": "src/main/java/com/zdph/trial/domain/trialpart/dto/TrialPartDto.java",
+        "state": "review-regeneration"
+      },
+      {
+        "source": "src/main/java/com/zdph/trial/domain/trialpart/TrialPart.java:16",
+        "annotation": "GenVo",
+        "path": "src/main/java/com/zdph/trial/domain/trialpart/vo/TrialPartVo.java",
+        "state": "review-regeneration"
+      },
+      {
+        "source": "src/main/java/com/zdph/trial/domain/trialpart/TrialPart.java:17",
+        "annotation": "GenQuery",
+        "path": "src/main/java/com/zdph/trial/domain/trialpart/query/TrialPartQuery.java",
+        "state": "review-regeneration"
+      },
+      {
+        "source": "src/main/java/com/zdph/trial/domain/trialpart/TrialPart.java:18",
+        "annotation": "GenUpdater",
+        "path": "src/main/java/com/zdph/trial/domain/trialpart/updater/TrialPartUpdater.java",
+        "state": "review-regeneration"
+      }
+    ],
+    "blocked": []
+  },
+  "first": {
+    "src/main/java/com/zdph/trial/domain/trialpart/dto/TrialPartDto.java": "0445cd63f66b90141ef5fff5fb658093fec34dd5abc01dca73654947745d816e",
+    "src/main/java/com/zdph/trial/domain/trialpart/mapper/TrialPartMapper.java": "fc0752a603f72732f21beb89d2d252e3d780cd91f0aba9debf9b09df45456626",
+    "src/main/java/com/zdph/trial/domain/trialpart/query/TrialPartQuery.java": "3adc5e9495d0be18de3d16f5e8f06df0bed5064a1958fd4a92488e343c9da7ee",
+    "src/main/java/com/zdph/trial/domain/trialpart/updater/TrialPartUpdater.java": "4bde308f28256f65bd61961390154ec8ed341015b8194d189e346df6da94a636",
+    "src/main/java/com/zdph/trial/domain/trialpart/vo/TrialPartVo.java": "f1beba7632f696d04f42e005c4e8ce79fc568524f5dc68d040dfa92370486a09",
+    "target/generated-sources/annotations/com/bjzdph/jpa/support/QBaseJpaAggregate.java": "1bcd8f2bd8b7033023ca33a6e9d921f1d1138d9839e8deeb0972496778dc3533",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/dto/BaseTrialPartDto.java": "b697de2e90f29c9a915456eed52b8991eb5325afbe9c2b4edeb9d5f1347fa35e",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/mapper/TrialPartMapperImpl.java": "cdf207085a42ac3e3b3f6b0f00eea66d3d49d11c21b7ae86c7367142bbcf5cf1",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/QTrialPart.java": "6c15ff7a14dbda1d3741d4f924ffe761571bc7f170b79ce9bb721efe3101469a",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/updater/BaseTrialPartUpdater.java": "593a61c39c3bcfc68e270d1ba29a206db60eec3fec16b4c55b357262d8c8c7e0",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/vo/BaseTrialPartVo.java": "35b47bbb1e20c0c6a007729c1df3e753df629f08ababc77c7438de9b3e529ad3"
+  },
+  "tests": [
+    "loadsJpaAndQueryDsl",
+    "sixOperations"
+  ],
+  "second": {
+    "src/main/java/com/zdph/trial/domain/trialpart/dto/TrialPartDto.java": "0445cd63f66b90141ef5fff5fb658093fec34dd5abc01dca73654947745d816e",
+    "src/main/java/com/zdph/trial/domain/trialpart/mapper/TrialPartMapper.java": "fc0752a603f72732f21beb89d2d252e3d780cd91f0aba9debf9b09df45456626",
+    "src/main/java/com/zdph/trial/domain/trialpart/query/TrialPartQuery.java": "3adc5e9495d0be18de3d16f5e8f06df0bed5064a1958fd4a92488e343c9da7ee",
+    "src/main/java/com/zdph/trial/domain/trialpart/updater/TrialPartUpdater.java": "4bde308f28256f65bd61961390154ec8ed341015b8194d189e346df6da94a636",
+    "src/main/java/com/zdph/trial/domain/trialpart/vo/TrialPartVo.java": "f1beba7632f696d04f42e005c4e8ce79fc568524f5dc68d040dfa92370486a09",
+    "target/generated-sources/annotations/com/bjzdph/jpa/support/QBaseJpaAggregate.java": "1bcd8f2bd8b7033023ca33a6e9d921f1d1138d9839e8deeb0972496778dc3533",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/dto/BaseTrialPartDto.java": "b697de2e90f29c9a915456eed52b8991eb5325afbe9c2b4edeb9d5f1347fa35e",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/mapper/TrialPartMapperImpl.java": "cdf207085a42ac3e3b3f6b0f00eea66d3d49d11c21b7ae86c7367142bbcf5cf1",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/QTrialPart.java": "6c15ff7a14dbda1d3741d4f924ffe761571bc7f170b79ce9bb721efe3101469a",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/updater/BaseTrialPartUpdater.java": "593a61c39c3bcfc68e270d1ba29a206db60eec3fec16b4c55b357262d8c8c7e0",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/vo/BaseTrialPartVo.java": "35b47bbb1e20c0c6a007729c1df3e753df629f08ababc77c7438de9b3e529ad3"
+  },
+  "inputs": {
+    "fixture.json": "7869f9b664c4ef05cb047fa65e1b9f0186398e18df9a6a6792245e3897db962c",
+    "OperationsTest.java": "ddf1c39fb5aad3252272432158655708c79eb3d372271c46b5753a4dc45dbae2",
+    "verify.py": "f978161359c944ff200d548a052a26072e832cecfc74cbc926c86121b6db169a",
+    "check_codegen.py": "5b604a643acefaa8323b719423383a1fd2996791cce5ece34a203333685041a1",
+    "objects.py": "b18babb7f3c69e86eed5d78ac6f5bdf84dc6c308d42ff62e30ff2cb9b175428d",
+    "scaffold.py": "63bbc4f36c2c2adba734ca42482a00245fa6a515acd19d29507211bf718a29e5"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "builds": [
+    [
+      "initial",
+      "compile"
+    ],
+    [
+      "first",
+      "test"
+    ],
+    [
+      "second",
+      "test"
+    ]
+  ],
+  "checks": [
+    "GenMapper disabled",
+    "Mapper preserved",
+    "two builds match"
+  ],
+  "first": [
+    "loadsJpaAndQueryDsl",
+    "lookupReturnsPersistedLabel",
+    "missingIdRaisesBusinessException",
+    "noCreateEndpoint"
+  ],
+  "second": [
+    "loadsJpaAndQueryDsl",
+    "lookupReturnsPersistedLabel",
+    "missingIdRaisesBusinessException",
+    "noCreateEndpoint"
+  ],
+  "sourceHashes": {
+    "src/main/java/com/zdph/trial/domain/trialpart/dto/TrialPartDto.java": "0445cd63f66b90141ef5fff5fb658093fec34dd5abc01dca73654947745d816e",
+    "src/main/java/com/zdph/trial/domain/trialpart/mapper/TrialPartMapper.java": "347d8eb5a5af5f851a131f4c83f86922be7b86b3dc0a0fed6d501568a86363ec",
+    "src/main/java/com/zdph/trial/domain/trialpart/query/TrialPartQuery.java": "3adc5e9495d0be18de3d16f5e8f06df0bed5064a1958fd4a92488e343c9da7ee",
+    "src/main/java/com/zdph/trial/domain/trialpart/updater/TrialPartUpdater.java": "4bde308f28256f65bd61961390154ec8ed341015b8194d189e346df6da94a636",
+    "src/main/java/com/zdph/trial/domain/trialpart/vo/TrialPartVo.java": "f1beba7632f696d04f42e005c4e8ce79fc568524f5dc68d040dfa92370486a09",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/QTrialPart.java": "998947b32767c587d6e7b8e02a538fb4081340b40037d85c4ada103239e201a6",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/dto/BaseTrialPartDto.java": "b697de2e90f29c9a915456eed52b8991eb5325afbe9c2b4edeb9d5f1347fa35e",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/mapper/TrialPartMapperImpl.java": "16016e5c770c1859159e2e1b21548c9074255f3c2cf8ae98fd8f8336f3874ad0",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/updater/BaseTrialPartUpdater.java": "593a61c39c3bcfc68e270d1ba29a206db60eec3fec16b4c55b357262d8c8c7e0",
+    "target/generated-sources/annotations/com/zdph/trial/domain/trialpart/vo/BaseTrialPartVo.java": "94bbe50faac8133d6e33520d1e300bf84813ee594a0a8a56a9b3a2cec73e1a0b"
+  },
+  "inputHashes": {
+    "lookup.json": "3d1364db42b7c4aa20ff02d74834dc2954f57a6580ca44c66622534d1f253155",
+    "model.json": "b558b4eacc960e366715f0e4d098eb107b1028498acca373974172d622dfb071",
+    "templates/Controller.java.tpl": "c263914b27a50fdcb7d0138bd344bb8860a57fd8a34739dc645b777561d3ebd0",
+    "templates/Entity.java.tpl": "2a7204322df5093ccb9c710519ee11a23d3a70a1cbc2ed706e680d8ee8442402",
+    "templates/LookupTest.java.tpl": "e8c0a52d03386e682d55a0f5dbfdcbc4394b11a2953be15328e24113ff7b24a5",
+    "templates/Repository.java.tpl": "a0e6299581f209c3bd72c3729f3701d8b09f1aefcc31b2f2701d8b33a77e8909",
+    "templates/Service.java.tpl": "a0d03ece5c449377e5466c249066b48411c7b583bf577149cd3f35204eb12afb",
+    "templates/ServiceImpl.java.tpl": "2b3dfe154f7f299c1947251e9897dfffad30b48ae61b094820389c63e0d65d31",
+    "verify.py": "78821087d8456f2e87abc3a567c1cb1a1757ee653b4629d275955f5c6a30f957"
+  }
+}

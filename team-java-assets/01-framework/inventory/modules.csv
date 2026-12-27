@@ -1,0 +1,15 @@
+﻿构件,版本,POM 相对路径,根构建参与,主源码,测试源码,自动配置入口,直接声明依赖（不含测试和继承）
+pom-parent,2.0.0-SNAPSHOT,pom.xml,是,0,0,,
+sz-boot-starters,1.0.0-SNAPSHOT,sz-boot-starters/pom.xml,是,0,0,,"spring-boot-configuration-processor, spring-boot-autoconfigure"
+sz-codegen,1.0.0-SNAPSHOT,sz-codegen/pom.xml,是,18,0,,"javapoet, auto-service, swagger-annotations, commons-lang3, mapstruct, lombok, guava, sz-commons, sz-jpa-spring-boot-starter"
+sz-commons,1.0.0-SNAPSHOT,sz-commons/pom.xml,是,30,0,,"lombok, guava"
+sz-admin-spring-boot-starter,1.0.0-SNAPSHOT,sz-boot-starters/sz-admin-spring-boot-starter/pom.xml,是,1,0,com.bjzdph.moniter.config.MoniterAutoConfig,spring-boot-admin-starter-client
+sz-dwsdk-boot-starter,1.0.0-SNAPSHOT,sz-boot-starters/sz-dwsdk-boot-starter/pom.xml,是,19,5,com.bjzdph.dwsdk.config.DwSdkAutoConfiguration,"lombok, spring-boot-starter-validation, spring-boot-autoconfigure, alibabacloud-dataworks_public20240518, jackson-annotations, swagger-annotations, slf4j-api"
+sz-jpa-spring-boot-starter,1.0.0-SNAPSHOT,sz-boot-starters/sz-jpa-spring-boot-starter/pom.xml,是,6,0,,"sz-commons, spring-boot-starter-data-jpa, lombok, vavr, validation-api, spring-data-commons, querydsl-jpa"
+sz-legacy-security-spring-boot-starter,1.0.0-SNAPSHOT,sz-boot-starters/sz-legacy-security-spring-boot-starter/pom.xml,是,31,1,com.bjzdph.security.SecurityAutoConfiguration,"spring-boot-starter-security, sz-commons, jjwt-api, jjwt-impl, jjwt-jackson, spring-boot-starter-web"
+sz-mqmix-boot-starter,1.0.0-SNAPSHOT,sz-boot-starters/sz-mqmix-boot-starter/pom.xml,是,4,0,com.bjzdph.mq.config.MqAutoConfiguration,"ons-client, sz-commons, logback-classic"
+sz-nacos-spring-boot-starter,1.0.0-SNAPSHOT,sz-boot-starters/sz-nacos-spring-boot-starter/pom.xml,是,1,0,com.bjzdph.nacos.config.PhNacosAutoConfiguration,nacos-config-spring-boot-starter
+sz-redisson-boot-starter,1.0.0-SNAPSHOT,sz-boot-starters/sz-redisson-boot-starter/pom.xml,是,2,0,com.bjzdph.redisson.config.RedissonAutoConfiguration,"sz-commons, redisson"
+sz-security-boot-starter,1.0.0-SNAPSHOT,sz-boot-starters/sz-security-boot-starter/pom.xml,是,31,0,com.bjzdph.security.SecurityAutoConfiguration,"spring-boot-starter-security, sz-commons, jjwt-api, jjwt-impl, jjwt-jackson, spring-boot-starter-web, spring-boot-starter-data-redis"
+sz-security-spring-boot-webflux-starter,1.0.0-SNAPSHOT,sz-boot-starters/sz-security-spring-boot-webflux-starter/pom.xml,否,1,0,,"jjwt-api, jjwt-impl, jjwt-jackson, fastjson, spring-boot-starter-webflux, spring-boot-starter-security, sz-commons, spring-boot-starter, spring-security-config, reactor-core, redisson"
+sz-web-spring-boot-starter,1.0.0-SNAPSHOT,sz-boot-starters/sz-web-spring-boot-starter/pom.xml,是,5,0,com.bjzdph.web.config.CustomWebAutoConfiguration,"spring-boot-starter-web, springfox-swagger2, springfox-swagger-ui, lombok, sz-commons, jodd-vtor, knife4j-spring-boot-starter"

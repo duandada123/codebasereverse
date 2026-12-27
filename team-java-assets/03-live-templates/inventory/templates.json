@@ -1,0 +1,545 @@
+{
+  "source": "../01-framework/sources/settings/templates/phzd.xml",
+  "sourceSHA256": "8cc10876402581e4a5c31ab7c69c6c465c5b4e6690136b2209106c1d52543d50",
+  "templates": [
+    {
+      "name": "ph-rep",
+      "value": "import com.bjzdph.jpa.support.BaseRepository;\n\npublic interface $entity$Repository extends BaseRepository<$entity$, Long> {\n}\n",
+      "description": "gen repository",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "entity",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "e17a328797d4b462eb3aba8a00c003dd46ec276db2bae42f523d9726d4e2bfb1",
+      "role": "仓储",
+      "status": "试编",
+      "review": "补实体导入。仅在主键类型为 Long 且继承约定一致时复用。"
+    },
+    {
+      "name": "ph-service",
+      "value": "import com.bjzdph.common.model.PageRequestWrapper;\nimport org.springframework.data.domain.Page;\n\npublic interface I$entity$Service {\n    Long create$entity$($entity$Dto dto);\n    void update$entity$($entity$Updater updater);\n    void valid$entity$(Long id);\n    void invalid$entity$(Long id);\n    $entity$Vo findById(Long id);\n    Page<$entity$Vo> findByPage(PageRequestWrapper<$entity$Query> query);\n}",
+      "description": "gen service interface",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "entity",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "aea9203b5ad4932950983aabc5359b0c57a32d97ff9ec9dd3aa2fdae371e6846",
+      "role": "应用服务接口",
+      "status": "试编",
+      "review": "仅保留需求明确的方法。示例只查详情。接口名含 I 前缀。"
+    },
+    {
+      "name": "ph-impl",
+      "value": "import com.bjzdph.common.constants.ValidStatus;\nimport com.bjzdph.common.model.PageRequestWrapper;\nimport com.querydsl.core.BooleanBuilder;\nimport com.bjzdph.jpa.support.BaseJpaService;\nimport lombok.extern.slf4j.Slf4j;\nimport org.springframework.data.domain.Page;\nimport org.springframework.data.domain.PageImpl;\nimport org.springframework.data.domain.PageRequest;\nimport org.springframework.data.domain.Sort;\nimport org.springframework.stereotype.Service;\nimport org.springframework.transaction.annotation.Transactional;\nimport java.util.Optional;\nimport java.util.stream.Collectors;\n\n@Transactional\n@Service\n@Slf4j\npublic class $entity$ServiceImpl extends BaseJpaService implements I$entity$Service {\n\n    private final $entity$Repository $camelEntity$Repository;\n\n    public $entity$ServiceImpl($entity$Repository $camelEntity$Repository) {\n        this.$camelEntity$Repository = $camelEntity$Repository;\n    }\n\n    @Override\n    public Long create$entity$($entity$Dto dto) {\n        Optional<$entity$> $camelEntity$ = doCreate($camelEntity$Repository)\n                .create(() -> $entity$Mapper.INSTANCE.dtoToEntity(dto))\n                .init(s -> s.setValidStatus(ValidStatus.VALID))\n                .execute();\n        return $camelEntity$.isPresent() ? $camelEntity$.get().getId() : 0;\n    }\n\n    @Override\n    public void update$entity$($entity$Updater updater) {\n        doUpdate($camelEntity$Repository)\n                .loadById(updater.getId())\n                .update(entity -> updater.update$entity$(entity))\n                .execute();\n    }\n\n    @Override\n    public void valid$entity$(Long id) {\n        doUpdate($camelEntity$Repository)\n                .loadById(id)\n                .update(entity -> entity.setValidStatus(ValidStatus.VALID))\n                .execute();\n    }\n\n    @Override\n    public void invalid$entity$(Long id) {\n        doUpdate($camelEntity$Repository)\n                .loadById(id)\n                .update(entity -> entity.setValidStatus(ValidStatus.INVALID))\n                .execute();\n    }\n\n    @Override\n    public $entity$Vo findById(Long id) {\n        Optional<$entity$> $camelEntity$ = $camelEntity$Repository.findById(id);\n        return new $entity$Vo($camelEntity$.orElseThrow(() -> new BusinessException(ErrorCode.NOT_FIND_ERROR)));\n    }\n\n    @Override\n    public Page<$entity$Vo> findByPage(PageRequestWrapper<$entity$Query> query) {\n        BooleanBuilder booleanBuilder = pageCondition(query);\n        Page<$entity$> page = $camelEntity$Repository.findAll(booleanBuilder, PageRequest.of(query.getPage() - 1, query.getPageSize(), Sort.by(Sort.Direction.DESC, \"createdAt\")));\n        return new PageImpl<>(page.getContent().stream().map(entity -> new $entity$Vo(entity)).collect(Collectors.toList()), page.getPageable(), page.getTotalElements());\n    }\n\n    private BooleanBuilder pageCondition(PageRequestWrapper<$entity$Query> query) {\n        BooleanBuilder booleanBuilder = new BooleanBuilder();\n        // TODO\n        return booleanBuilder;\n    }\n}\n",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "entity",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        },
+        {
+          "name": "camelEntity",
+          "expression": "camelCase(entity)",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "79e181086412ed6ff5d74c49a48d2b11e3daa36a06a683994ddfec677caeab16",
+      "role": "应用服务实现",
+      "status": "试编",
+      "review": "补异常、错误码和业务类型导入。原文默认 validStatus、创建失败返回 0、分页条件留空，禁止直接套用。"
+    },
+    {
+      "name": "ph-entity",
+      "value": "import com.bjzdph.codegen.dto.GenDto;\nimport com.bjzdph.codegen.query.GenQuery;\nimport com.bjzdph.codegen.updater.GenUpdater;\nimport com.bjzdph.codegen.vo.GenVo;\nimport com.bjzdph.jpa.support.BaseJpaAggregate;\nimport lombok.Data;\nimport javax.persistence.Entity;\nimport javax.persistence.Table;\n\n@Entity\n@Table(name = \"$tableName$\")\n@Data\n@GenDto(pkgName = \"$package$.dto\")\n@GenVo(pkgName = \"$package$.vo\")\n@GenMapper(pkgName = \"$package$.mapper\")\n@GenUpdater(pkgName = \"$package$.updater\")\n@GenQuery(pkgName = \"$package$.query\")\npublic class $entity$ extends BaseJpaAggregate {\n   \n}",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "entity",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        },
+        {
+          "name": "package",
+          "expression": "currentPackage()",
+          "defaultValue": "",
+          "alwaysStopAt": "false"
+        },
+        {
+          "name": "tableName",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "f7e26072b56ef49d5c4b8e293678786b06a157d6e15fbbd056cf640c5aa20171",
+      "role": "实体",
+      "status": "试编",
+      "review": "使用实际框架导入，补 GenMapper 导入，首次生成后立即停用。表、字段、注解依物理设计选择。"
+    },
+    {
+      "name": "ph-controller",
+      "value": "import com.bjzdph.common.constants.ErrorCode;\nimport com.bjzdph.common.model.OpenAPIResponse;\nimport com.bjzdph.common.model.PageRequestWrapper;\nimport org.springframework.data.domain.Page;\nimport org.springframework.web.bind.annotation.*;\n\n@RestController\n@RequestMapping(value = \"$lowerEntity$\")\npublic class $entity$Controller {\n\n    private final I$entity$Service $lowerEntity$Service;\n\n    public $entity$Controller(I$entity$Service $lowerEntity$Service) {\n        this.$lowerEntity$Service = $lowerEntity$Service;\n    }\n\n    @PostMapping(value = \"create\")\n    public OpenAPIResponse<Long> create(@RequestBody $entity$Dto dto) {\n        Long id = $lowerEntity$Service.create$entity$(dto);\n        return OpenAPIResponse.success(id);\n    }\n\n    @PostMapping(value = \"update\")\n    public OpenAPIResponse<String> update(@RequestBody $entity$Updater updater) {\n        $lowerEntity$Service.update$entity$(updater);\n        return OpenAPIResponse.success(ErrorCode.SUCCESS.getName());\n    }\n\n    @PostMapping(value = \"findByPage\")\n    public OpenAPIResponse<Page<$entity$Vo>> findByPage(@RequestBody PageRequestWrapper<$entity$Query> query) {\n        Page<$entity$Vo> page = $lowerEntity$Service.findByPage(query);\n        return OpenAPIResponse.success(page);\n    }\n\n    @PostMapping(value = \"valid/{id}\")\n    public OpenAPIResponse<String> valid(@PathVariable Long id) {\n        $lowerEntity$Service.valid$entity$(id);\n        return OpenAPIResponse.success(ErrorCode.SUCCESS.getName());\n    }\n\n    @PostMapping(value = \"invalid/{id}\")\n    public OpenAPIResponse<String> invalid(@PathVariable Long id) {\n        $lowerEntity$Service.invalid$entity$(id);\n        return OpenAPIResponse.success(ErrorCode.SUCCESS.getName());\n    }\n\n    @GetMapping(value = \"findById/{id}\")\n    public OpenAPIResponse<$entity$Vo> findById(@PathVariable Long id){\n        return OpenAPIResponse.success($lowerEntity$Service.findById(id));\n    }\n\n}\n",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "entity",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        },
+        {
+          "name": "lowerEntity",
+          "expression": "camelCase(entity)",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "2cb694f6db7ad1e83dd46cfb6ea2aea0d1a8d31fcef02032bd638b1578fd916f",
+      "role": "HTTP 入口",
+      "status": "试编",
+      "review": "仅选择确认的契约。显式绑定路径参数。与 HSF 转接入口同名，避免重复类。"
+    },
+    {
+      "name": "iv",
+      "value": "@IgnoreVo",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "6eaf47bd9de488478d2383da78c58d4717713f39d298585714573de06badf503",
+      "role": "字段",
+      "status": "片段",
+      "review": "IgnoreVo 仅影响 VO 派生，按返回契约确定。"
+    },
+    {
+      "name": "ic",
+      "value": "@IgnoreUpdater\n@IgnoreDto",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "a485e12e7a27c35a01de5430639c869a95bcd4b6d4179ef7c7891603f92cb55e",
+      "role": "字段",
+      "status": "片段",
+      "review": "同时排除 Updater 和 DTO。仅禁止修改时单用 IgnoreUpdater。"
+    },
+    {
+      "name": "fd",
+      "value": "@FieldDesc(name = \"$name$\")",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "name",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "bb50ec894a00da39172f9278654ac178b5ae8276e3ba0889a4a1aace6191a4e1",
+      "role": "字段",
+      "status": "片段",
+      "review": "FieldDesc 名称来自字段说明。"
+    },
+    {
+      "name": "ph-enum",
+      "value": "public enum $name$ implements BaseEnum<$name$> {\n  \n  $first$(1, \"name\");\n\n  $name$(Integer code, String name) {\n    this.code = code;\n    this.name = name;\n  }\n\n  private Integer code;\n  private String name;\n\n  @Override\n  public Integer getCode() {\n    return this.code;\n  }\n\n  @Override\n  public String getName() {\n    return this.name;\n  }\n\n  public static Optional<$name$> of(Integer code) {\n    return Optional.ofNullable(BaseEnum.parseByCode($name$.class, code));\n  }\n\n}",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "name",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        },
+        {
+          "name": "first",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "2812eb10d67f4887ae5f0dfb236f7c3326e902187662d364b4bb975fc0608e48",
+      "role": "枚举",
+      "status": "按需",
+      "review": "核对 BaseEnum、Optional 导入。代码值和显示名来自字典，删除示例占位值。"
+    },
+    {
+      "name": "ph-converter",
+      "value": "import javax.persistence.AttributeConverter;\n\npublic class $entity$Converter implements AttributeConverter<$entity$,Integer> {\n\n  @Override\n  public Integer convertToDatabaseColumn($entity$ $lowCase$) {\n    return $lowCase$.getCode();\n  }\n\n  @Override\n  public $entity$ convertToEntityAttribute(Integer code) {\n    return $entity$.of(code).orElse(null);\n  }\n}",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "entity",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        },
+        {
+          "name": "lowCase",
+          "expression": "camelCase(entity)",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "8212cb82f37ffc86bade8eb849b7bc030c9eb33750241329d1dace06733ea2d0",
+      "role": "枚举持久化",
+      "status": "按需",
+      "review": "原文未处理空枚举，未知编码会返回 null。确认空值、非法编码与 JPA 注册方式。"
+    },
+    {
+      "name": "ap",
+      "value": "@ApiModelProperty(value = \"$name$\")",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "name",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "f82e25a15c0942c731837267d55373e2b57b4e818a5a2a8de0b99faf24996332",
+      "role": "接口文档",
+      "status": "片段",
+      "review": "ApiModelProperty 需要对应 Swagger 注解依赖。"
+    },
+    {
+      "name": "ao",
+      "value": "@ApiOperation(value = \"$a$\",notes = \"$b$\")",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "a",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        },
+        {
+          "name": "b",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "e1234200dd9788f18094a8aa6d35029af4861284b069e71b275b957da72d4a5b",
+      "role": "接口文档",
+      "status": "片段",
+      "review": "ApiOperation 的标题和说明来自接口契约。"
+    },
+    {
+      "name": "am",
+      "value": "@ApiModel",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "84d74a66c4600710496487296b78f300bf1ec6a824fb500b41a3e5cb33131f11",
+      "role": "接口文档",
+      "status": "片段",
+      "review": "ApiModel 用于手写模型。先检查生成器是否已添加。"
+    },
+    {
+      "name": "pm",
+      "value": "@PostMapping(value = \"$a$\")",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "a",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "5253716487558905320b7a15f3b4bcb05b6798c077e540ec270c3c25d3636799",
+      "role": "HTTP 路由",
+      "status": "片段",
+      "review": "PostMapping 的路径和请求类型由契约指定。"
+    },
+    {
+      "name": "gm",
+      "value": "@GetMapping(value = \"$a$\")",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "a",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "2a75278ccabb53db51f1948daac5a8c800f926c3f0d5e2e9f306cb64a14dcd6b",
+      "role": "HTTP 路由",
+      "status": "片段",
+      "review": "GetMapping 的路径和参数绑定由契约指定。"
+    },
+    {
+      "name": "enum-dict",
+      "value": "@GetMapping(value = \"$lowEntity$\")\npublic JsonObject<List<EnumDict>> $lowEntity$(){\n  return JsonObject.success(EnumDictUtils.getEnumDict($entity$.class));\n}",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "entity",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        },
+        {
+          "name": "lowEntity",
+          "expression": "camelCase(entity)",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "0a9efd611c2d58f4b2df4aa53e7d56eb02babdfe2872cecc4b75e49381e14a6d",
+      "role": "字典查询",
+      "status": "待核",
+      "review": "返回 JsonObject，与其他模板的 OpenAPIResponse 不同。核实公开范围和返回类型。"
+    },
+    {
+      "name": "ph-mapper",
+      "value": "import org.mapstruct.Mapper;\nimport org.mapstruct.factory.Mappers;\n\n@Mapper(uses = DateMapper.class)\npublic interface $entity$Mapper {\n\n  $entity$Mapper INSTANCE = Mappers.getMapper($entity$Mapper.class);\n\n  $entity$ dtoToEntity($entity$Dto dto);\n  \n  $entity$Vo entityToVo($entity$ entity);\n}",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "entity",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "992057434d22fb94a85027f66c0bbc90b0b63fd23c207e5991bba303e03d7d5a",
+      "role": "转换方法",
+      "status": "交接",
+      "review": "仅参考 dtoToEntity 和 entityToVo 签名，在已有接口补充需要的方法。日期转换另核对。"
+    },
+    {
+      "name": "ph-hsf-controller",
+      "value": "@RestController\n@RequestMapping(value = \"$lowerEntity$/v1\")\npublic class $entity$Controller {\n\n  private final I$entity$HsfService $lowerEntity$HsfService;\n\n  public $entity$Controller(I$entity$HsfService $lowerEntity$HsfService) {\n    this.$lowerEntity$HsfService = $lowerEntity$HsfService;\n  }\n\n  @PostMapping(value = \"create$entity$\")\n  @ApiOperation(value = \"create$entity$\")\n  public OpenAPIResponse<Long> create$entity$(@RequestBody $entity$CreateRequest request) {\n    return $lowerEntity$HsfService.create$entity$(request);\n  }\n\n  @PostMapping(value = \"valid/{id}\")\n  public OpenAPIResponse<String> valid$entity$(@PathVariable Long id) {\n    return $lowerEntity$HsfService.valid$entity$(id);\n  }\n\n  @PostMapping(value = \"invalid/{id}\")\n  public OpenAPIResponse<String> invalid$entity$(@PathVariable Long id) {\n    return $lowerEntity$HsfService.invalid$entity$(id);\n  }\n\n  @PostMapping(value = \"update$entity$\")\n  public OpenAPIResponse<String> update$entity$(@RequestBody $entity$UpdateRequest request) {\n    return $lowerEntity$HsfService.update$entity$(request);\n  }\n\n  @PostMapping(value = \"findByPage\")\n  public OpenAPIResponse<PageResult<$entity$Response>> findByPage(@RequestBody PageRequestWrapper<$entity$QueryRequest> query) {\n    return $lowerEntity$HsfService.findByPage(query);\n  }\n\n  @GetMapping(value = \"findById/{id}\")\n  public OpenAPIResponse<$entity$Response> findById(@PathVariable Long id){\n    return $lowerEntity$HsfService.findById(id);\n  }\n\n}",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "entity",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        },
+        {
+          "name": "lowerEntity",
+          "expression": "camelCase(entity)",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "a679dde974817b1cdce91157d036f8135a420d86c4512e9f9087c71cd6be6d1d",
+      "role": "HSF 转接",
+      "status": "待核",
+      "review": "依赖 HSF 接口、版本化路由与请求响应模型。和同名直接入口按契约择一。"
+    },
+    {
+      "name": "ph-hsf-service",
+      "value": "public interface I$entity$HsfService {\n\n  /**\n   * 根据id查询\n   * @param id\n   * @return\n   */\n  OpenAPIResponse<$entity$Response> findById(Long id);\n\n  /**\n   * 创建\n   * @param dto\n   * @return\n   */\n\n  OpenAPIResponse<Long> create$entity$($entity$CreateRequest dto);\n\n  /**\n   * 更新用户\n   * @param updater\n   * @return\n   */\n\n  OpenAPIResponse<String> update$entity$($entity$UpdateRequest updater);\n\n  /**\n   * 启用\n   * @param id\n   * @return\n   */\n\n  OpenAPIResponse<String> valid$entity$(Long id);\n\n  /**\n   * 禁用\n   * @param id\n   * @return\n   */\n\n  OpenAPIResponse<String> invalid$entity$(Long id);\n\n  /**\n   * 分页\n   * @param query\n   * @return\n   */\n\n  OpenAPIResponse<PageResult<$entity$Response>> findByPage(PageRequestWrapper<$entity$QueryRequest> query);\n  \n}",
+      "description": "",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "entity",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "78b0d08abffd37bb778a0db6bd901f0ad346202f5f33cd65e55efee4171a50bf",
+      "role": "HSF 接口",
+      "status": "待核",
+      "review": "需要 API 模块、版本和 DTO 契约。清理固定的“更新用户”注释。"
+    },
+    {
+      "name": "ph-hsf-impl",
+      "value": "@Service\npublic class $entity$HsfServiceImpl implements I$entity$HsfService {\n\n  @Autowired\n  private I$entity$Service $lowerEntity$Service;\n\n  @Override\n  public OpenAPIResponse<$entity$Response> findById(Long id) {\n    $entity$Vo vo = $lowerEntity$Service.findById(id);\n    $entity$Response res = $entity$Mapper.INSTANCE.voToRes(vo);\n    return OpenAPIResponse.success(res);\n  }\n\n  @Override\n  public OpenAPIResponse<Long> create$entity$($entity$CreateRequest request) {\n    $entity$Dto dto = $entity$Mapper.INSTANCE.requestToDto(request);\n    return OpenAPIResponse.success($lowerEntity$Service.create$entity$(dto));\n  }\n\n  @Override\n  public OpenAPIResponse<String> update$entity$($entity$UpdateRequest request) {\n    $entity$Updater updater = $entity$Mapper.INSTANCE.updateRequestToUpdater(request);\n    updater.setId(request.getId());\n    $lowerEntity$Service.update$entity$(updater);\n    return OpenAPIResponse.success(ErrorCode.SUCCESS.getName());\n  }\n\n  @Override\n  public OpenAPIResponse<String> valid$entity$(Long id) {\n    $lowerEntity$Service.valid$entity$(id);\n    return OpenAPIResponse.success(ErrorCode.SUCCESS.getName());\n  }\n\n  @Override\n  public OpenAPIResponse<String> invalid$entity$(Long id) {\n    $lowerEntity$Service.invalid$entity$(id);\n    return OpenAPIResponse.success(ErrorCode.SUCCESS.getName());\n  }\n\n  @Override\n  public OpenAPIResponse<PageResult<$entity$Response>> findByPage(\n      PageRequestWrapper<$entity$QueryRequest> query) {\n    $entity$Query rq = $entity$Mapper.INSTANCE.queryRequestToquery(query.getBean());\n    PageRequestWrapper<$entity$Query> pageRequestWrapper = new PageRequestWrapper();\n    pageRequestWrapper.setPage(query.getPage());\n    pageRequestWrapper.setPageSize(query.getPageSize());\n    pageRequestWrapper.setBean(rq);\n    Page<$entity$Vo> page = $lowerEntity$Service.findByPage(pageRequestWrapper);\n    PageResult pageResult = PageResult\n        .of(page.getContent().stream().map(s -> $entity$Mapper.INSTANCE.voToRes(s)).collect(\n            Collectors.toList()), page.getTotalElements(), page.getSize(), page.getNumber());\n    return OpenAPIResponse.success(pageResult);\n  }\n}",
+      "description": "hsf实现类",
+      "toReformat": "false",
+      "toShortenFQNames": "true",
+      "variables": [
+        {
+          "name": "entity",
+          "expression": "",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        },
+        {
+          "name": "lowerEntity",
+          "expression": "camelCase(entity)",
+          "defaultValue": "",
+          "alwaysStopAt": "true"
+        }
+      ],
+      "context": [
+        {
+          "name": "JAVA_CODE",
+          "value": "true"
+        }
+      ],
+      "sha256": "f337304d4a3f22527ec77f84c2d72348ed0381670fa346f43f63a04cf774307a",
+      "role": "HSF 实现",
+      "status": "待核",
+      "review": "核实服务注册、分页起始值与四个转换方法。原 ph-mapper 未提供对应签名。"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "packageSuffix": "trial",
+  "entity": "TrialPart",
+  "objectPackage": "trialpart",
+  "camelEntity": "trialPart",
+  "tableName": "trial_part",
+  "members": "@$frameworkPackage$.codegen.query.QueryItem\n@javax.persistence.Column(name = \"label\", nullable = false)\nprivate String label;\n\n@$frameworkPackage$.codegen.dto.IgnoreDto\n@$frameworkPackage$.codegen.updater.IgnoreUpdater\n@javax.persistence.Column(name = \"enabled\", nullable = false)\nprivate Boolean enabled = false;\n\npublic void enable() {\n    enabled = true;\n}\n\npublic void disable() {\n    enabled = false;\n}",
+  "methods": [
+    "findById",
+    "findByPage",
+    "create",
+    "update",
+    "valid",
+    "invalid"
+  ],
+  "http": [
+    "findById",
+    "findByPage",
+    "create",
+    "update",
+    "valid",
+    "invalid"
+  ],
+  "route": "trialPart",
+  "predicate": "query.getBean() == null || query.getBean().getLabel() == null ? root.id.isNotNull() : root.label.eq(query.getBean().getLabel())",
+  "sort": "Sort.by(Sort.Direction.ASC, \"id\")",
+  "validAction": "enable",
+  "invalidAction": "disable"
+}

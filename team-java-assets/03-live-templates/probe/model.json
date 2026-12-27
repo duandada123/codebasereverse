@@ -1,0 +1,22 @@
+{
+  "baseline": "03 / isolated lookup example / model",
+  "values": {
+    "packageSuffix": "trial",
+    "frameworkPackage": "com.bjzdph",
+    "entity": "TrialPart",
+    "objectPackage": "trialpart",
+    "camelEntity": "trialPart",
+    "tableName": "trial_part",
+    "route": "trialPart"
+  },
+  "files": [
+    {
+      "template": "templates/Entity.java.tpl",
+      "path": "src/main/java/{{packagePath}}/domain/{{objectPackage}}/{{entity}}.java"
+    },
+    {
+      "template": "templates/Repository.java.tpl",
+      "path": "src/main/java/{{packagePath}}/domain/{{objectPackage}}/repository/{{entity}}Repository.java"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "java": "1.8.0_421",
+  "maven": "3.5.3",
+  "templates": {
+    "jar": {
+      "inputs": {
+        "pom.xml": "97519ce1ca81ab770844ff3599c3614f3810446b70bfa97cf3600c8bf3ef8cee",
+        "src/main/resources/application.properties": "3d977ef5d9b080febc6ad3b49a7bdc7415e05c9c5af2ff784c98d59e67d25672",
+        "src/main/java/com/zdph/sample/package-info.java": "0264212e37cc35702f33a93a53acf26c53efdb4756342748a289661d94172eea",
+        "src/main/java/com/zdph/sample/SampleApplication.java": "d3d223cd9e7942dca415c7bf358e84650f6661e7bf4ea61cdc8af8636963bf69",
+        "src/main/java/com/zdph/sample/infrastructure/config/JpaConfig.java": "6296945982e66fcac7918d71704855cd0dd4d9e75f6cb9ab7b82c0b2c4888986",
+        "src/test/java/com/zdph/sample/SampleApplicationTest.java": "a19994c4710234d4f864f97ee91e94e8ebc5119b952744e02eed840edf3c02ef"
+      },
+      "local": {
+        "command": "mvn -B -o -Plocal package",
+        "tests": {
+          "tests": "1",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "0"
+        },
+        "manifest": [
+          "Start-Class: com.zdph.sample.SampleApplication",
+          "Main-Class: org.springframework.boot.loader.JarLauncher"
+        ],
+        "libs": [
+          "BOOT-INF/classes/com/bjzdph/jpa/support/QBaseJpaAggregate.class",
+          "BOOT-INF/lib/tomcat-embed-core-9.0.34.jar",
+          "BOOT-INF/lib/h2-1.4.200.jar"
+        ],
+        "java_jar_started": true
+      },
+      "regular": {
+        "command": "mvn -B -o package",
+        "tests": {
+          "tests": "1",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "0"
+        },
+        "manifest": [
+          "Start-Class: com.zdph.sample.SampleApplication",
+          "Main-Class: org.springframework.boot.loader.JarLauncher"
+        ],
+        "libs": [
+          "BOOT-INF/classes/com/bjzdph/jpa/support/QBaseJpaAggregate.class",
+          "BOOT-INF/lib/tomcat-embed-core-9.0.34.jar"
+        ]
+      },
+      "plan": "jar.json",
+      "plan_sha256": "348b6018028eeedac1030bb6092fe2a50ee7e21c6cd8c1c1173089e96e4c11b5"
+    },
+    "war": {
+      "inputs": {
+        "pom.xml": "04d447ce57fb30f8d69cbf4f24dc7e7e494079864fe1f0eec7b3b9ea83e053d3",
+        "src/main/resources/application.properties": "3d977ef5d9b080febc6ad3b49a7bdc7415e05c9c5af2ff784c98d59e67d25672",
+        "src/main/java/com/zdph/sample/package-info.java": "0264212e37cc35702f33a93a53acf26c53efdb4756342748a289661d94172eea",
+        "src/main/java/com/zdph/sample/SampleApplication.java": "d3d223cd9e7942dca415c7bf358e84650f6661e7bf4ea61cdc8af8636963bf69",
+        "src/main/java/com/zdph/sample/ServletInitializer.java": "4165afd7fc76dfa5ddee6580e8763b87f816761c06cce6b7b32f607dbc80bbd3",
+        "src/main/java/com/zdph/sample/infrastructure/config/JpaConfig.java": "6296945982e66fcac7918d71704855cd0dd4d9e75f6cb9ab7b82c0b2c4888986",
+        "src/test/java/com/zdph/sample/SampleApplicationTest.java": "a19994c4710234d4f864f97ee91e94e8ebc5119b952744e02eed840edf3c02ef"
+      },
+      "local": {
+        "command": "mvn -B -o -Plocal package",
+        "tests": {
+          "tests": "1",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "0"
+        },
+        "manifest": [
+          "Start-Class: com.zdph.sample.SampleApplication",
+          "Main-Class: org.springframework.boot.loader.WarLauncher"
+        ],
+        "libs": [
+          "WEB-INF/classes/com/bjzdph/jpa/support/QBaseJpaAggregate.class",
+          "WEB-INF/classes/com/zdph/sample/ServletInitializer.class",
+          "WEB-INF/lib/h2-1.4.200.jar",
+          "WEB-INF/lib-provided/tomcat-embed-core-9.0.34.jar"
+        ],
+        "java_jar_started": true
+      },
+      "regular": {
+        "command": "mvn -B -o package",
+        "tests": {
+          "tests": "1",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "0"
+        },
+        "manifest": [
+          "Start-Class: com.zdph.sample.SampleApplication",
+          "Main-Class: org.springframework.boot.loader.WarLauncher"
+        ],
+        "libs": [
+          "WEB-INF/classes/com/bjzdph/jpa/support/QBaseJpaAggregate.class",
+          "WEB-INF/classes/com/zdph/sample/ServletInitializer.class",
+          "WEB-INF/lib-provided/tomcat-embed-core-9.0.34.jar"
+        ]
+      },
+      "plan": "war.json",
+      "plan_sha256": "18eace2eaf5561554da7be1f91aa07d9cad8c4da92a303a7edf84c89be96bb29"
+    }
+  },
+  "original_poms": {
+    "invoice": "offline validate failed: stray x and missing reactor-bom:2020.0.7",
+    "order": "offline validate passed"
+  },
+  "apt": {
+    "template": "jar.json",
+    "entity": "com.zdph.sample.domain.part.Part",
+    "input": "01-framework/inventory/Part.java.txt with JPA Entity, new package and one-time GenMapper",
+    "first": "mvn -B -nsu compile",
+    "next": "mvn -B -nsu test",
+    "second_pass": "Remove GenMapper, add dtoToEntity, saveAndFlush, check QueryDSL count == 1",
+    "mapper_unchanged": true,
+    "outputs": [
+      "BasePartDto.java",
+      "BasePartUpdater.java",
+      "BasePartVo.java",
+      "PartMapperImpl.java",
+      "QBaseJpaAggregate.java",
+      "QPart.java"
+    ],
+    "tests": [
+      "[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.43 s - in com.zdph.sample.PartTest",
+      "[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.529 s - in com.zdph.sample.SampleApplicationTest",
+      "[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0"
+    ]
+  },
+  "artifacts": {
+    "sz-commons-1.0.0-SNAPSHOT.jar": "a035def4e0dcf466cc95fdb6bb3a19aa0e06684c39364da97abbcfd4414207fc",
+    "sz-jpa-spring-boot-starter-1.0.0-SNAPSHOT.jar": "155ffbb6883e984f8d14eb9f75027f9526f5a40f7365ea34c6c72b639fd0af91",
+    "sz-codegen-1.0.0-SNAPSHOT.jar": "961a59cc8e23fdca797b4e572cdc8dacd1200309d524cd2f214a4818217d3ed3"
+  }
+}

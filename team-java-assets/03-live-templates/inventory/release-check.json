@@ -1,0 +1,25 @@
+{
+  "framework": "com.bjzdph",
+  "combinations": 728,
+  "projects": {
+    "lookup": [
+      "loadsJpaAndQueryDsl",
+      "onlyLookup"
+    ],
+    "full": [
+      "loadsJpaAndQueryDsl",
+      "sixOperations"
+    ]
+  },
+  "ideaShortcuts": 41,
+  "hashes": {
+    "scripts/objects.py": "b18babb7f3c69e86eed5d78ac6f5bdf84dc6c308d42ff62e30ff2cb9b175428d",
+    "assets/objects/classes.json": "2ee88e015a5bdbad7b2702864f91323018b1fcf03fa2ed3d7ed0531a59a90d0f",
+    "assets/objects/idea/bjzdph.xml": "f11d7bf2226d1c7ba0957657f3ac92742699b66c2ba12b7f3e007c519ba1fe12",
+    "assets/objects/lookup.json": "51cf012db5c7268f72b18385a726a0b094298c726e8c07eb302709863ac4759e",
+    "assets/objects/mapper.json": "59a7c00c50f0695ac02b254782a01c7607dbe98f4296bf8eb86cfc3d2fb1f64d",
+    "assets/objects/methods.json": "e5aa37e667f01b535a8ec35fe03050918474fc38da543cafe7ea1055483abe57",
+    "assets/objects/snippets.json": "9ebd51f588783b084e2dc94ae0f39951de2a40603ccbff929036f01aaa0ba125"
+  },
+  "zipSha256": "4b81de90c20ecb2d82cd97dd1f3757fe908f0e1464bc6f4c58af288b383f8ad0"
+}
