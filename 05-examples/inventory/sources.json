@@ -1,0 +1,354 @@
+[
+  {
+    "example": "01",
+    "service": "invoice",
+    "path": "controller/ConfigDictController.java",
+    "sha256": "374b7f00584383a44b1dcad8864ee9b1fc6187c8c0f25bc3f558663257e7965f",
+    "ranges": [
+      {
+        "lines": "36-40",
+        "sha256": "3434eaad8b6d427536c562409bacdc7db7675fe914589eb52da7b0cb7b1273ef"
+      },
+      {
+        "lines": "49-72",
+        "sha256": "e00885bbb2e87ca711e2757795a27bf4fe2581b7b287753c37b93b89b60513be"
+      }
+    ]
+  },
+  {
+    "example": "01",
+    "service": "invoice",
+    "path": "domain/configdict/ConfigDict.java",
+    "sha256": "b0ab574af946d7d2e50b0decd4770f427fd73ee5594603e869266dfc4c99721d",
+    "ranges": [
+      {
+        "lines": "16-37",
+        "sha256": "943be2b4a56aa717d820ac13ded6a31a1f2bb17eaf69214af745d5045d0f4579"
+      }
+    ]
+  },
+  {
+    "example": "01",
+    "service": "invoice",
+    "path": "domain/configdict/application/ConfigDictServiceImpl.java",
+    "sha256": "2c1846a6dfd06d1958a0b8bbaf4c0200d0a993101d5551bebf0d459a21383991",
+    "ranges": [
+      {
+        "lines": "31-47",
+        "sha256": "a7f23b798aa734218f9c3b7bd136a61d7ea71b2d87462f388a84513b56dda1f1"
+      },
+      {
+        "lines": "57-72",
+        "sha256": "7524f8360773e1dd182cbb4f385babfdf6f4aeee97de7b2356d646163c6fe0be"
+      }
+    ]
+  },
+  {
+    "example": "01",
+    "service": "invoice",
+    "path": "domain/configdict/mapper/ConfigDictMapper.java",
+    "sha256": "6359051de435671724b8d260a1acf5b62d1faf67abcf1164ca0295747a2b09ef",
+    "ranges": [
+      {
+        "lines": "17-33",
+        "sha256": "638c6876987e030193662edb467ea872155cd7f31e89e96bd9ce2c776a5ad07e"
+      }
+    ]
+  },
+  {
+    "example": "01",
+    "service": "invoice",
+    "path": "domain/configdict/repository/ConfigDictRepository.java",
+    "sha256": "ec5e7f82bede2d7ed989e14908b54ed9c6fe4b2a808e3e56a0bc53d6d98fdfc9",
+    "ranges": [
+      {
+        "lines": "9-18",
+        "sha256": "88a4cd52d1206885ef49390e59335bb9f0c429190390cb8cd0cd184eeebf584f"
+      }
+    ]
+  },
+  {
+    "example": "02",
+    "service": "invoice",
+    "path": "domain/applyrecord/application/OrderApplyRecordServiceImpl.java",
+    "sha256": "0699d3446f748e07f0ad6e9bca3b0cf5d902df52e18b7ca39bcfff4adb00a1ef",
+    "ranges": [
+      {
+        "lines": "47-49",
+        "sha256": "762d748fb32d1b0700f9f91a200f5d6cc21c812e7a8ebaa7fd10c9e150dcc091"
+      },
+      {
+        "lines": "79-89",
+        "sha256": "0ee4e31c5172e0cb4e5eed071be87b09e89afce0e45fdbbe471a57910c5e8e8a"
+      }
+    ]
+  },
+  {
+    "example": "02",
+    "service": "invoice",
+    "path": "domain/applyrecord/OrderApplyRecord.java",
+    "sha256": "e67ee2411833959ebe38e5e2dcf15063e61c0e3acfffe26afefd377d92d8cbc6",
+    "ranges": [
+      {
+        "lines": "167-175",
+        "sha256": "4e1f70b3a705069da23aed5893a84993bcb6e4ba080198496dbdbc7762155c6d"
+      }
+    ]
+  },
+  {
+    "example": "02",
+    "service": "invoice",
+    "path": "domain/applyrecord/event/MakeOutInvoiceEventProcessor.java",
+    "sha256": "4cff3209f18d6e1ef7089f02cb45e2e5388867be7e2a7aab55873dc487805bba",
+    "ranges": [
+      {
+        "lines": "68-74",
+        "sha256": "e4767106a12e2918a478ee2f189a8f4de66731239206a976cf3cbe6209ace712"
+      },
+      {
+        "lines": "84-92",
+        "sha256": "2ac8d50d187bc87992d9cdf53a7187ecbcfee7b5aa0443872f5aa1e1e9e25d33"
+      },
+      {
+        "lines": "102-181",
+        "sha256": "e28c5058477e1606ff3b88cd8779271fbb0e3c4ddf1aed9d55ff3ac3f038cdf2"
+      }
+    ]
+  },
+  {
+    "example": "02",
+    "service": "invoice",
+    "path": "domain/invoicerecord/application/InvoiceRecordServiceImpl.java",
+    "sha256": "5882893202c6e7137b88b178c9d450948691ba1928892be8af65d7958e6ce8d5",
+    "ranges": [
+      {
+        "lines": "55-56",
+        "sha256": "66678a340f3d9dec47e24f3f7f8b1448a9eb6562f5a8a7a9b898bc3bb5fc99c6"
+      },
+      {
+        "lines": "73-95",
+        "sha256": "87b1b63403200b65cd88bf9939043159661119169859c0198979f6c3f72e0c2d"
+      }
+    ]
+  },
+  {
+    "example": "02",
+    "service": "invoice",
+    "path": "domain/invoicerecord/repository/InvoiceRecordRepository.java",
+    "sha256": "a90fbaa2c41356d8b8236ae6ee5466cb9f9b46790a0dcb5f42ad0e5917ab76c4",
+    "ranges": [
+      {
+        "lines": "12-12",
+        "sha256": "c50ef5c699e05d000c0e8359ef1ec7578330defedd23fa93b8d1035ce93abddf"
+      }
+    ]
+  },
+  {
+    "example": "02",
+    "service": "invoice",
+    "path": "domain/invoicerecord/InvoiceRecord.java",
+    "sha256": "2d5f6bcfdbcd3db31bc9fea38c2e36ac340286ec02c9d2d53929edb5279aab9b",
+    "ranges": [
+      {
+        "lines": "256-258",
+        "sha256": "0fecb8d913e7c82e9af43eb97da4855c5f58c0fd2f1aff50e7901d5655d28340"
+      }
+    ]
+  },
+  {
+    "example": "02",
+    "service": "invoice",
+    "path": "domain/invoicerecord/application/InvoiceRecordItemServiceImpl.java",
+    "sha256": "416d340b5b6867b6e3a424a9f4212b70a18a32729ccd1be1fa8e849b2aa7dae1",
+    "ranges": [
+      {
+        "lines": "29-32",
+        "sha256": "9d695efdf9f030ea3842bffcc2fefd802a3a2aea396c87a3f6c4e1aa7076fd79"
+      },
+      {
+        "lines": "38-52",
+        "sha256": "037d9f43e97f416f60ceafb473ebb8f4848ffd37870a44cb2c8f80f9acbad641"
+      }
+    ]
+  },
+  {
+    "example": "02",
+    "service": "invoice",
+    "path": "domain/invoicerecord/repository/InvoiceRecordItemRepository.java",
+    "sha256": "cfc24e99a6d77e62b8fb9cf4b0fda22720e8ed197930efb654c755776fc59edc",
+    "ranges": [
+      {
+        "lines": "11-11",
+        "sha256": "9d76ddabf85d2ecd3f9029bad5392a09e234aa63ccfb7c86cd8c560e2639452f"
+      }
+    ]
+  },
+  {
+    "example": "02",
+    "service": "invoice",
+    "path": "domain/invoicerecord/InvoiceRecordItem.java",
+    "sha256": "1e5aa513aa4cb373d799438a789cbf91a4ac4ff8f195cb5f17cc88fa84f1b90e",
+    "ranges": [
+      {
+        "lines": "50-57",
+        "sha256": "39e5f54974c8a7759e100159016862bbdf8717ed8a5528936cfa0312f292bab0"
+      }
+    ]
+  },
+  {
+    "example": "03",
+    "service": "invoice",
+    "path": "controller/InvoiceReviewController.java",
+    "sha256": "e6c8dfd7f6824156e72c1a588541ca61df5227f5ef303e5ca2e5d6cd73ae4095",
+    "ranges": [
+      {
+        "lines": "43-53",
+        "sha256": "711f3156b23bba078ad1be7c3adf00cc6a9182c9be9938b093e68dbabbf181d3"
+      }
+    ]
+  },
+  {
+    "example": "03",
+    "service": "invoice",
+    "path": "service/impl/InvoiceReviewServiceImpl.java",
+    "sha256": "e904718ae712dd030aaaf389d28699a719fcb04b0abd51400ba2c12bc5a5532a",
+    "ranges": [
+      {
+        "lines": "73-74",
+        "sha256": "66678a340f3d9dec47e24f3f7f8b1448a9eb6562f5a8a7a9b898bc3bb5fc99c6"
+      },
+      {
+        "lines": "228-246",
+        "sha256": "ce9e9972b505dac9fe81177b380726fa365b1090641330764e7c061e6e33e86c"
+      }
+    ]
+  },
+  {
+    "example": "03",
+    "service": "invoice",
+    "path": "domain/invoicerecord/application/InvoiceRecordServiceImpl.java",
+    "sha256": "5882893202c6e7137b88b178c9d450948691ba1928892be8af65d7958e6ce8d5",
+    "ranges": [
+      {
+        "lines": "55-56",
+        "sha256": "66678a340f3d9dec47e24f3f7f8b1448a9eb6562f5a8a7a9b898bc3bb5fc99c6"
+      },
+      {
+        "lines": "250-262",
+        "sha256": "cb5d89840f464414a2d06d5435c2dfa2cfa5ba426fbec3d840d4d0670e4b5a93"
+      }
+    ]
+  },
+  {
+    "example": "03",
+    "service": "invoice",
+    "path": "domain/invoicerecord/InvoiceRecord.java",
+    "sha256": "2d5f6bcfdbcd3db31bc9fea38c2e36ac340286ec02c9d2d53929edb5279aab9b",
+    "ranges": [
+      {
+        "lines": "33-40",
+        "sha256": "c7778ff27c4ffa7c997363a5d65f8c88c094a55303232b6c5f09b98bf9a4c822"
+      },
+      {
+        "lines": "115-119",
+        "sha256": "a0024ffced1d8e1d646c26e3825c3ce749ae3617af6117866c6685885f53d717"
+      },
+      {
+        "lines": "176-199",
+        "sha256": "59fae7301e0c74e53cf9beed3b4cc0723cc1f80aabb7d6d6835e45c57f7c0dc5"
+      }
+    ]
+  },
+  {
+    "example": "03",
+    "service": "invoice",
+    "path": "domain/invoicerecord/event/InvoiceRecordEventProcessor.java",
+    "sha256": "090dd68a3456cbce85187dcf4a7c3a2e3073a8a2d916b892b6b4cd310a7b2ba3",
+    "ranges": [
+      {
+        "lines": "35-58",
+        "sha256": "79e38da80dd1e13fd8fe6a71a00668ba847faa610158085337e58ca0ffdab0f8"
+      }
+    ]
+  },
+  {
+    "example": "03",
+    "service": "invoice",
+    "path": "domain/applyrecord/event/InvoiceAuditRejectEventProcessor.java",
+    "sha256": "9e7042e6224b460ebaa4b61585a0a717c16715338ff8c5b402f615a5725c3d6f",
+    "ranges": [
+      {
+        "lines": "37-50",
+        "sha256": "7760ddcd5c26af4c915711ff7ccd649bb1c39d91170a4a3565c1da87a4606618"
+      }
+    ]
+  },
+  {
+    "example": "04",
+    "service": "order",
+    "path": "hsf/OrderCoreServiceImpl.java",
+    "sha256": "26a53779bd6105b39b1fe6e1cb8bf9f269458f9edd09b03b373c2bd29b3454eb",
+    "ranges": [
+      {
+        "lines": "139-193",
+        "sha256": "6d1539e11b15f67e739fbaf7611aefa792db1f8ac7d6350e75449969a786bb23"
+      },
+      {
+        "lines": "464-478",
+        "sha256": "37b2a3ba01b5b2eecb75645749dae511a8a3ba9338121c4e1cdaf8baea28be7e"
+      }
+    ]
+  },
+  {
+    "example": "04",
+    "service": "order",
+    "path": "domain/provider/qrcode/QrCodePayOnlineProvider.java",
+    "sha256": "42e6a4cfcd62574b0923ce86fa0943665b030092253ca47d7c3792f52ff3ba34",
+    "ranges": [
+      {
+        "lines": "30-60",
+        "sha256": "24cf7ca78454d30d067736cb4108410f1c964e2b301807aafe8cd8eabebb9aae"
+      }
+    ]
+  },
+  {
+    "example": "04",
+    "service": "order",
+    "path": "infrastructure/config/ProviderConfig.java",
+    "sha256": "0efbb335454e591afe690db06fc463f4847018884f140c5c5c6f6dd834d8f300",
+    "ranges": [
+      {
+        "lines": "34-35",
+        "sha256": "9d8bd559b426cb461aff937faf302af4074173d99a555f0f420549d302df3452"
+      },
+      {
+        "lines": "244-258",
+        "sha256": "4af647a598c7774fbf6310902be4f2da8a6c8da452e80cd3f998f05958d86622"
+      }
+    ]
+  },
+  {
+    "example": "04",
+    "service": "order",
+    "path": "domain/filter/DefaultPayOnlineFilterChain.java",
+    "sha256": "b782effd0670269ed08da0cc9c281cb17f577d263873c01a195e996c4ff26431",
+    "ranges": [
+      {
+        "lines": "16-27",
+        "sha256": "df55571ff19e5a1e827f93f1aba3ccc4d6304aaeff67532681428d6d6b07db03"
+      }
+    ]
+  },
+  {
+    "example": "04",
+    "service": "order",
+    "path": "domain/filter/general/OldOrderDuplicateFilter.java",
+    "sha256": "70ea2261ff7db7ce5123a65f864d2bba7c9714bad775b73bbbe2954abde6ad1a",
+    "ranges": [
+      {
+        "lines": "28-40",
+        "sha256": "41cca7eaac8768bdb49f9b500b423f5b3c97787a968497675918d01b183f886f"
+      }
+    ]
+  }
+]

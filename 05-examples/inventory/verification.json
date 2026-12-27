@@ -1,0 +1,41 @@
+{
+  "cases": {
+    "com.zdph.trial.ExampleTest": [
+      "approveOnlyOnce",
+      "cannotApproveRejected",
+      "failedSecondLineRollsBackHeaderAndFirstLine",
+      "filterPageAndExcludeWrites",
+      "mergeLinesAndCheckTotal"
+    ],
+    "com.zdph.trial.RoutingTest": [
+      "ambiguousRouteStops",
+      "invalidOrUnsupportedStops",
+      "onlyMatchedProviderExecutes",
+      "replaySkipsExecution"
+    ],
+    "com.zdph.trial.TrialApplicationTest": [
+      "loadsJpaAndQueryDsl"
+    ]
+  },
+  "environment": "Java 8 / Maven offline / Spring Boot / H2 / MockMvc",
+  "inputs": {
+    "demo/dictionary.json": "a7d6803e129268e8aea4bed75c8f46d814310a9ed001f384eb03627bc06b8fd4",
+    "demo/src/main/java/com/zdph/trial/domain/review/application/IReviewService.java": "dc95cacaf7846f269a67f0edf126240059da88f3606d0cf67d494f3a9b418854",
+    "demo/src/main/java/com/zdph/trial/domain/review/application/ReviewServiceImpl.java": "4e93dfafb618dd8630c3a3b9899ed9b640b2af612acad0ef0ed12b7b0fd69eaa",
+    "demo/src/main/java/com/zdph/trial/domain/review/repository/ReviewLineRepository.java": "93c5cd703249afa6cee10a6536a9cfb3f5fffcbb681363a2511f7b1336f10c54",
+    "demo/src/main/java/com/zdph/trial/domain/review/repository/ReviewRepository.java": "758b86c6aabe90cdeea97c4213179db459622373e74fb02ac499058a7a496a51",
+    "demo/src/main/java/com/zdph/trial/domain/review/Review.java": "1033158a69c55512f55fe87bb506f9a4e8cd4d2d3223ac9f2847a78131f78421",
+    "demo/src/main/java/com/zdph/trial/domain/review/ReviewDecided.java": "20adceab6926578c55e43a63186ac860ce54fd0f5ce5dc702551380518a67d7d",
+    "demo/src/main/java/com/zdph/trial/domain/review/ReviewLine.java": "9525ef7b628bb9fb557d451038dce2a24b97f813895274024c82b42841cff263",
+    "demo/src/main/java/com/zdph/trial/domain/route/RequestRouter.java": "a25e4dd8cdcec09e621bb1b6a44eb47743fa90659b88e6ad19628b087f18d65f",
+    "demo/src/test/java/com/zdph/trial/ExampleTest.java": "f894b3265a787c30acca3101b4b31582622c1bbebf527f508ee83b12f6f9d41f",
+    "demo/src/test/java/com/zdph/trial/RoutingTest.java": "2b2d9abf01660ce39e8fdcc5ea5ad3a3ccd62a6a911555dbdca37a46cdf9701f",
+    "verify.py": "c3e6cb46923bfaa39546954a260ac8bcb1cbcff32f4deb418fdfc32181f823bc"
+  },
+  "skillZipSha256": "4a04d54f1591c072559d8cf77afd0c2e31e833df112c8fe22e1533accceac4e4",
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "expectedSqlState": "22001"
+}

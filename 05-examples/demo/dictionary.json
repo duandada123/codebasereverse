@@ -1,0 +1,19 @@
+{
+  "packageSuffix": "trial",
+  "entity": "DictEntry",
+  "objectPackage": "dictentry",
+  "camelEntity": "dictEntry",
+  "tableName": "dict_entry",
+  "members": "@$frameworkPackage$.codegen.query.QueryItem\n@javax.persistence.Column(nullable = false)\nprivate String dictKey;\n\n@javax.persistence.Column(nullable = false)\nprivate String dictValue;",
+  "methods": [
+    "findById",
+    "findByPage"
+  ],
+  "http": [
+    "findById",
+    "findByPage"
+  ],
+  "route": "dictionary",
+  "predicate": "query.getBean() == null || query.getBean().getDictKey() == null ? root.id.isNotNull() : root.dictKey.eq(query.getBean().getDictKey())",
+  "sort": "Sort.by(Sort.Direction.DESC, \"createdAt\", \"id\")"
+}
