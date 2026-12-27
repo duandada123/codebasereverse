@@ -31,7 +31,7 @@
 
 ## 20 个显式 JPA 表映射
 
-字段详表见 [实体字段索引](<E:/ai-work/codebase-reverse/docs/orderservices/inventory/entity-fields.md>)。以下是责任说明，尚未验证物理外键。
+字段详表见 [实体字段索引](<inventory/entity-fields.md>)。以下是责任说明，尚未验证物理外键。
 
 | 模块 | 表 | 责任及关联 |
 | --- | --- | --- |
@@ -79,7 +79,7 @@
 | fin_invoice_record | 旧发票资料读取 | gx-data-syncsrv 的订单投影 |
 | job_config | 批处理任务参数与进度资料 | 两个 sync 工程 |
 
-其中显式 SQL 表名与按模型推导的候选已分别表述。主要 SQL 定位见 [Java SQL 候选](<E:/ai-work/codebase-reverse/docs/orderservices/inventory/sql-table-candidates.csv>)；21 处 SQL 注解见 [注解索引](<E:/ai-work/codebase-reverse/docs/orderservices/inventory/sql-annotations.csv>)。
+其中显式 SQL 表名与按模型推导的候选已分别表述。主要 SQL 定位见 [Java SQL 候选](<inventory/sql-table-candidates.csv>)；21 处 SQL 注解见 [注解索引](<inventory/sql-annotations.csv>)。
 
 ## 主要数据关系
 

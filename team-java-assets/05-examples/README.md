@@ -11,6 +11,12 @@
 
 只需常规增改查和启停时，可直接查看 [03 的六种方法输入](../03-live-templates/tests/full.json)及[接口测试](../03-live-templates/tests/full/OperationsTest.java)。创建和更新方法必须出现在已确认的需求中。审核类命令需要单独的前置条件和状态行为。
 
+## 从逆向资料继续提炼
+
+- 在[发票数据与组件](../../docs/invoiceservices/data-and-components.md)查字典和数据约束，在[发票业务主链](../../docs/invoiceservices/business-flows.md)查主子表、审核和异常分支。
+- 在[订单业务主链](../../docs/orderservices/business-flows.md)查校验顺序与路由，在[订单与发票集成](../../docs/orderservices/invoice-integration.md)核对服务边界。
+- 记录场景编号和调用链，用[来源清单](inventory/sources.json)复核本机代码。分开写明历史实现、适用前提、反例和拟采用的规则，补上可运行测试后再评审。换机器时见[项目交接](../../docs/project-management/README.md)。
+
 ## 怎样在代码生成中使用
 
 1. **C0–C1 确认依据。** 记录需求版本、用例、领域行为、表结构、接口、权限和失败结果。样例中的业务假设只在该样例内有效。对于主子表审核，可以组合 02 与 03。
@@ -20,10 +26,10 @@
 
 ## 运行与证据
 
-使用已安装的独立 Skill、JDK 8、Python 3.9+ 和具备离线依赖的 Maven。框架 com.bjzdph 构件可从 [01 框架](../01-framework/README.md)安装。在本目录运行以下命令。
+使用工程内的独立 Skill、JDK 8、Python 3.9+ 和具备离线依赖的 Maven。框架 com.bjzdph 构件可从 [01 框架](../01-framework/README.md)安装。在本目录运行以下命令。
 
 ~~~powershell
-$skill = Join-Path $env:USERPROFILE '.codex/skills/team-java-codegen'
+$skill = Join-Path (Get-Location).Path '../../skills/team-java-codegen'
 python -B -X utf8 ./verify.py $skill
 ~~~
 

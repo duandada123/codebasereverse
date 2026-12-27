@@ -59,7 +59,7 @@ python -B -X utf8 ./tests/verify.py ./release
 使用 JDK 8、Maven 3.5.3、Python 3.9+ 和已缓存的团队 Maven 构件。在此目录运行下方命令。脚本只在新建的临时目录写工程及验证输出。固定样例中的生成计划不能直接用于存量业务工程。
 
 ```powershell
-$skill = Join-Path $env:USERPROFILE '.codex/skills/team-java-codegen'
+$skill = Join-Path (Get-Location).Path '../../skills/team-java-codegen'
 python -B -X utf8 ./probe/verify.py $skill
 ```
 

@@ -2,14 +2,16 @@
 
 这里保存团队的原始输入。先准备一套版本一致、能够复现的开发环境和一个完整功能。可直接放入原件的副本，或在对应目录用 Markdown 记录已有路径、版本和运行命令。大型仓库只需登记一次，并在其他分类中标出具体子路径。
 
-## 从 Git 使用本仓库
+## 从原工程使用研发资产
 
-- [独立 Skill 源码](skills/team-java-codegen/SKILL.md)与 04 阶段发布包内容一致。安装时复制整个 team-java-codegen 目录，或直接把该目录作为验证脚本的参数。
-- 01-framework/sources/ 存放本地原件和独立的框架仓库，未随本仓库提交。新环境需提供 com.bjzdph 构件和离线依赖。构件版本与校验信息见[生成器清单](04-code-generator/inventory/processors.json)。涉及原始资料的链接仅在配置了本地副本的环境中有效。
-- 业务工程和测试输出写在独立临时目录。已具备 JDK 8、Maven、Python 及缓存依赖时，从仓库根目录执行以下命令即可复验标准样例。
+本目录随 codebasereverse 一起提交。换机先读[项目交接](../docs/project-management/README.md)。
+
+- [独立 Skill 源码](../skills/team-java-codegen/SKILL.md)与 04 阶段发布包内容一致。安装时复制整个 team-java-codegen 目录，或直接把该目录作为验证脚本的参数。
+- 01-framework/sources/ 存放本地原件和框架快照，未随本仓库提交。新环境需提供 com.bjzdph 构件和离线依赖。构件版本与校验信息见[生成器清单](04-code-generator/inventory/processors.json)。涉及原始资料的链接仅在配置了本地副本的环境中有效。
+- 业务工程和测试输出写在独立临时目录。已具备 JDK 8、Maven、Python 及缓存依赖时，从本目录执行以下命令即可复验标准样例。
 
 ~~~powershell
-python -B -X utf8 ./05-examples/verify.py ./skills/team-java-codegen
+python -B -X utf8 ./05-examples/verify.py ../skills/team-java-codegen
 ~~~
 
 ## 首批材料
@@ -36,8 +38,6 @@ python -B -X utf8 ./05-examples/verify.py ./skills/team-java-codegen
 
 若某项材料暂缺，可先分析已有内容。生成用的技术标准和案例特例需分别核对。共享时使用可替换的环境配置。
 
-## 开始提炼
+## 继续提炼
 
-在此目录打开工作会话，使用以下指令。
-
-> 使用 $team-java-codegen，以当前目录为独立资产库，优先清点前四类材料，核对版本和实际生成结果。选一个有完整需求的样例，提炼框架能力、生成责任、架构约束和待确认差异。原始材料只读，先在对话中输出清单。
+在 codebasereverse 根目录打开工作会话，先读[交接记录](../docs/project-management/README.md)中的当前进度，再核对 05 样例的业务证据和评审问题。各阶段 README 中的相对命令以各自所在目录为起点。

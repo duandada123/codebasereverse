@@ -1,6 +1,6 @@
 # 数据模型与技术依赖
 
-本文为静态模型。30 个显式实体映射不等于整套系统全部物理表；数据库实例、schema、实际列名、索引、约束、分库分表和数据量尚未知。字段索引见 [entity-fields.md](<E:/ai-work/codebase-reverse/docs/invoiceservices/inventory/entity-fields.md>)。
+本文为静态模型。30 个显式实体映射不等于整套系统全部物理表；数据库实例、schema、实际列名、索引、约束、分库分表和数据量尚未知。字段索引见 [entity-fields.md](<inventory/entity-fields.md>)。
 
 ## 核心实体关系
 
@@ -67,7 +67,7 @@ centersrv 和 thirdsrv 都保存票据信息，但前者面向业务申请与状
 
 ## JDBC/SQL 中额外观察到的表
 
-datasync 和 v3data-sync 的许多源对象不是显式 JPA `@Table` 实体，仍通过 JdbcTemplate、SQL 和 RowMapper 访问。以下为人工筛选后的主要表名，完整文本候选见 [SQL 索引](<E:/ai-work/codebase-reverse/docs/invoiceservices/inventory/sql-table-candidates.csv>)。
+datasync 和 v3data-sync 的许多源对象不是显式 JPA `@Table` 实体，仍通过 JdbcTemplate、SQL 和 RowMapper 访问。以下为人工筛选后的主要表名，完整文本候选见 [SQL 索引](<inventory/sql-table-candidates.csv>)。
 
 | 用途 | 表名 | 观察来源 |
 | --- | --- | --- |

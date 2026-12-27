@@ -1,5 +1,7 @@
 # 完整源码逆向工程技能 · codebase-reverse
 
+**跨机器工作** · [项目交接与下一步](docs/project-management/README.md) · [团队研发资产](team-java-assets/README.md) · [独立 Java 代码生成 Skill](skills/team-java-codegen/SKILL.md)
+
 > 把存量源码逆向成**完整、可追溯、可继续钻取、能从源码反查遗漏项**的项目元模型。
 
 本技能是一套面向 AI 编程助手的提示词方法论，可将一个已有源代码项目逆向为功能、实现、架构、接口、对象、组件、配置、物理数据库等维度的完整元模型，并产出逐功能深挖文档（需求 + 实现穿透链 + 数据库追踪）。

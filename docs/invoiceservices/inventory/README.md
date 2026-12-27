@@ -1,6 +1,6 @@
 # 静态资产清单说明
 
-源目录：`E:\work\gxzd\invoiceservices`。生成脚本：[Inventory-InvoiceSource.ps1](<E:/ai-work/codebase-reverse/scripts/Inventory-InvoiceSource.ps1>)。
+源目录：`E:\work\gxzd\invoiceservices`。生成脚本：[Inventory-InvoiceSource.ps1](<../../../scripts/Inventory-InvoiceSource.ps1>)。
 
 ```powershell
 & 'E:\ai-work\codebase-reverse\scripts\Inventory-InvoiceSource.ps1' `

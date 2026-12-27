@@ -10,15 +10,15 @@
 
 | 文档 | 内容 |
 | --- | --- |
-| [业务主链与状态](<E:/ai-work/codebase-reverse/docs/orderservices/business-flows.md>) | 鉴权、上送、计费、扣款回执、解冻、自动扣款、占位费 |
-| [数据模型与组件](<E:/ai-work/codebase-reverse/docs/orderservices/data-and-components.md>) | 新旧表、标识关系、中间件、HSF 与事件机制 |
-| [与发票系统的衔接](<E:/ai-work/codebase-reverse/docs/orderservices/invoice-integration.md>) | 订单侧和已分析发票侧可以接起来的链条，以及尚缺的契约 |
-| [源码缺损与恢复建议](<E:/ai-work/codebase-reverse/docs/orderservices/recovery-findings.md>) | 明确文本损坏、装配缺口、并发/消息/金额问题和补证顺序 |
-| [HTTP 接口索引](<E:/ai-work/codebase-reverse/docs/orderservices/inventory/http-endpoints.md>) | 102 条本地 Controller 映射及源码定位 |
-| [HSF 绑定及实现方法候选](<E:/ai-work/codebase-reverse/docs/orderservices/inventory/rpc-methods.md>) | 13 条提供者绑定，以及 147 个实现类公开方法候选 |
-| [实体字段索引](<E:/ai-work/codebase-reverse/docs/orderservices/inventory/entity-fields.md>) | 20 个显式 JPA 表映射、355 个本类声明字段 |
-| [索引口径](<E:/ai-work/codebase-reverse/docs/orderservices/inventory/README.md>) | 其他 CSV、旧实体字段、资源清单、限制和复跑方法 |
-| [静态核验](<E:/ai-work/codebase-reverse/docs/orderservices/verification.md>) | 文件枚举、源码未改和链接核验 |
+| [业务主链与状态](<business-flows.md>) | 鉴权、上送、计费、扣款回执、解冻、自动扣款、占位费 |
+| [数据模型与组件](<data-and-components.md>) | 新旧表、标识关系、中间件、HSF 与事件机制 |
+| [与发票系统的衔接](<invoice-integration.md>) | 订单侧和已分析发票侧可以接起来的链条，以及尚缺的契约 |
+| [源码缺损与恢复建议](<recovery-findings.md>) | 明确文本损坏、装配缺口、并发/消息/金额问题和补证顺序 |
+| [HTTP 接口索引](<inventory/http-endpoints.md>) | 102 条本地 Controller 映射及源码定位 |
+| [HSF 绑定及实现方法候选](<inventory/rpc-methods.md>) | 13 条提供者绑定，以及 147 个实现类公开方法候选 |
+| [实体字段索引](<inventory/entity-fields.md>) | 20 个显式 JPA 表映射、355 个本类声明字段 |
+| [索引口径](<inventory/README.md>) | 其他 CSV、旧实体字段、资源清单、限制和复跑方法 |
+| [静态核验](<verification.md>) | 文件枚举、源码未改和链接核验 |
 
 ## 范围和可信度
 

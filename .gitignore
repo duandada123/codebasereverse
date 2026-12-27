@@ -27,3 +27,6 @@ docs/meta-model/
 PROGRESS.md
 meta-index.md
 *.local.md
+
+# Per-machine source and Maven paths
+/paths.local.json

@@ -1,6 +1,6 @@
 # 静态索引口径
 
-生成入口：[Inventory-OrderSource.ps1](<E:/ai-work/codebase-reverse/scripts/Inventory-OrderSource.ps1>)。它复用已有参数化 Java 扫描器，并追加 HSF、旧模型和资源扫描；不会重写发票系统报告。
+生成入口：[Inventory-OrderSource.ps1](<../../../scripts/Inventory-OrderSource.ps1>)。它复用已有参数化 Java 扫描器，并追加 HSF、旧模型和资源扫描；不会重写发票系统报告。
 
 ```powershell
 & 'E:\ai-work\codebase-reverse\scripts\Inventory-OrderSource.ps1' `

@@ -33,7 +33,7 @@
 在本目录执行。依赖已通过框架根目录的 mvn -B install 安装并缓存。验证脚本只接收 Skill 路径，在新建临时目录生成工程，使用离线 Maven。不会接收或修改业务项目。
 
 ~~~powershell
-$skill = Join-Path $env:USERPROFILE '.codex/skills/team-java-codegen'
+$skill = Join-Path (Get-Location).Path '../../skills/team-java-codegen'
 python -B -X utf8 ./test_preflight.py $skill
 python -B -X utf8 ./verify.py $skill
 ~~~

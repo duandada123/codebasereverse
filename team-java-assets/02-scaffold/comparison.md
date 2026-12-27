@@ -40,6 +40,6 @@ HTTP 入口（MakeInvoiceController.java:86） · HSF 实现（MakeOutInvoiceHsf
 
 ## 版本和验证边界
 
-用[发票逆向资料](/D:/ai-work/codebasereverse/docs/invoiceservices/business-flows.md)和[订单逆向资料](/D:/ai-work/codebasereverse/docs/orderservices/business-flows.md)定位业务职责，再按本次指定的 D 盘源码复核。旧清单中发票有 352 个 Java 文件指纹一致，31 个同路径文件内容变化。当前多出 sd.java，旧清单的测试 Account.java 已缺失。订单有 269 个一致、86 个同路径内容变化。哈希差异包含可能的格式变化。旧记录中提到的发票启动类扫描属性和 OrderApplyRecord 注解拼写已在当前文件恢复。
+用[发票逆向资料](../../docs/invoiceservices/business-flows.md)和[订单逆向资料](../../docs/orderservices/business-flows.md)定位业务职责，再按当时指定的本地源码复核。旧清单中发票有 352 个 Java 文件指纹一致，31 个同路径文件内容变化。当前多出 sd.java，旧清单的测试 Account.java 已缺失。订单有 269 个一致、86 个同路径内容变化。哈希差异包含可能的格式变化。旧记录中提到的发票启动类扫描属性和 OrderApplyRecord 注解拼写已在当前文件恢复。
 
 单独复制两份 POM 到隔离空目录执行离线 Maven validate。发票 POM 第 33 行（pom.xml:33） 在 groupId 后有游离字符 x，实际 Maven 解析失败，同时本机离线缺少 reactor-bom:2020.0.7。订单 POM 模型校验通过。原服务未启动或执行编译，实际打包和启动验证使用新生成的候选工程。

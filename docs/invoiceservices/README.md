@@ -10,13 +10,13 @@
 
 | 文档 | 解决的问题 |
 | --- | --- |
-| [业务主链与状态](<E:/ai-work/codebase-reverse/docs/invoiceservices/business-flows.md>) | 如何登记订单、预览、开票、审核、冲红重开、回收结果 |
-| [数据模型与技术依赖](<E:/ai-work/codebase-reverse/docs/invoiceservices/data-and-components.md>) | 流水号含义、核心表、表间关系、框架和中间件职责 |
-| [源码缺损与待核对项](<E:/ai-work/codebase-reverse/docs/invoiceservices/recovery-findings.md>) | 哪些代码不能直接编译，哪些行为需要原始 JAR 或运行资料佐证 |
-| [HTTP 接口索引](<E:/ai-work/codebase-reverse/docs/invoiceservices/inventory/http-endpoints.md>) | 252 条本地 Controller 映射及源码定位 |
-| [实体表与声明字段](<E:/ai-work/codebase-reverse/docs/invoiceservices/inventory/entity-fields.md>) | 30 个显式实体映射、291 个本类声明字段 |
-| [清单说明](<E:/ai-work/codebase-reverse/docs/invoiceservices/inventory/README.md>) | 各 CSV 的范围、口径、使用方式和限制 |
-| [静态核验记录](<E:/ai-work/codebase-reverse/docs/invoiceservices/verification.md>) | 文件覆盖、源码未改动检查和文档链接检查 |
+| [业务主链与状态](<business-flows.md>) | 如何登记订单、预览、开票、审核、冲红重开、回收结果 |
+| [数据模型与技术依赖](<data-and-components.md>) | 流水号含义、核心表、表间关系、框架和中间件职责 |
+| [源码缺损与待核对项](<recovery-findings.md>) | 哪些代码不能直接编译，哪些行为需要原始 JAR 或运行资料佐证 |
+| [HTTP 接口索引](<inventory/http-endpoints.md>) | 252 条本地 Controller 映射及源码定位 |
+| [实体表与声明字段](<inventory/entity-fields.md>) | 30 个显式实体映射、291 个本类声明字段 |
+| [清单说明](<inventory/README.md>) | 各 CSV 的范围、口径、使用方式和限制 |
+| [静态核验记录](<verification.md>) | 文件覆盖、源码未改动检查和文档链接检查 |
 
 ## 证据口径
 

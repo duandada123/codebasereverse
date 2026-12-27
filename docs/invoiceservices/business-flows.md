@@ -1,6 +1,6 @@
 # 业务主链与状态
 
-证据等级：本文陈述的是恢复源码中的行为。场景、规则编号用于后续追踪，不代表经过业务方确认的新需求。入口完整静态索引见 [HTTP 接口索引](<E:/ai-work/codebase-reverse/docs/invoiceservices/inventory/http-endpoints.md>)。
+证据等级：本文陈述的是恢复源码中的行为。场景、规则编号用于后续追踪，不代表经过业务方确认的新需求。入口完整静态索引见 [HTTP 接口索引](<inventory/http-endpoints.md>)。
 
 ## 统一语言和标识
 

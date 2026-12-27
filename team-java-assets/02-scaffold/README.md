@@ -14,7 +14,7 @@
 [工程级首版验证](inventory/release-check.json)覆盖解压后生成两种工程、参数检查、重跑、冲突保护和离线打包。[当前发布记录](../03-live-templates/inventory/release-check.json)包含业务对象验证。安装后可直接运行下方命令预览，确认后在末尾追加 --apply。需要 WAR 时追加 --packaging war。指定 --company 可改公司包。下方的 order 仅为参数示例。
 
 ```powershell
-$entry = Join-Path $env:USERPROFILE '.codex/skills/team-java-codegen/scripts/scaffold.py'
+$entry = Join-Path (Get-Location).Path '../../skills/team-java-codegen/scripts/scaffold.py'
 python -X utf8 $entry (Join-Path $env:TEMP 'team-order-service') --artifact order-service --package order --application OrderApplication
 ```
 
@@ -23,7 +23,7 @@ python -X utf8 $entry (Join-Path $env:TEMP 'team-order-service') --artifact orde
 在本目录执行以下 PowerShell 示例。默认包为 com.zdph.sample。先预览，再对选定的空目录执行生成。使用 WAR 时把计划换成 war.json，目标换成新目录，运行文件的后缀改为 war。
 
 ```powershell
-$renderer = Join-Path $env:USERPROFILE '.codex/skills/team-java-codegen/scripts/render.py'
+$renderer = Join-Path (Get-Location).Path '../../skills/team-java-codegen/scripts/render.py'
 $destination = Join-Path $env:TEMP 'team-sample-service'
 python -X utf8 $renderer jar.json $destination
 python -X utf8 $renderer jar.json $destination --apply
