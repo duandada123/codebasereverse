@@ -1,12 +1,22 @@
 # 05 · 标准功能样例库
 
-首版供团队评审。先按用例选样例，再读对应的实现、限制和测试。样例编号 S01–S15 沿用[建设方案第 4.4 节](../10-documents/建设方案/team-code-generation-skill-v0.3.md)。本目录的 01–04 为阅读顺序。
+结对评审时可先查[工程目录与职责说明](../02-scaffold/package-guide.md)，对照发票中心的实际调用链判断代码归属。
+
+样例库同时提供**已确认的研发标准**和**业务场景参考**。标准说明在什么条件下必须遵循哪些约定，业务场景展示这些约定如何用于具体需求。两类内容都要评审。当前四个样例仍在评审中，不能整份作为生成模板。见[逐项审查与已知差异](../../docs/project-management/05-review/README.md#四个样例的首次审查)。
+
+| 使用目的 | 依据与边界 |
+| --- | --- |
+| 确定包结构、接口位置和生成职责 | 查[工程标准](../02-scaffold/standard.md)、[业务模板](../03-live-templates/README.md)和[注解生成规则](../04-code-generator/README.md)。例如领域事件放在对象包的 `event` 子包。 |
+| 参考业务实现 | 按用例选择下表的场景，核对前提、调用链、测试和例外。例如可参考审核前态校验，驳回后能否重审由目标需求决定。 |
+| 发现差异 | 保留来源和差异记录，明确哪些代码不可照搬。例子中的简化写法、未决规则和历史缺陷不能覆盖已确认标准。 |
+
+样例编号 S01–S15 沿用[建设方案第 4.4 节](../10-documents/建设方案/team-code-generation-skill-v0.3.md)。本目录的 01–04 为阅读顺序。
 
 | 需求特征 | 阅读入口 | 可运行代码 | 验收重点 |
 | --- | --- | --- | --- |
 | 单对象、详情、等值过滤、分页 | [01 字典查询 · S01/S02](01-query.md) | [计划](demo/dictionary.json) · [服务](expanded/com/zdph/trial/domain/dictentry/application/DictEntryServiceImpl.java) | 返回范围、总数和未开放的写接口 |
 | 主子表一起保存 | [02 表头和明细 · S03/S07](02-header-lines.md) | [事务入口](demo/src/main/java/com/zdph/trial/domain/review/application/ReviewServiceImpl.java) | 相同编码合并、金额一致、第二行失败全部回滚 |
-| 有前态限制、审核结果和事件 | [03 审核 · S05/S08](03-review.md) | [实体行为](demo/src/main/java/com/zdph/trial/domain/review/Review.java) · [本地事件](demo/src/main/java/com/zdph/trial/domain/review/ReviewDecided.java) | 禁止重复通过与驳回后再通过，非法操作不多发事件 |
+| 有前态限制、审核结果和事件 | [03 审核 · S05/S08](03-review.md) | [实体行为](demo/src/main/java/com/zdph/trial/domain/review/Review.java) · [本地事件](demo/src/main/java/com/zdph/trial/domain/review/event/ReviewDecided.java) | 禁止重复通过与驳回后直接通过，非法操作不多发事件 |
 | 有序校验、多种策略和提前终止 | [04 订单路由 · S06](04-routing.md) | [路由类](demo/src/main/java/com/zdph/trial/domain/route/RequestRouter.java) | 支持、拒绝、重复、匹配冲突时的执行次数 |
 
 只需常规增改查和启停时，可直接查看 [03 的六种方法输入](../03-live-templates/tests/full.json)及[接口测试](../03-live-templates/tests/full/OperationsTest.java)。创建和更新方法必须出现在已确认的需求中。审核类命令需要单独的前置条件和状态行为。
@@ -47,6 +57,6 @@ python -B -X utf8 ./verify.py $skill
 
 ## 评审边界
 
-候选规则包括按需生成、显式事务、通过实体方法改变状态和有条件地使用路由。示例假设包括同码相加、驳回为终态、重复审核报错和多策略匹配时报错。是否采用这些业务语义取决于具体需求。
+按已确认需求生成方法和接口已有工程标准依据。事务的具体分工、通过实体方法改变状态和有条件地使用路由仍在评审。示例假设包括同码相加、驳回为终态、重复审核报错和多策略匹配时报错。是否采用这些业务语义取决于具体需求。
 
 当前验证覆盖本地 H2、MockMvc、内存事件和纯 Java 策略。真实业务 DDL、数据权限、事务提交后可靠投递、并发竞争和外部渠道仍待对应的上游设计及环境验证。

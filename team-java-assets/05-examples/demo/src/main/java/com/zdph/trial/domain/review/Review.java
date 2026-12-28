@@ -1,6 +1,7 @@
 package com.zdph.trial.domain.review;
 
 import com.bjzdph.jpa.support.BaseJpaAggregate;
+import com.zdph.trial.domain.review.event.ReviewDecided;
 import java.math.BigDecimal;
 import javax.persistence.*;
 import lombok.Getter;

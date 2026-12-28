@@ -6,7 +6,7 @@
 
 本目录随 codebasereverse 一起提交。换机先读[项目交接](../docs/project-management/README.md)。
 
-- [独立 Skill 源码](../skills/team-java-codegen/SKILL.md)与 04 阶段发布包内容一致。安装时复制整个 team-java-codegen 目录，或直接把该目录作为验证脚本的参数。
+- [独立 Skill 源码](../skills/team-java-codegen/SKILL.md)以仓库当前版本为准，已在 04 阶段发布基线上补充逻辑聚合分包规则。安装时复制整个 team-java-codegen 目录，或直接把该目录作为验证脚本的参数。
 - 01-framework/sources/ 存放本地原件和框架快照，未随本仓库提交。新环境需提供 com.bjzdph 构件和离线依赖。构件版本与校验信息见[生成器清单](04-code-generator/inventory/processors.json)。涉及原始资料的链接仅在配置了本地副本的环境中有效。
 - 业务工程和测试输出写在独立临时目录。已具备 JDK 8、Maven、Python 及缓存依赖时，从本目录执行以下命令即可复验标准样例。
 

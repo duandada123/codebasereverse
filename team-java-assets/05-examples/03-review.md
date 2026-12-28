@@ -1,5 +1,7 @@
 # 03 · 审核状态、事件和写入权限
 
+> **评审中，仅供参考。** [ReviewDecided](demo/src/main/java/com/zdph/trial/domain/review/event/ReviewDecided.java) 已按[工程标准](../02-scaffold/standard.md)放入 `domain.review.event`。本例只覆盖单轮决策。发票驳回后允许修改重审，具体见[多轮审核评审](../../docs/project-management/05-review/resubmission.md)。
+
 对应 S05、S08。适用于操作有明确前态、授权范围、状态变化及事件约定的场景。使用专用行为表达审核，避免普通更新接口绕过状态检查。
 
 ## 参考实现

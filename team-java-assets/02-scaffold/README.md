@@ -1,5 +1,7 @@
 # 02 · Java 业务服务脚手架
 
+[工程目录与职责说明](package-guide.md)按目录说明代码放在哪里，并以开票申请和审核通过对照领域服务与应用服务的分工。
+
 团队已确认[工程与业务对象生成标准](standard.md)。工程级模板提取发票中心和订单核心的共同结构。两份计划共用同一套模板。选择打包方式时，先看部署环境是否要求将应用交给外部 Servlet 容器加载。
 
 | 计划 | 使用情形 | 生成结果 |
@@ -59,10 +61,10 @@ local 构建将 H2 放入运行依赖，适合空白工程启动验证。常规 
 ## 业务代码如何进入骨架
 
 - **共用入口**。根包放启动类、包级 QueryEntities；infrastructure.config 放 JpaConfig。Spring 整合 JPA 和 QueryDSL。公共构建覆盖 Java 8、Lombok、MapStruct、自研注解处理器。编译器的注解处理器路径显式包含 commons、JPA 及 javax.persistence-api。
-- **单对象功能**。参考发票中心，在 domain 下按业务对象建包。实体放在对象包下，按实际职责添加 application、domainservice、repository、mapper、dto、vo、query、updater、event 等。优先从简单用例开始。
+- **业务包**。在 `domain` 下按逻辑聚合建包，一个逻辑聚合对应一个业务包。聚合根、聚合内实体、值对象和专属枚举同包，按需添加 application、domainservice、repository、mapper、dto、vo、query、updater、event 等子包。
 - **多渠道业务**。参考订单核心，在确有策略选择和处理顺序要求时增加 provider、context、filter 和装配配置。API 契约、Feign、服务发现、MQ、缓存及调度按实际依赖引入。原系统的配置值和业务模块各自维护。
 - **代码生成**。初次生成 Mapper 接口后，先停用实体上的 GenMapper，再补充转换方法并保留 MapStruct 的 Mapper。已有接口从保护手写内容开始。DTO、VO、Query、Updater 随模型持续生成。首轮写到源码目录的文件可能需要第二次编译才能被消费。
-- **分层约定**。新服务 HTTP 入口统一放 controller。应用服务接口和实现类同放 domain.<对象包>.application。已有工程延续原有布局。工程级与业务对象级分别生成。
+- **分层约定**。新服务 HTTP 入口放 `controller`，MQ 消费者和发送适配器放 `infrastructure.mq`，MQ 的 Java 配置类放 `infrastructure.config`。应用服务接口和实现类同放 `domain.<业务包>.application`。已有工程延续原有布局。工程级与业务对象级分别生成。
 
 ## 验证边界
 

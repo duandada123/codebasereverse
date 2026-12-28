@@ -2,16 +2,26 @@
 
 两台电脑都打开原工程 **codebasereverse**。Git 同步研发标准、样例、脚本和决策。每台电脑自行定位源码和依赖。换机从这里继续，不依赖之前的聊天记录。
 
-## 当前进度 · 每次交接更新这一节
+## 2026-12-28 下班交接 · 05 标准功能样例库
+
+**接续点**　当前在结对评审 `DomainService`、`Application Service` 和实体的职责。目录和分包已经确认。下午已逐条解释 07–10，**01–10 仍为候选规则**。下次直接看订单登记的 `makeOutInvoice`，先评审一条金额校验，不重做环境接入或重新讨论 A/B 重审模式。
+
+### 换机后先做这三步
+
+1. 在另一台电脑打开原工程。先运行 `git status -sb`，确认在 `main` 且工作区干净，再运行 `git pull --ff-only origin main`。有改动或分叉先保留并检查。拉取后重新读本页和[当天总结](2026-12-28.md)。已有交接版的电脑也从共享分支快进。
+2. 使用该电脑已有的 `paths.local.json`，运行 `python -B -X utf8 scripts/project_paths.py`。缺少本机输入时见下方接入说明。业务源码未找到时可读评审文档继续讨论，明确标出无法复核之处。
+3. 需运行样例时，使用仓库内的 `skills/team-java-codegen`。执行 `python -B -X utf8 scripts/project_paths.py --verify`，预期 `PASS 10`。另有 [3 项组合测试](05-review/README.md#验证与复现)单独运行。下午的 3 项 JPA 实验为临时工程验证，结论和 SQL 次数见当天总结。
+
+[2026-12-28 上午与下午工作总结](2026-12-28.md)汇总工程接入、样例评审、已确认的分包规则、读写职责候选规则和 JPA 验证结果。
 
 | 工作 | 现状与下一步 |
 | --- | --- |
 | 框架、脚手架、Live Templates、注解生成 | 01–04 已有基线和验证记录，见[研发资产目录](../../team-java-assets/README.md)。 |
-| [05 标准功能样例](../../team-java-assets/05-examples/README.md) | 已提炼字典查询、主子表事务、审核状态、订单路由。10 项离线测试覆盖示例行为。四类样例待评审。 |
-| **下一步** | 先评审下面四个问题，记录结论和适用条件。确认后再整理 06 编码规范。07 数据库、08 需求输入、09 测试待整理。 |
+| [05 标准功能样例](../../team-java-assets/05-examples/README.md) | 2026-12-28 已接入 832bf11，已按工程标准调整审核事件包。离线回归 10 项、隔离组合测试 3 项通过。外部源码有指纹差异，见[问题 1 评审记录](05-review/README.md)。 |
+| **下一步** | 对照[目录职责及实际调用链](../../team-java-assets/02-scaffold/package-guide.md)，评审候选规则 09。当前应用服务校验可开金额大于零，实体校验未开票状态。讨论是否把两个必要条件统一放进实体行为，核对失败时状态、事件及错误返回。确认读写分工后再进入 Entity 基类评审。 |
 | 方案版本 | [建设方案历史](../../team-java-assets/10-documents/建设方案/README.md)保留 v0.1–v0.3，v0.4 内容待定。修改方案时保留旧版本。 |
 
-### 下次从第 1 个问题开始
+### 样例库定位已确认，以下问题逐项评审
 
 1. 单表查询、主子表、状态变更和路由能否按场景组合？建议与 L3/L4 等生成层级分开描述，先用“保存主子表并审核”验证组合方式。
 2. 有前置状态和业务约束时，是否由实体方法保证合法转换？简单增删改查可简化到哪一步？
@@ -20,7 +30,7 @@
 
 **可直接给 Codex 的续接指令**
 
-> 在当前原工程先读 docs/project-management/README.md 和 team-java-assets/05-examples/README.md，检查 Git 状态和 paths.local.json，运行 scripts/project_paths.py。按照当前进度继续评审，先讨论第一个未决问题。对照逆向总结与可用的本机源码，区分历史行为、样例假设和已确认标准。每次给出建议及依据，等我确认后再写入标准。保持代码生成 Skill 独立。
+> 请检查原工程的分支和工作区，干净的 main 用 git pull --ff-only origin main 同步。读取 docs/project-management/README.md、docs/project-management/2026-12-28.md 和 team-java-assets/02-scaffold/package-guide.md，检查本机路径。继续 05 样例库结对评审，从候选规则 09 开始。对照 OrderApplyRecordServiceImpl.makeOutInvoice 和 OrderApplyRecord.makeOutInvoice，先展示原代码、建议代码和判断依据，讨论可开金额与状态校验的归属。一次只评审一项，等我确认后再纳入生成规范。
 
 ## 目标与边界
 
@@ -37,7 +47,8 @@
 ### 已确认的生成约定
 
 - [工程标准](../../team-java-assets/02-scaffold/standard.md)以 Java 8、Spring Boot 2.1.14 为基线，默认 JAR，有外部容器部署要求时选 WAR。业务根包默认 `com.zdph`，框架包 `com.bjzdph`，模板前缀 `ph-`。不新增 HSF 模板。
-- 保留 Controller。服务接口与实现同放 `domain.<对象>.application`，仅生成需求指定的方法。
+- 新工程一个逻辑聚合对应一个 `domain` 下的业务包。聚合根、聚合内实体、值对象及专属枚举同包。保留 Controller。服务接口与实现同放 `domain.<业务包>.application`，仅生成需求指定的方法。
+- MQ 消费者与发送适配器放 `infrastructure.mq`，不另建根级 `listener`。新工程的 MQ Java 配置类统一放 `infrastructure.config`，与历史发票中心的配置类位置有差异。聚合内的本地事件处理器保留在 `domain.<业务包>.event`。
 - [Live Templates](../../team-java-assets/03-live-templates/README.md)、Lombok 和[注解处理器](../../team-java-assets/04-code-generator/README.md)各自负责固定产物。DTO、VO、Query、Updater 可持续派生。对象转换接口首次生成后停用 `GenMapper`，保留 MapStruct 的 `@Mapper`，再添加手写方法，防止重编译覆盖。
 
 ## 第一次在另一台电脑接入

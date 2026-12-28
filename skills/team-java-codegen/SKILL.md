@@ -17,7 +17,7 @@ description: 从已确认的业务需求、领域设计和数据库物理设计�
 
 新建代码的公司包前缀由生成参数指定，当前默认 `com.zdph`。框架包名与 Maven 组名统一为 com.bjzdph，模板快捷键使用 ph- 前缀。存量工程按现有包结构增补。框架导入、注解处理器全名及 Maven 坐标须与实际依赖匹配。沿用 Java 8 和 Spring Boot 2.1 技术路线，升级独立评审。
 
-新建工程或业务对象先读[工程与业务对象标准](assets/scaffold/standard.md)。工程默认 JAR，外部容器或部署契约要求时用 WAR。业务对象按[按需生成规则](references/objects.md)单独生成。接口保留 I 前缀，方法清单来自需求，HTTP 只开放指定子集。HTTP 入口在 controller，应用服务接口及实现在同一个 domain.<对象包>.application。已有项目保留原布局。不得凭模板添加未经需求确认的业务操作。
+新建工程或业务对象先读[工程与业务对象标准](assets/scaffold/standard.md)。工程默认 JAR，外部容器或部署契约要求时用 WAR。在 `domain` 下按逻辑聚合划分业务包，一个逻辑聚合对应一个业务包。同一聚合内各实体共用 `objectPackage`，按[按需生成规则](references/objects.md)分别生成。应用服务接口保留 I 前缀，接口及实现同放 `domain.<业务包>.application`。HTTP 入口在 `controller`，仅开放需求指定的方法。MQ 消费者与发送适配器放 `infrastructure.mq`，MQ 的 Java 配置类放 `infrastructure.config`。已有项目保留原布局。不得凭模板添加未经需求确认的业务操作。
 
 使用团队脚手架时，在编译、测试、打包和失败重试前运行[只读检查](scripts/check_codegen.py)，核对每个将写入源码目录的文件。按[维护规则](references/ownership.md)处理冲突。**已有 Mapper 接口时，先停用实体上的 `@GenMapper`，再执行可能触发处理器的构建。** 新接口由该注解生成一次，核实文件后随即移除触发注解，保留接口上的 MapStruct `@Mapper`。DTO、VO、Query、Updater 按输入持续生成。详见[维护规则](references/ownership.md)。
 

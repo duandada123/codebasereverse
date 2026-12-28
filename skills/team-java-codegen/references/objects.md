@@ -10,7 +10,7 @@
 | --- | --- |
 | companyPackage、packageSuffix | 公司前缀默认 com.zdph。业务包后缀与目标服务一致 |
 | frameworkPackage | 新模板的框架前缀默认 com.bjzdph，命令行 --framework 优先。内置 Maven 工程与模板默认一致，业务包独立指定 |
-| entity、objectPackage、camelEntity | 类名、对象子包、变量名，缩写显式确定 |
+| entity、objectPackage、camelEntity | 类名、所属逻辑聚合的业务包名、变量名。同一聚合内各实体共用 objectPackage，缩写显式确定 |
 | tableName、members | 表名与 Java 字段、业务方法。成员中的 $frameworkPackage$ 会按实际框架替换。基类已含 id、version、createdAt、updatedAt |
 | methods | 应用服务需要的非空方法数组。接口 I{Entity}Service 和实现 {Entity}ServiceImpl 同包 |
 | http、route | http 是 methods 子集。省略或留空则不生成 Controller。有入口时明确 route，核实请求响应契约 |
